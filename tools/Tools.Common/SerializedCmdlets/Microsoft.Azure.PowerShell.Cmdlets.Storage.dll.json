@@ -192065,7 +192065,9 @@
         },
         {
           "Name": "Quota",
-          "AliasList": [],
+          "AliasList": [
+            "QuotaGiB"
+          ],
           "Type": {
             "Namespace": "System",
             "Name": "System.Int32",
@@ -192274,7 +192276,9 @@
             {
               "ParameterMetadata": {
                 "Name": "Quota",
-                "AliasList": [],
+                "AliasList": [
+                  "QuotaGiB"
+                ],
                 "Type": {
                   "Namespace": "System",
                   "Name": "System.Int32",
@@ -194303,7 +194307,9 @@
             {
               "ParameterMetadata": {
                 "Name": "Quota",
-                "AliasList": [],
+                "AliasList": [
+                  "QuotaGiB"
+                ],
                 "Type": {
                   "Namespace": "System",
                   "Name": "System.Int32",
@@ -194452,7 +194458,9 @@
             {
               "ParameterMetadata": {
                 "Name": "Quota",
-                "AliasList": [],
+                "AliasList": [
+                  "QuotaGiB"
+                ],
                 "Type": {
                   "Namespace": "System",
                   "Name": "System.Int32",
@@ -341630,7 +341638,7 @@
       "NounName": "AzStorageBlobSASToken",
       "Name": "New-AzStorageBlobSASToken",
       "ClassName": "Microsoft.WindowsAzure.Commands.Storage.Blob.Cmdlet.NewAzureStorageBlobSasTokenCommand",
-      "SupportsShouldProcess": false,
+      "SupportsShouldProcess": true,
       "ConfirmImpact": 2,
       "SupportsPaging": false,
       "DefaultParameterSetName": "BlobNameWithPermission",
@@ -355754,7 +355762,7 @@
       "NounName": "AzStorageContainerSASToken",
       "Name": "New-AzStorageContainerSASToken",
       "ClassName": "Microsoft.WindowsAzure.Commands.Storage.Blob.Cmdlet.NewAzureStorageContainerSasTokenCommand",
-      "SupportsShouldProcess": false,
+      "SupportsShouldProcess": true,
       "ConfirmImpact": 2,
       "SupportsPaging": false,
       "DefaultParameterSetName": "__AllParameterSets",
