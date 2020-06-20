@@ -67341,7 +67341,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                         default:
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
-                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\dolauli\.autorest\@autorest_powershell@2.1.382\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
+                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\xidi\.autorest\@autorest_powershell@2.1.388\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
                             break;
                         }
                     }
@@ -67476,7 +67476,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                         default:
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
-                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\dolauli\.autorest\@autorest_powershell@2.1.382\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
+                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\xidi\.autorest\@autorest_powershell@2.1.388\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
                             break;
                         }
                     }
@@ -82065,7 +82065,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                         default:
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
-                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\dolauli\.autorest\@autorest_powershell@2.1.382\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
+                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\xidi\.autorest\@autorest_powershell@2.1.388\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
                             break;
                         }
                     }
@@ -82200,7 +82200,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                         default:
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
-                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\dolauli\.autorest\@autorest_powershell@2.1.382\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
+                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\xidi\.autorest\@autorest_powershell@2.1.388\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
                             break;
                         }
                     }
@@ -94732,7 +94732,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                         default:
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
-                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\dolauli\.autorest\@autorest_powershell@2.1.382\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
+                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\xidi\.autorest\@autorest_powershell@2.1.388\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
                             break;
                         }
                     }
@@ -94874,7 +94874,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                         default:
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
-                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\dolauli\.autorest\@autorest_powershell@2.1.382\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
+                            await onDefault(_response,null /* deserializeFromResponse doesn't support '-none-' C:\Users\xidi\.autorest\@autorest_powershell@2.1.388\node_modules\@autorest\powershell\dist\llcsharp\schema\object.js*/);
                             break;
                         }
                     }
