@@ -19,6 +19,11 @@
 -->
 ## Upcoming Release
 
+## Version 0.7.10
+* Added new cmdlet: 'Get-AzAllowedConnection'
+* Added new cmdlet: 'Get-AzSecurityTopology'
+
+
 ## Version 0.7.9
 * Add new cmdlets: 'Get-AzSecurityAssessment',
                    'Set-AzSecurityAssessment',
