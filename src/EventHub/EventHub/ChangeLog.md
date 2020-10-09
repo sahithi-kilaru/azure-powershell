@@ -19,6 +19,9 @@
 -->
 ## Upcoming Release
 
+## Version 1.7.0
+* Added optional switch parameter `TrustedServiceAccessEnabled` to `Set-AzEventHubNetworkRuleSet` cmdlet
+
 ## Version 1.6.0
 * Added new Cluster cmdlets - `New-AzEventHubCluster`, `Set-AzEventHubCluster`, `Get-AzEventHubCluster`, `Remove-AzEventHubCluster`, `Get-AzEventHubClustersAvailableRegions`.
 * Fixed for issue #10722 : Fix for assigning only 'Listen' to AuthorizationRule rights.
