@@ -19,6 +19,9 @@
 -->
 ## Upcoming Release
 
+## Version 3.1.0
+* Supported updating key vault tag
+
 ## Version 3.0.0
 * [Breaking Change] Deprecated parameter DisableSoftDelete in `New-AzKeyVault` and EnableSoftDelete in `Update-AzKeyVault`
 * [Breaking Change] Removed attribute SecretValueText to avoid displaying SecretValue directly [#12266]
