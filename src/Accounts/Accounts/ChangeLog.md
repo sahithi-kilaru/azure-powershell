@@ -20,6 +20,15 @@
 
 ## Upcoming Release
 
+## Version 2.5.2
+* Disabled context auto saving when token cache persistence fails on Windows and macOS
+* Added PowerShell version into telemetry record
+* Upgraded Microsoft.ApplicationInsights from 2.4.0 to 2.12.0
+* Updated Azure.Core to 1.16.0
+
+## Version 2.5.1
+* Fixed access error when subscripiton has no `Tags` property [#15425].
+
 ## Version 2.5.0
 * Added Tags, AuthorizationSource to PSAzureSusbscripiton and added TenantType, DefaultDomain, TenantBrandingLogoUrl, CountryCode to PSAzureTenant [#15220]
 * Upgraded subscription client to 2021-01-01 [#15220]
