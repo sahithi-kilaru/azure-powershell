@@ -12,28 +12,27 @@
 // limitations under the License.
 // ----------------------------------------------------------------------------------
 
-namespace Microsoft.Azure.Commands.ActiveDirectory
+namespace Microsoft.Azure.Commands.ResourceManager.Cmdlets.Entities.Resources
 {
-    public enum ErrorTypeEnum
+    /// <summary>
+    /// The type of resource identity that is assigned to a resource.
+    /// </summary>
+    public enum ManagedIdentityType
     {
-        GenericError = 0,
-        MalformedQuery = 1,
-        AuthorizationRequestDenied = 2
-    }
+        /// <summary>
+        /// Indicates that a system assigned identity is associated with the resource.
+        /// </summary>
+        SystemAssigned = 1,
 
-    public class PSErrorHelperObject : PSADObject
-    {
-        public PSErrorHelperObject()
-        {
-            this.ErrorType = ErrorTypeEnum.GenericError;
-        }
+        /// <summary>
+        /// Indicates that a user assigned identity is associated with the resource.
+        /// </summary>
+        UserAssigned,
 
-        public PSErrorHelperObject(ErrorTypeEnum ete)
-        {
-            this.ErrorType = ete;
-        }
-
-        public ErrorTypeEnum ErrorType { get; set; }
-        public string PrincipalId { get; set; }
+        /// <summary>
+        /// Indicates that no identity is associated with the resource or that the existing identity should be removed.
+        /// </summary>
+        None
     }
 }
+
