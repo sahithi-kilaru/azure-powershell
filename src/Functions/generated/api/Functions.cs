@@ -84016,7 +84016,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                             await onOk(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.SiteExtensionInfo.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
                             break;
                         }
-                        case (global::System.Net.HttpStatusCode)429:
+                        case global::System.Net.HttpStatusCode n when((int)n >= 400 && (int)n < 500):
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
                             await on429(_response);
@@ -84255,7 +84255,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
                             await onOk(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.SiteExtensionInfo.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
                             break;
                         }
-                        case (global::System.Net.HttpStatusCode)429:
+                        case global::System.Net.HttpStatusCode n when((int)n >= 400 && (int)n < 500):
                         {
                             await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
                             await on429(_response);
