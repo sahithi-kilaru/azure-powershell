@@ -1,8 +1,8 @@
 {
-  "autorest_modelerfour": "4.15.414",
+  "swagger_commit": "c277c1bc2a40d5b5d2b1792e611291e708246d0e",
   "node": "v14.15.5",
-  "autorest_core": "3.7.6",
-  "autorest_powershell": "3.0.476",
-  "swagger_commit": "9f48feaf684784644513d11ddb7bd0ac2e32f48e",
-  "autorest": "`-- (empty)"
+  "autorest_powershell": "3.0.480",
+  "autorest": "`-- (empty)",
+  "autorest_modelerfour": "4.15.414",
+  "autorest_core": "3.8.2"
 }
