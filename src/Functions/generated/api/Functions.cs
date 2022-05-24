@@ -691,7 +691,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate purchase order.</summary>
+        /// <summary>Create or update a certificate purchase order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -739,9 +739,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Creates or updates a certificate and associates with key vault secret.
-        /// </summary>
+        /// <summary>Creates or updates a certificate and associates with key vault secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="name">Name of the certificate.</param>
@@ -792,9 +790,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Creates or updates a certificate and associates with key vault secret.
-        /// </summary>
+        /// <summary>Creates or updates a certificate and associates with key vault secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Key vault certificate resource Id.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -1033,7 +1029,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate purchase order.</summary>
+        /// <summary>Create or update a certificate purchase order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Distinguished name to use for the certificate order.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -1267,7 +1263,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete an existing certificate order.</summary>
+        /// <summary>Delete an existing certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -1311,7 +1307,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete the certificate associated with a certificate order.</summary>
+        /// <summary>Delete the certificate associated with a certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="name">Name of the certificate.</param>
@@ -1358,7 +1354,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete the certificate associated with a certificate order.</summary>
+        /// <summary>Delete the certificate associated with a certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -1499,7 +1495,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete an existing certificate order.</summary>
+        /// <summary>Delete an existing certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -1633,7 +1629,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a certificate order.</summary>
+        /// <summary>Get a certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order..</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -1676,7 +1672,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the certificate associated with a certificate order.</summary>
+        /// <summary>Get the certificate associated with a certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="name">Name of the certificate.</param>
@@ -1722,7 +1718,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the certificate associated with a certificate order.</summary>
+        /// <summary>Get the certificate associated with a certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -1855,7 +1851,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a certificate order.</summary>
+        /// <summary>Get a certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -1981,7 +1977,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all certificate orders in a subscription.</summary>
+        /// <summary>List all certificate orders in a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -2019,7 +2015,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get certificate orders in a resource group.</summary>
+        /// <summary>Get certificate orders in a resource group.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -2060,7 +2056,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get certificate orders in a resource group.</summary>
+        /// <summary>Get certificate orders in a resource group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -2184,7 +2180,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all certificates associated with a certificate order.</summary>
+        /// <summary>List all certificates associated with a certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -2228,7 +2224,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all certificates associated with a certificate order.</summary>
+        /// <summary>List all certificates associated with a certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -2357,7 +2353,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all certificate orders in a subscription.</summary>
+        /// <summary>List all certificate orders in a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -2471,7 +2467,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reissue an existing certificate order.</summary>
+        /// <summary>Reissue an existing certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -2520,7 +2516,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reissue an existing certificate order.</summary>
+        /// <summary>Reissue an existing certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Parameters for the reissue.</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -2655,7 +2651,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Renew an existing certificate order.</summary>
+        /// <summary>Renew an existing certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -2704,7 +2700,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Renew an existing certificate order.</summary>
+        /// <summary>Renew an existing certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Renew parameters</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -2839,7 +2835,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Resend certificate email.</summary>
+        /// <summary>Resend certificate email.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -2883,7 +2879,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Resend certificate email.</summary>
+        /// <summary>Resend certificate email.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -3012,7 +3008,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Verify domain ownership for this certificate order.</summary>
+        /// <summary>Verify domain ownership for this certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -3061,7 +3057,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Verify domain ownership for this certificate order.</summary>
+        /// <summary>Verify domain ownership for this certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Email address</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -3198,7 +3194,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve the list of certificate actions.</summary>
+        /// <summary>Retrieve the list of certificate actions.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -3242,7 +3238,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve the list of certificate actions.</summary>
+        /// <summary>Retrieve the list of certificate actions.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -3371,7 +3367,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve email history.</summary>
+        /// <summary>Retrieve email history.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -3415,7 +3411,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve email history.</summary>
+        /// <summary>Retrieve email history.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -3544,7 +3540,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Verify domain ownership for this certificate order.</summary>
+        /// <summary>Verify domain ownership for this certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -3593,7 +3589,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Verify domain ownership for this certificate order.</summary>
+        /// <summary>Verify domain ownership for this certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Site seal request.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -3730,7 +3726,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate purchase order.</summary>
+        /// <summary>Create or update a certificate purchase order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -3779,9 +3775,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Creates or updates a certificate and associates with key vault secret.
-        /// </summary>
+        /// <summary>Creates or updates a certificate and associates with key vault secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="name">Name of the certificate.</param>
@@ -3833,9 +3827,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Creates or updates a certificate and associates with key vault secret.
-        /// </summary>
+        /// <summary>Creates or updates a certificate and associates with key vault secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Key vault certificate resource Id.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -3984,7 +3976,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate purchase order.</summary>
+        /// <summary>Create or update a certificate purchase order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Distinguished name to use for the certificate order.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -4126,7 +4118,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Validate information for a certificate order.</summary>
+        /// <summary>Validate information for a certificate order.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Information for a certificate order.</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -4169,7 +4161,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Validate information for a certificate order.</summary>
+        /// <summary>Validate information for a certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Information for a certificate order.</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -4293,7 +4285,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Verify domain ownership for this certificate order.</summary>
+        /// <summary>Verify domain ownership for this certificate order.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="certificateOrderName">Name of the certificate order.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -4337,7 +4329,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Verify domain ownership for this certificate order.</summary>
+        /// <summary>Verify domain ownership for this certificate order.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -4466,7 +4458,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Move an App Service Environment to a different VNET.</summary>
+        /// <summary>Move an App Service Environment to a different VNET.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -4515,7 +4507,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Move an App Service Environment to a different VNET.</summary>
+        /// <summary>Move an App Service Environment to a different VNET.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details for the new virtual network.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -4749,7 +4741,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update an App Service Environment.</summary>
+        /// <summary>Create or update an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -4797,7 +4789,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a multi-role pool.</summary>
+        /// <summary>Create or update a multi-role pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -4846,7 +4838,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a multi-role pool.</summary>
+        /// <summary>Create or update a multi-role pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the multi-role pool.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -5081,7 +5073,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update an App Service Environment.</summary>
+        /// <summary>Create or update an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Configuration details of the App Service Environment.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -5139,7 +5131,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a worker pool.</summary>
+        /// <summary>Create or update a worker pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="workerPoolName">Name of the worker pool.</param>
@@ -5190,7 +5182,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a worker pool.</summary>
+        /// <summary>Create or update a worker pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the worker pool.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -5605,7 +5597,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete an App Service Environment.</summary>
+        /// <summary>Delete an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="forceDelete">Specify <code>true</code> to force the deletion even if the App Service Environment contains
@@ -5652,7 +5644,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete an App Service Environment.</summary>
+        /// <summary>Delete an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="forceDelete">Specify <code>true</code> to force the deletion even if the App Service Environment contains
         /// resources. The default is <code>false</code>.</param>
@@ -5883,7 +5875,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the properties of an App Service Environment.</summary>
+        /// <summary>Get the properties of an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -5926,7 +5918,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a diagnostics item for an App Service Environment.</summary>
+        /// <summary>Get a diagnostics item for an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="diagnosticsName">Name of the diagnostics item.</param>
@@ -5972,7 +5964,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a diagnostics item for an App Service Environment.</summary>
+        /// <summary>Get a diagnostics item for an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -6106,7 +6098,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get the network endpoints of all inbound dependencies of an App Service Environment.
+        /// Get the network endpoints of all inbound dependencies of an App Service Environment.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
@@ -6152,7 +6144,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get the network endpoints of all inbound dependencies of an App Service Environment.
+        /// Get the network endpoints of all inbound dependencies of an App Service Environment.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -6282,7 +6274,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get properties of a multi-role pool.</summary>
+        /// <summary>Get properties of a multi-role pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -6326,7 +6318,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get properties of a multi-role pool.</summary>
+        /// <summary>Get properties of a multi-role pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -6456,7 +6448,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get the network endpoints of all outbound dependencies of an App Service Environment.
+        /// Get the network endpoints of all outbound dependencies of an App Service Environment.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
@@ -6502,7 +6494,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get the network endpoints of all outbound dependencies of an App Service Environment.
+        /// Get the network endpoints of all outbound dependencies of an App Service Environment.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -6632,7 +6624,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the properties of an App Service Environment.</summary>
+        /// <summary>Get the properties of an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -6685,7 +6677,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get IP addresses assigned to an App Service Environment.</summary>
+        /// <summary>Get IP addresses assigned to an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -6729,7 +6721,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get IP addresses assigned to an App Service Environment.</summary>
+        /// <summary>Get IP addresses assigned to an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -6856,7 +6848,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get properties of a worker pool.</summary>
+        /// <summary>Get properties of a worker pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="workerPoolName">Name of the worker pool.</param>
@@ -6902,7 +6894,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get properties of a worker pool.</summary>
+        /// <summary>Get properties of a worker pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -7106,7 +7098,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service Environments for a subscription.</summary>
+        /// <summary>Get all App Service Environments for a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -7144,7 +7136,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service plans in an App Service Environment.</summary>
+        /// <summary>Get all App Service plans in an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -7188,7 +7180,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service plans in an App Service Environment.</summary>
+        /// <summary>Get all App Service plans in an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -7317,7 +7309,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service Environments in a resource group.</summary>
+        /// <summary>Get all App Service Environments in a resource group.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -7358,7 +7350,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service Environments in a resource group.</summary>
+        /// <summary>Get all App Service Environments in a resource group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -7482,9 +7474,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the used, available, and total worker capacity an App Service Environment.
-        /// </summary>
+        /// <summary>Get the used, available, and total worker capacity an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -7528,9 +7518,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the used, available, and total worker capacity an App Service Environment.
-        /// </summary>
+        /// <summary>Get the used, available, and total worker capacity an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -7659,7 +7647,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get diagnostic information for an App Service Environment.</summary>
+        /// <summary>Get diagnostic information for an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -7703,7 +7691,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get diagnostic information for an App Service Environment.</summary>
+        /// <summary>Get diagnostic information for an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -7832,9 +7820,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get metric definitions for a multi-role pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get metric definitions for a multi-role pool of an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -7878,9 +7864,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get metric definitions for a multi-role pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get metric definitions for a multi-role pool of an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -8010,7 +7994,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get metric definitions for a specific instance of a multi-role pool of an App Service Environment.
+        /// Get metric definitions for a specific instance of a multi-role pool of an App Service Environment.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
@@ -8059,7 +8043,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get metric definitions for a specific instance of a multi-role pool of an App Service Environment.
+        /// Get metric definitions for a specific instance of a multi-role pool of an App Service Environment.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -8194,7 +8178,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available SKUs for scaling a multi-role pool.</summary>
+        /// <summary>Get available SKUs for scaling a multi-role pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -8238,7 +8222,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available SKUs for scaling a multi-role pool.</summary>
+        /// <summary>Get available SKUs for scaling a multi-role pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -8367,7 +8351,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all multi-role pools.</summary>
+        /// <summary>Get all multi-role pools.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -8411,7 +8395,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all multi-role pools.</summary>
+        /// <summary>Get all multi-role pools.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -8540,9 +8524,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get usage metrics for a multi-role pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get usage metrics for a multi-role pool of an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -8586,9 +8568,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get usage metrics for a multi-role pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get usage metrics for a multi-role pool of an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -8717,9 +8697,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List all currently running operations on the App Service Environment.
-        /// </summary>
+        /// <summary>List all currently running operations on the App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -8763,9 +8741,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List all currently running operations on the App Service Environment.
-        /// </summary>
+        /// <summary>List all currently running operations on the App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -8894,7 +8870,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get global usage metrics of an App Service Environment.</summary>
+        /// <summary>Get global usage metrics of an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="Filter">Return only usages/metrics specified in the filter. Filter conforms to odata syntax. Example: $filter=(name.value
@@ -8943,7 +8919,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get global usage metrics of an App Service Environment.</summary>
+        /// <summary>Get global usage metrics of an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="Filter">Return only usages/metrics specified in the filter. Filter conforms to odata syntax. Example: $filter=(name.value
         /// eq 'Metric1' or name.value eq 'Metric2') and startTime eq 2014-01-01T00:00:00Z and endTime eq 2014-12-31T23:59:59Z and
@@ -9079,7 +9055,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service Environments for a subscription.</summary>
+        /// <summary>Get all App Service Environments for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -9127,7 +9103,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all apps in an App Service Environment.</summary>
+        /// <summary>Get all apps in an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="propertiesToInclude">Comma separated list of app properties to include.</param>
@@ -9174,7 +9150,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all apps in an App Service Environment.</summary>
+        /// <summary>Get all apps in an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="propertiesToInclude">Comma separated list of app properties to include.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -9306,9 +9282,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get metric definitions for a worker pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get metric definitions for a worker pool of an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="workerPoolName">Name of the worker pool.</param>
@@ -9355,9 +9329,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get metric definitions for a worker pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get metric definitions for a worker pool of an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -9491,9 +9463,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get usage metrics for a worker pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get usage metrics for a worker pool of an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="workerPoolName">Name of the worker pool.</param>
@@ -9540,9 +9510,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get usage metrics for a worker pool of an App Service Environment.
-        /// </summary>
+        /// <summary>Get usage metrics for a worker pool of an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -9677,7 +9645,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get metric definitions for a specific instance of a worker pool of an App Service Environment.
+        /// Get metric definitions for a specific instance of a worker pool of an App Service Environment.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
@@ -9729,7 +9697,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get metric definitions for a specific instance of a worker pool of an App Service Environment.
+        /// Get metric definitions for a specific instance of a worker pool of an App Service Environment.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -9869,7 +9837,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available SKUs for scaling a worker pool.</summary>
+        /// <summary>Get available SKUs for scaling a worker pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="workerPoolName">Name of the worker pool.</param>
@@ -9916,7 +9884,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available SKUs for scaling a worker pool.</summary>
+        /// <summary>Get available SKUs for scaling a worker pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -10050,7 +10018,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all worker pools of an App Service Environment.</summary>
+        /// <summary>Get all worker pools of an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -10094,7 +10062,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all worker pools of an App Service Environment.</summary>
+        /// <summary>Get all worker pools of an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -10289,7 +10257,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reboot all machines in an App Service Environment.</summary>
+        /// <summary>Reboot all machines in an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -10333,7 +10301,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reboot all machines in an App Service Environment.</summary>
+        /// <summary>Reboot all machines in an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -10460,7 +10428,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Resume an App Service Environment.</summary>
+        /// <summary>Resume an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -10504,7 +10472,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Resume an App Service Environment.</summary>
+        /// <summary>Resume an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -10730,7 +10698,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Suspend an App Service Environment.</summary>
+        /// <summary>Suspend an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -10774,7 +10742,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Suspend an App Service Environment.</summary>
+        /// <summary>Suspend an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -11000,7 +10968,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update an App Service Environment.</summary>
+        /// <summary>Create or update an App Service Environment.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -11050,7 +11018,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a multi-role pool.</summary>
+        /// <summary>Create or update a multi-role pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -11100,7 +11068,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a multi-role pool.</summary>
+        /// <summary>Create or update a multi-role pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the multi-role pool.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -11245,7 +11213,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update an App Service Environment.</summary>
+        /// <summary>Create or update an App Service Environment.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Configuration details of the App Service Environment.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -11305,7 +11273,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a worker pool.</summary>
+        /// <summary>Create or update a worker pool.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service Environment.</param>
         /// <param name="workerPoolName">Name of the worker pool.</param>
@@ -11357,7 +11325,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a worker pool.</summary>
+        /// <summary>Create or update a worker pool.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the worker pool.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -11596,7 +11564,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates an App Service Plan.</summary>
+        /// <summary>Creates or updates an App Service Plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -11644,7 +11612,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates an App Service Plan.</summary>
+        /// <summary>Creates or updates an App Service Plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of the App Service plan.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -11702,9 +11670,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Create or update a Virtual Network route in an App Service plan.
-        /// </summary>
+        /// <summary>Create or update a Virtual Network route in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -11760,9 +11726,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Create or update a Virtual Network route in an App Service plan.
-        /// </summary>
+        /// <summary>Create or update a Virtual Network route in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Definition of the Virtual Network route.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -12098,7 +12062,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete an App Service plan.</summary>
+        /// <summary>Delete an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -12142,7 +12106,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a Hybrid Connection in use in an App Service plan.</summary>
+        /// <summary>Delete a Hybrid Connection in use in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="namespaceName">Name of the Service Bus namespace.</param>
@@ -12192,7 +12156,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a Hybrid Connection in use in an App Service plan.</summary>
+        /// <summary>Delete a Hybrid Connection in use in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -12338,7 +12302,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete an App Service plan.</summary>
+        /// <summary>Delete an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -12392,7 +12356,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a Virtual Network route in an App Service plan.</summary>
+        /// <summary>Delete a Virtual Network route in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -12442,7 +12406,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a Virtual Network route in an App Service plan.</summary>
+        /// <summary>Delete a Virtual Network route in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -12666,7 +12630,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get an App Service plan.</summary>
+        /// <summary>Get an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -12710,7 +12674,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve a Hybrid Connection in use in an App Service plan.</summary>
+        /// <summary>Retrieve a Hybrid Connection in use in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="namespaceName">Name of the Service Bus namespace.</param>
@@ -12759,9 +12723,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the maximum number of Hybrid Connections allowed in an App Service plan.
-        /// </summary>
+        /// <summary>Get the maximum number of Hybrid Connections allowed in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -12805,9 +12767,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the maximum number of Hybrid Connections allowed in an App Service plan.
-        /// </summary>
+        /// <summary>Get the maximum number of Hybrid Connections allowed in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -12936,7 +12896,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve a Hybrid Connection in use in an App Service plan.</summary>
+        /// <summary>Retrieve a Hybrid Connection in use in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -13072,7 +13032,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a Virtual Network route in an App Service plan.</summary>
+        /// <summary>Get a Virtual Network route in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -13122,7 +13082,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a Virtual Network route in an App Service plan.</summary>
+        /// <summary>Get a Virtual Network route in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -13266,7 +13226,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all selectable SKUs for a given App Service Plan</summary>
+        /// <summary>Gets all selectable SKUs for a given App Service Plan</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of App Service Plan</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -13310,7 +13270,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all selectable SKUs for a given App Service Plan</summary>
+        /// <summary>Gets all selectable SKUs for a given App Service Plan</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -13437,7 +13397,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get an App Service plan.</summary>
+        /// <summary>Get an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -13491,7 +13451,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a Virtual Network associated with an App Service plan.</summary>
+        /// <summary>Get a Virtual Network associated with an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -13538,7 +13498,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a Virtual Network associated with an App Service plan.</summary>
+        /// <summary>Get a Virtual Network associated with an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -13679,7 +13639,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a Virtual Network gateway.</summary>
+        /// <summary>Get a Virtual Network gateway.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -13728,7 +13688,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a Virtual Network gateway.</summary>
+        /// <summary>Get a Virtual Network gateway.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -13944,7 +13904,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service plans for a subscription.</summary>
+        /// <summary>Get all App Service plans for a subscription.</summary>
         /// <param name="detailed">Specify <code>true</code> to return all App Service plan properties. The default is <code>false</code>,
         /// which returns a subset of the properties.
         /// Retrieval of all properties may increase the API latency.</param>
@@ -13987,7 +13947,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service plans in a resource group.</summary>
+        /// <summary>Get all App Service plans in a resource group.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -14028,7 +13988,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service plans in a resource group.</summary>
+        /// <summary>Get all App Service plans in a resource group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -14150,7 +14110,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all capabilities of an App Service plan.</summary>
+        /// <summary>List all capabilities of an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -14194,7 +14154,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all capabilities of an App Service plan.</summary>
+        /// <summary>List all capabilities of an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -14321,7 +14281,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the send key name and value of a Hybrid Connection.</summary>
+        /// <summary>Get the send key name and value of a Hybrid Connection.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="namespaceName">The name of the Service Bus namespace.</param>
@@ -14371,7 +14331,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the send key name and value of a Hybrid Connection.</summary>
+        /// <summary>Get the send key name and value of a Hybrid Connection.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -14510,7 +14470,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve all Hybrid Connections in use in an App Service plan.</summary>
+        /// <summary>Retrieve all Hybrid Connections in use in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -14554,7 +14514,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Retrieve all Hybrid Connections in use in an App Service plan.</summary>
+        /// <summary>Retrieve all Hybrid Connections in use in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -14684,7 +14644,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get all routes that are associated with a Virtual Network in an App Service plan.
+        /// Get all routes that are associated with a Virtual Network in an App Service plan.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
@@ -14733,7 +14693,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get all routes that are associated with a Virtual Network in an App Service plan.
+        /// Get all routes that are associated with a Virtual Network in an App Service plan.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -14866,7 +14826,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets server farm usage information</summary>
+        /// <summary>Gets server farm usage information</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of App Service Plan</param>
         /// <param name="Filter">Return only usages/metrics specified in the filter. Filter conforms to odata syntax. Example: $filter=(name.value
@@ -14914,7 +14874,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets server farm usage information</summary>
+        /// <summary>Gets server farm usage information</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="Filter">Return only usages/metrics specified in the filter. Filter conforms to odata syntax. Example: $filter=(name.value
         /// eq 'Metric1' or name.value eq 'Metric2').</param>
@@ -15048,7 +15008,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all App Service plans for a subscription.</summary>
+        /// <summary>Get all App Service plans for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="detailed">Specify <code>true</code> to return all App Service plan properties. The default is <code>false</code>,
         /// which returns a subset of the properties.
@@ -15101,7 +15061,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all Virtual Networks associated with an App Service plan.</summary>
+        /// <summary>Get all Virtual Networks associated with an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -15145,7 +15105,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all Virtual Networks associated with an App Service plan.</summary>
+        /// <summary>Get all Virtual Networks associated with an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -15272,7 +15232,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all apps associated with an App Service plan.</summary>
+        /// <summary>Get all apps associated with an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="SkipToken">Skip to a web app in the list of webapps associated with app service plan. If specified, the resulting
@@ -15327,9 +15287,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get all apps that use a Hybrid Connection in an App Service Plan.
-        /// </summary>
+        /// <summary>Get all apps that use a Hybrid Connection in an App Service Plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="namespaceName">Name of the Hybrid Connection namespace.</param>
@@ -15379,9 +15337,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get all apps that use a Hybrid Connection in an App Service Plan.
-        /// </summary>
+        /// <summary>Get all apps that use a Hybrid Connection in an App Service Plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -15520,7 +15476,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all apps associated with an App Service plan.</summary>
+        /// <summary>Get all apps associated with an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="SkipToken">Skip to a web app in the list of webapps associated with app service plan. If specified, the resulting
         /// list will contain web apps starting from (including) the skipToken. Otherwise, the resulting list contains web apps from
@@ -15735,7 +15691,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reboot a worker machine in an App Service plan.</summary>
+        /// <summary>Reboot a worker machine in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="workerName">Name of worker machine, which typically starts with RD.</param>
@@ -15782,7 +15738,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reboot a worker machine in an App Service plan.</summary>
+        /// <summary>Reboot a worker machine in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -15914,7 +15870,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restart all apps in an App Service plan.</summary>
+        /// <summary>Restart all apps in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="softRestart">Specify <code>true</code> to perform a soft restart, applies the configuration settings and
@@ -15962,7 +15918,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restart all apps in an App Service plan.</summary>
+        /// <summary>Restart all apps in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="softRestart">Specify <code>true</code> to perform a soft restart, applies the configuration settings and
         /// restarts the apps if necessary. The default is <code>false</code>, which always restarts and reprovisions the apps</param>
@@ -16095,7 +16051,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates an App Service Plan.</summary>
+        /// <summary>Creates or updates an App Service Plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -16144,7 +16100,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates an App Service Plan.</summary>
+        /// <summary>Creates or updates an App Service Plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of the App Service plan.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -16203,7 +16159,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Update a Virtual Network gateway.</summary>
+        /// <summary>Update a Virtual Network gateway.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -16257,7 +16213,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Update a Virtual Network gateway.</summary>
+        /// <summary>Update a Virtual Network gateway.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Definition of the gateway.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -16401,9 +16357,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Create or update a Virtual Network route in an App Service plan.
-        /// </summary>
+        /// <summary>Create or update a Virtual Network route in an App Service plan.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the App Service plan.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -16459,9 +16413,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Create or update a Virtual Network route in an App Service plan.
-        /// </summary>
+        /// <summary>Create or update a Virtual Network route in an App Service plan.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Definition of the Virtual Network route.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -19869,7 +19821,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
+        /// Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
         /// </summary>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -19906,7 +19858,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
+        /// Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -20019,7 +19971,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate.</summary>
+        /// <summary>Create or update a certificate.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the certificate.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -20067,7 +20019,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate.</summary>
+        /// <summary>Create or update a certificate.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of certificate, if it exists already.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -20201,7 +20153,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a certificate.</summary>
+        /// <summary>Delete a certificate.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the certificate.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -20245,7 +20197,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a certificate.</summary>
+        /// <summary>Delete a certificate.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -20379,7 +20331,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a certificate.</summary>
+        /// <summary>Get a certificate.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the certificate.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -20422,7 +20374,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a certificate.</summary>
+        /// <summary>Get a certificate.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -20548,7 +20500,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all certificates for a subscription.</summary>
+        /// <summary>Get all certificates for a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -20586,7 +20538,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all certificates in a resource group.</summary>
+        /// <summary>Get all certificates in a resource group.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -20627,7 +20579,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all certificates in a resource group.</summary>
+        /// <summary>Get all certificates in a resource group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -20749,7 +20701,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all certificates for a subscription.</summary>
+        /// <summary>Get all certificates for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -20863,7 +20815,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate.</summary>
+        /// <summary>Create or update a certificate.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the certificate.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -20911,7 +20863,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create or update a certificate.</summary>
+        /// <summary>Create or update a certificate.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of certificate, if it exists already.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -21045,7 +20997,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Check if a resource name is available.</summary>
+        /// <summary>Check if a resource name is available.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Name availability request.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -21088,7 +21040,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Check if a resource name is available.</summary>
+        /// <summary>Check if a resource name is available.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Name availability request.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -22555,7 +22507,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get deleted app for a subscription at location.</summary>
+        /// <summary>Get deleted app for a subscription at location.</summary>
         /// <param name="location"></param>
         /// <param name="deletedSiteId">The numeric ID of the deleted app, e.g. 12345</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -22598,7 +22550,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get deleted app for a subscription at location.</summary>
+        /// <summary>Get deleted app for a subscription at location.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -22723,7 +22675,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all deleted apps for a subscription.</summary>
+        /// <summary>Get all deleted apps for a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -22761,7 +22713,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all deleted apps for a subscription at location</summary>
+        /// <summary>Get all deleted apps for a subscription at location</summary>
         /// <param name="location"></param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -22802,7 +22754,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all deleted apps for a subscription at location</summary>
+        /// <summary>Get all deleted apps for a subscription at location</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -22921,7 +22873,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all deleted apps for a subscription.</summary>
+        /// <summary>Get all deleted apps for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -23035,7 +22987,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Analysis</summary>
+        /// <summary>Execute Analysis</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Category Name</param>
@@ -23094,7 +23046,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Analysis</summary>
+        /// <summary>Execute Analysis</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Category Name</param>
@@ -23156,7 +23108,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Analysis</summary>
+        /// <summary>Execute Analysis</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="startTime">Start Time</param>
         /// <param name="endTime">End Time</param>
@@ -23312,7 +23264,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Analysis</summary>
+        /// <summary>Execute Analysis</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="startTime">Start Time</param>
         /// <param name="endTime">End Time</param>
@@ -23463,7 +23415,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Detector</summary>
+        /// <summary>Execute Detector</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="detectorName">Detector Resource Name</param>
@@ -23522,7 +23474,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Detector</summary>
+        /// <summary>Execute Detector</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="detectorName">Detector Resource Name</param>
@@ -23584,7 +23536,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Detector</summary>
+        /// <summary>Execute Detector</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="startTime">Start Time</param>
         /// <param name="endTime">End Time</param>
@@ -23740,7 +23692,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Execute Detector</summary>
+        /// <summary>Execute Detector</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="startTime">Start Time</param>
         /// <param name="endTime">End Time</param>
@@ -23891,7 +23843,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Hosting Environment Detector Response</summary>
+        /// <summary>Get Hosting Environment Detector Response</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">App Service Environment Name</param>
         /// <param name="detectorName">Detector Resource Name</param>
@@ -23946,7 +23898,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Hosting Environment Detector Response</summary>
+        /// <summary>Get Hosting Environment Detector Response</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="startTime">Start Time</param>
         /// <param name="endTime">End Time</param>
@@ -24093,7 +24045,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analysis</summary>
+        /// <summary>Get Site Analysis</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -24142,7 +24094,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analysis</summary>
+        /// <summary>Get Site Analysis</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -24194,7 +24146,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analysis</summary>
+        /// <summary>Get Site Analysis</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -24335,7 +24287,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analysis</summary>
+        /// <summary>Get Site Analysis</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -24471,7 +24423,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detector</summary>
+        /// <summary>Get Detector</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -24520,7 +24472,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get site detector response</summary>
+        /// <summary>Get site detector response</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="detectorName">Detector Resource Name</param>
@@ -24575,7 +24527,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get site detector response</summary>
+        /// <summary>Get site detector response</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="detectorName">Detector Resource Name</param>
@@ -24633,7 +24585,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get site detector response</summary>
+        /// <summary>Get site detector response</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="startTime">Start Time</param>
         /// <param name="endTime">End Time</param>
@@ -24785,7 +24737,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get site detector response</summary>
+        /// <summary>Get site detector response</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="startTime">Start Time</param>
         /// <param name="endTime">End Time</param>
@@ -24930,7 +24882,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detector</summary>
+        /// <summary>Get Detector</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -24982,7 +24934,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detector</summary>
+        /// <summary>Get Detector</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -25123,7 +25075,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detector</summary>
+        /// <summary>Get Detector</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -25259,7 +25211,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Category</summary>
+        /// <summary>Get Diagnostics Category</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -25305,7 +25257,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Category</summary>
+        /// <summary>Get Diagnostics Category</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -25354,7 +25306,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Category</summary>
+        /// <summary>Get Diagnostics Category</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -25492,7 +25444,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Category</summary>
+        /// <summary>Get Diagnostics Category</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -25625,7 +25577,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List Hosting Environment Detector Responses</summary>
+        /// <summary>List Hosting Environment Detector Responses</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site Name</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -25669,7 +25621,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List Hosting Environment Detector Responses</summary>
+        /// <summary>List Hosting Environment Detector Responses</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -25798,7 +25750,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analyses</summary>
+        /// <summary>Get Site Analyses</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -25845,7 +25797,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analyses</summary>
+        /// <summary>Get Site Analyses</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -25895,7 +25847,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analyses</summary>
+        /// <summary>Get Site Analyses</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -26032,7 +25984,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Site Analyses</summary>
+        /// <summary>Get Site Analyses</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -26164,7 +26116,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List Site Detector Responses</summary>
+        /// <summary>List Site Detector Responses</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -26208,7 +26160,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List Site Detector Responses</summary>
+        /// <summary>List Site Detector Responses</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="slot">Slot Name</param>
@@ -26255,7 +26207,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List Site Detector Responses</summary>
+        /// <summary>List Site Detector Responses</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -26389,7 +26341,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List Site Detector Responses</summary>
+        /// <summary>List Site Detector Responses</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -26518,7 +26470,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detectors</summary>
+        /// <summary>Get Detectors</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -26565,7 +26517,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detectors</summary>
+        /// <summary>Get Detectors</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="diagnosticCategory">Diagnostic Category</param>
@@ -26615,7 +26567,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detectors</summary>
+        /// <summary>Get Detectors</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -26752,7 +26704,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Detectors</summary>
+        /// <summary>Get Detectors</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -26884,7 +26836,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Categories</summary>
+        /// <summary>Get Diagnostics Categories</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -26928,7 +26880,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Categories</summary>
+        /// <summary>Get Diagnostics Categories</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site Name</param>
         /// <param name="slot">Slot Name</param>
@@ -26975,7 +26927,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Categories</summary>
+        /// <summary>Get Diagnostics Categories</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -27109,7 +27061,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get Diagnostics Categories</summary>
+        /// <summary>Get Diagnostics Categories</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -27239,7 +27191,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
+        /// Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
         /// </summary>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -27276,7 +27228,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
+        /// Implements Csm operations Api to exposes the list of available Csm Apis under the resource provider
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -27389,7 +27341,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Check if a domain is available for registration.</summary>
+        /// <summary>Check if a domain is available for registration.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Name of the domain.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -27432,7 +27384,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Check if a domain is available for registration.</summary>
+        /// <summary>Check if a domain is available for registration.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Name of the domain.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -27554,7 +27506,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates a domain.</summary>
+        /// <summary>Creates or updates a domain.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of the domain.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -27603,7 +27555,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates an ownership identifier for a domain or updates identifier details for an existing identifer
+        /// Creates an ownership identifier for a domain or updates identifier details for an existing identifier
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of domain.</param>
@@ -27656,7 +27608,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates an ownership identifier for a domain or updates identifier details for an existing identifer
+        /// Creates an ownership identifier for a domain or updates identifier details for an existing identifier
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the domain ownership properties.</param>
@@ -27798,7 +27750,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates a domain.</summary>
+        /// <summary>Creates or updates a domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Domain registration information.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -28031,7 +27983,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a domain.</summary>
+        /// <summary>Delete a domain.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of the domain.</param>
         /// <param name="forceHardDeleteDomain">Specify <code>true</code> to delete the domain immediately. The default is <code>false</code>
@@ -28079,7 +28031,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete ownership identifier for domain</summary>
+        /// <summary>Delete ownership identifier for domain</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of domain.</param>
         /// <param name="name">Name of identifier.</param>
@@ -28126,7 +28078,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete ownership identifier for domain</summary>
+        /// <summary>Delete ownership identifier for domain</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -28265,7 +28217,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a domain.</summary>
+        /// <summary>Delete a domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="forceHardDeleteDomain">Specify <code>true</code> to delete the domain immediately. The default is <code>false</code>
         /// which deletes the domain after 24 hours.</param>
@@ -28405,7 +28357,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a domain.</summary>
+        /// <summary>Get a domain.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of the domain.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -28448,9 +28400,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Generate a single sign-on request for the domain management portal.
-        /// </summary>
+        /// <summary>Generate a single sign-on request for the domain management portal.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -28488,9 +28438,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Generate a single sign-on request for the domain management portal.
-        /// </summary>
+        /// <summary>Generate a single sign-on request for the domain management portal.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -28604,7 +28552,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get ownership identifier for domain</summary>
+        /// <summary>Get ownership identifier for domain</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of domain.</param>
         /// <param name="name">Name of identifier.</param>
@@ -28650,7 +28598,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get ownership identifier for domain</summary>
+        /// <summary>Get ownership identifier for domain</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -28781,7 +28729,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a domain.</summary>
+        /// <summary>Get a domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -28907,7 +28855,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all domains in a subscription.</summary>
+        /// <summary>Get all domains in a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -28945,7 +28893,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all domains in a resource group.</summary>
+        /// <summary>Get all domains in a resource group.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -28986,7 +28934,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all domains in a resource group.</summary>
+        /// <summary>Get all domains in a resource group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -29108,7 +29056,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists domain ownership identifiers.</summary>
+        /// <summary>Lists domain ownership identifiers.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of domain.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -29152,7 +29100,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists domain ownership identifiers.</summary>
+        /// <summary>Lists domain ownership identifiers.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -29279,7 +29227,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get domain name recommendations based on keywords.</summary>
+        /// <summary>Get domain name recommendations based on keywords.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Search parameters for domain name recommendations.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -29322,7 +29270,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get domain name recommendations based on keywords.</summary>
+        /// <summary>Get domain name recommendations based on keywords.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Search parameters for domain name recommendations.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -29444,7 +29392,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all domains in a subscription.</summary>
+        /// <summary>Get all domains in a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -29558,7 +29506,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Renew a domain.</summary>
+        /// <summary>Renew a domain.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of the domain.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -29604,7 +29552,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Renew a domain.</summary>
+        /// <summary>Renew a domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -29747,7 +29695,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates a domain.</summary>
+        /// <summary>Creates or updates a domain.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of the domain.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -29797,7 +29745,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates an ownership identifier for a domain or updates identifier details for an existing identifer
+        /// Creates an ownership identifier for a domain or updates identifier details for an existing identifier
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="domainName">Name of domain.</param>
@@ -29850,7 +29798,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates an ownership identifier for a domain or updates identifier details for an existing identifer
+        /// Creates an ownership identifier for a domain or updates identifier details for an existing identifier
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the domain ownership properties.</param>
@@ -29990,7 +29938,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates a domain.</summary>
+        /// <summary>Creates or updates a domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Domain registration information.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -30133,7 +30081,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets publishing user</summary>
+        /// <summary>Gets publishing user</summary>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
         /// elsewhere).</param>
@@ -30168,7 +30116,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets publishing user</summary>
+        /// <summary>Gets publishing user</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -30278,7 +30226,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets source control token</summary>
+        /// <summary>Gets source control token</summary>
         /// <param name="sourceControlType">Type of source control</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -30315,7 +30263,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets source control token</summary>
+        /// <summary>Gets source control token</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -30428,7 +30376,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets list of available geo regions plus ministamps</summary>
+        /// <summary>Gets list of available geo regions plus ministamps</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -30466,7 +30414,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets list of available geo regions plus ministamps</summary>
+        /// <summary>Gets list of available geo regions plus ministamps</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -30580,7 +30528,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a list of meters for a given location.</summary>
+        /// <summary>Gets a list of meters for a given location.</summary>
         /// <param name="billingLocation">Azure Location of billable resource</param>
         /// <param name="osType">App Service OS type meters used for</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -30624,7 +30572,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a list of meters for a given location.</summary>
+        /// <summary>Gets a list of meters for a given location.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="billingLocation">Azure Location of billable resource</param>
         /// <param name="osType">App Service OS type meters used for</param>
@@ -30748,7 +30696,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a list of available geographical regions.</summary>
+        /// <summary>Get a list of available geographical regions.</summary>
         /// <param name="sku">Name of SKU used to filter the regions.</param>
         /// <param name="linuxWorkersEnabled">Specify <code>true</code> if you want to filter to only regions that support Linux workers.</param>
         /// <param name="xenonWorkersEnabled">Specify <code>true</code> if you want to filter to only regions that support Xenon workers.</param>
@@ -30799,7 +30747,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a list of available geographical regions.</summary>
+        /// <summary>Get a list of available geographical regions.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="sku">Name of SKU used to filter the regions.</param>
         /// <param name="linuxWorkersEnabled">Specify <code>true</code> if you want to filter to only regions that support Linux workers.</param>
@@ -30933,7 +30881,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all premier add-on offers.</summary>
+        /// <summary>List all premier add-on offers.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -30971,7 +30919,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all premier add-on offers.</summary>
+        /// <summary>List all premier add-on offers.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -31085,7 +31033,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all apps that are assigned to a hostname.</summary>
+        /// <summary>List all apps that are assigned to a hostname.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Hostname information.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -31128,7 +31076,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all apps that are assigned to a hostname.</summary>
+        /// <summary>List all apps that are assigned to a hostname.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Hostname information.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -31252,7 +31200,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all SKUs.</summary>
+        /// <summary>List all SKUs.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -31290,7 +31238,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all SKUs.</summary>
+        /// <summary>List all SKUs.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -31404,7 +31352,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the source controls available for Azure websites.</summary>
+        /// <summary>Gets the source controls available for Azure websites.</summary>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
         /// elsewhere).</param>
@@ -31439,7 +31387,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the source controls available for Azure websites.</summary>
+        /// <summary>Gets the source controls available for Azure websites.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -32084,7 +32032,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Move resources between resource groups.</summary>
+        /// <summary>Move resources between resource groups.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Object that represents the resource to move.</param>
@@ -32130,7 +32078,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Move resources between resource groups.</summary>
+        /// <summary>Move resources between resource groups.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Object that represents the resource to move.</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -32541,7 +32489,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available application frameworks and their versions</summary>
+        /// <summary>Get available application frameworks and their versions</summary>
         /// <param name="osTypeSelected"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -32579,7 +32527,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available application frameworks and their versions</summary>
+        /// <summary>Get available application frameworks and their versions</summary>
         /// <param name="osTypeSelected"></param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -32620,7 +32568,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available application frameworks and their versions</summary>
+        /// <summary>Get available application frameworks and their versions</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="osTypeSelected"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -32739,7 +32687,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get available application frameworks and their versions</summary>
+        /// <summary>Get available application frameworks and their versions</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="osTypeSelected"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -32854,7 +32802,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets all available operations for the Microsoft.Web resource provider. Also exposes resource metric definitions
+        /// Gets all available operations for the Microsoft.Web resource provider. Also exposes resource metric definitions
         /// </summary>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -32891,7 +32839,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets all available operations for the Microsoft.Web resource provider. Also exposes resource metric definitions
+        /// Gets all available operations for the Microsoft.Web resource provider. Also exposes resource metric definitions
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -33002,7 +32950,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disable all recommendations for an app.</summary>
+        /// <summary>Disable all recommendations for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="environmentName">Name of the app.</param>
         /// <param name="hostingEnvironmentName"></param>
@@ -33049,7 +32997,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disable all recommendations for an app.</summary>
+        /// <summary>Disable all recommendations for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="environmentName">Name of the app.</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -33183,7 +33131,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disable all recommendations for an app.</summary>
+        /// <summary>Disable all recommendations for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -33227,7 +33175,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disable all recommendations for an app.</summary>
+        /// <summary>Disable all recommendations for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -33354,7 +33302,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disables the specific rule for a web site permanently.</summary>
+        /// <summary>Disables the specific rule for a web site permanently.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="environmentName">Site name</param>
         /// <param name="name">Rule name</param>
@@ -33404,7 +33352,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disables the specific rule for a web site permanently.</summary>
+        /// <summary>Disables the specific rule for a web site permanently.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="environmentName">Site name</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -33543,7 +33491,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disables the specific rule for a web site permanently.</summary>
+        /// <summary>Disables the specific rule for a web site permanently.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Site name</param>
         /// <param name="name">Rule name</param>
@@ -33590,7 +33538,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Disables the specific rule for a web site permanently.</summary>
+        /// <summary>Disables the specific rule for a web site permanently.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -33725,7 +33673,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Disables the specified rule so it will not apply to a subscription in the future.
+        /// Disables the specified rule so it will not apply to a subscription in the future.
         /// </summary>
         /// <param name="name">Rule name</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -33768,7 +33716,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Disables the specified rule so it will not apply to a subscription in the future.
+        /// Disables the specified rule so it will not apply to a subscription in the future.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -33890,7 +33838,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a recommendation rule for an app.</summary>
+        /// <summary>Get a recommendation rule for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="hostingEnvironmentName">Name of the hosting environment.</param>
         /// <param name="name">Name of the recommendation.</param>
@@ -33943,7 +33891,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a recommendation rule for an app.</summary>
+        /// <summary>Get a recommendation rule for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="updateSeen">Specify <code>true</code> to update the last-seen timestamp of the recommendation object.</param>
         /// <param name="recommendationId">The GUID of the recommendation object if you query an expired one. You don't need to specify
@@ -34087,7 +34035,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a recommendation rule for an app.</summary>
+        /// <summary>Get a recommendation rule for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Name of the app.</param>
         /// <param name="name">Name of the recommendation.</param>
@@ -34140,7 +34088,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a recommendation rule for an app.</summary>
+        /// <summary>Get a recommendation rule for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="updateSeen">Specify <code>true</code> to update the last-seen timestamp of the recommendation object.</param>
         /// <param name="recommendationId">The GUID of the recommendation object if you query an expired one. You don't need to specify
@@ -34284,7 +34232,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all recommendations for a subscription.</summary>
+        /// <summary>List all recommendations for a subscription.</summary>
         /// <param name="featured">Specify <code>true</code> to return only the most critical recommendations. The default is <code>false</code>,
         /// which returns all recommendations.</param>
         /// <param name="Filter">Filter is specified by using OData syntax. Example: $filter=channel eq 'Api' or channel eq 'Notification'
@@ -34330,9 +34278,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get past recommendations for an app, optionally specified by the time range.
-        /// </summary>
+        /// <summary>Get past recommendations for an app, optionally specified by the time range.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="hostingEnvironmentName">Name of the hosting environment.</param>
         /// <param name="expiredOnly">Specify <code>false</code> to return all recommendations. The default is <code>true</code>,
@@ -34384,9 +34330,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get past recommendations for an app, optionally specified by the time range.
-        /// </summary>
+        /// <summary>Get past recommendations for an app, optionally specified by the time range.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="expiredOnly">Specify <code>false</code> to return all recommendations. The default is <code>true</code>,
         /// which returns only expired recommendations.</param>
@@ -34528,9 +34472,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get past recommendations for an app, optionally specified by the time range.
-        /// </summary>
+        /// <summary>Get past recommendations for an app, optionally specified by the time range.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Name of the app.</param>
         /// <param name="expiredOnly">Specify <code>false</code> to return all recommendations. The default is <code>true</code>,
@@ -34582,9 +34524,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get past recommendations for an app, optionally specified by the time range.
-        /// </summary>
+        /// <summary>Get past recommendations for an app, optionally specified by the time range.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="expiredOnly">Specify <code>false</code> to return all recommendations. The default is <code>true</code>,
         /// which returns only expired recommendations.</param>
@@ -34724,7 +34664,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all recommendations for an app.</summary>
+        /// <summary>Get all recommendations for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="hostingEnvironmentName">Name of the app.</param>
         /// <param name="featured">Specify <code>true</code> to return only the most critical recommendations. The default is <code>false</code>,
@@ -34776,7 +34716,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all recommendations for an app.</summary>
+        /// <summary>Get all recommendations for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="featured">Specify <code>true</code> to return only the most critical recommendations. The default is <code>false</code>,
         /// which returns all recommendations.</param>
@@ -34918,7 +34858,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all recommendations for an app.</summary>
+        /// <summary>Get all recommendations for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Name of the app.</param>
         /// <param name="featured">Specify <code>true</code> to return only the most critical recommendations. The default is <code>false</code>,
@@ -34970,7 +34910,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all recommendations for an app.</summary>
+        /// <summary>Get all recommendations for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="featured">Specify <code>true</code> to return only the most critical recommendations. The default is <code>false</code>,
         /// which returns all recommendations.</param>
@@ -35112,7 +35052,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List all recommendations for a subscription.</summary>
+        /// <summary>List all recommendations for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="featured">Specify <code>true</code> to return only the most critical recommendations. The default is <code>false</code>,
         /// which returns all recommendations.</param>
@@ -35239,7 +35179,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reset all recommendation opt-out settings for a subscription.</summary>
+        /// <summary>Reset all recommendation opt-out settings for a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -35277,7 +35217,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reset all recommendation opt-out settings for an app.</summary>
+        /// <summary>Reset all recommendation opt-out settings for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="environmentName">Name of the app.</param>
         /// <param name="hostingEnvironmentName"></param>
@@ -35324,7 +35264,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reset all recommendation opt-out settings for an app.</summary>
+        /// <summary>Reset all recommendation opt-out settings for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="environmentName">Name of the app.</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -35458,7 +35398,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reset all recommendation opt-out settings for an app.</summary>
+        /// <summary>Reset all recommendation opt-out settings for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="siteName">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -35502,7 +35442,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reset all recommendation opt-out settings for an app.</summary>
+        /// <summary>Reset all recommendation opt-out settings for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -35631,7 +35571,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reset all recommendation opt-out settings for a subscription.</summary>
+        /// <summary>Reset all recommendation opt-out settings for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -35745,9 +35685,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site
-        /// </summary>
+        /// <summary>Gets the category of ResourceHealthMetadata to use for the given site</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -35791,9 +35729,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site
-        /// </summary>
+        /// <summary>Gets the category of ResourceHealthMetadata to use for the given site</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -35840,9 +35776,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site
-        /// </summary>
+        /// <summary>Gets the category of ResourceHealthMetadata to use for the given site</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -35974,9 +35908,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site
-        /// </summary>
+        /// <summary>Gets the category of ResourceHealthMetadata to use for the given site</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -36103,9 +36035,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List all ResourceHealthMetadata for all sites in the subscription.
-        /// </summary>
+        /// <summary>List all ResourceHealthMetadata for all sites in the subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -36144,7 +36074,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List all ResourceHealthMetadata for all sites in the resource group in the subscription.
+        /// List all ResourceHealthMetadata for all sites in the resource group in the subscription.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -36187,7 +36117,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List all ResourceHealthMetadata for all sites in the resource group in the subscription.
+        /// List all ResourceHealthMetadata for all sites in the resource group in the subscription.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -36313,7 +36243,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site as a collection
+        /// Gets the category of ResourceHealthMetadata to use for the given site as a collection
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
@@ -36359,7 +36289,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site as a collection
+        /// Gets the category of ResourceHealthMetadata to use for the given site as a collection
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
@@ -36408,7 +36338,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site as a collection
+        /// Gets the category of ResourceHealthMetadata to use for the given site as a collection
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -36544,7 +36474,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the category of ResourceHealthMetadata to use for the given site as a collection
+        /// Gets the category of ResourceHealthMetadata to use for the given site as a collection
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -36672,9 +36602,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List all ResourceHealthMetadata for all sites in the subscription.
-        /// </summary>
+        /// <summary>List all ResourceHealthMetadata for all sites in the subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -36933,7 +36861,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new static site in an existing resource group, or updates an existing static site.
+        /// Creates a new static site in an existing resource group, or updates an existing static site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site to create or update.</param>
@@ -36983,9 +36911,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Creates or updates the function app settings of a static site build.
-        /// </summary>
+        /// <summary>Creates or updates the function app settings of a static site build.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="prId">The stage site identifier.</param>
@@ -37038,9 +36964,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Creates or updates the function app settings of a static site build.
-        /// </summary>
+        /// <summary>Creates or updates the function app settings of a static site build.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">String dictionary resource.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -37191,7 +37115,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new static site custom domain in an existing resource group and static site.
+        /// Creates a new static site custom domain in an existing resource group and static site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
@@ -37240,7 +37164,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new static site custom domain in an existing resource group and static site.
+        /// Creates a new static site custom domain in an existing resource group and static site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -37382,7 +37306,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates the function app settings of a static site.</summary>
+        /// <summary>Creates or updates the function app settings of a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -37432,7 +37356,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates or updates the function app settings of a static site.</summary>
+        /// <summary>Creates or updates the function app settings of a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">String dictionary resource.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -37578,7 +37502,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new static site in an existing resource group, or updates an existing static site.
+        /// Creates a new static site in an existing resource group, or updates an existing static site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the staticsite properties. See example.</param>
@@ -37721,7 +37645,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates an invitation link for a user with the role</summary>
+        /// <summary>Creates an invitation link for a user with the role</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -37770,7 +37694,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates an invitation link for a user with the role</summary>
+        /// <summary>Creates an invitation link for a user with the role</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Static sites user roles invitation resource.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -37907,7 +37831,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a static site.</summary>
+        /// <summary>Deletes a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site to delete.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -37951,7 +37875,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a static site build.</summary>
+        /// <summary>Deletes a static site build.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="prId">The stage site identifier.</param>
@@ -37998,7 +37922,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a static site build.</summary>
+        /// <summary>Deletes a static site build.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -38137,7 +38061,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a custom domain.</summary>
+        /// <summary>Deletes a custom domain.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="domainName">The custom domain to delete.</param>
@@ -38184,7 +38108,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a custom domain.</summary>
+        /// <summary>Deletes a custom domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -38325,7 +38249,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the user entry from the static site.</summary>
+        /// <summary>Deletes the user entry from the static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the staticsite.</param>
         /// <param name="authprovider">The auth provider for this user.</param>
@@ -38374,7 +38298,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the user entry from the static site.</summary>
+        /// <summary>Deletes the user entry from the static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -38510,7 +38434,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a static site.</summary>
+        /// <summary>Deletes a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -38644,7 +38568,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Detaches a static site.</summary>
+        /// <summary>Detaches a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site to detach.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -38689,7 +38613,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Detaches a static site.</summary>
+        /// <summary>Detaches a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -38824,7 +38748,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a static site.</summary>
+        /// <summary>Gets the details of a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -38867,7 +38791,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a static site build.</summary>
+        /// <summary>Gets the details of a static site build.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="prId">The stage site identifier.</param>
@@ -38913,7 +38837,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a static site build.</summary>
+        /// <summary>Gets the details of a static site build.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -39044,7 +38968,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all static site builds for a particular static site.</summary>
+        /// <summary>Gets all static site builds for a particular static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -39088,7 +39012,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all static site builds for a particular static site.</summary>
+        /// <summary>Gets all static site builds for a particular static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -39215,7 +39139,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a static site.</summary>
+        /// <summary>Gets the details of a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -39341,7 +39265,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all static sites in the specified resource group.</summary>
+        /// <summary>Gets all static sites in the specified resource group.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -39382,7 +39306,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all static sites in the specified resource group.</summary>
+        /// <summary>Gets all static sites in the specified resource group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -39506,7 +39430,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all Static Sites for a subscription.</summary>
+        /// <summary>Get all Static Sites for a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -39544,7 +39468,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of a static site.</summary>
+        /// <summary>Gets the application settings of a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="prId">The stage site identifier.</param>
@@ -39592,7 +39516,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of a static site.</summary>
+        /// <summary>Gets the application settings of a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -39734,7 +39658,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the functions of a particular static site build.</summary>
+        /// <summary>Gets the functions of a particular static site build.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="prId">The stage site identifier.</param>
@@ -39781,7 +39705,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the functions of a particular static site build.</summary>
+        /// <summary>Gets the functions of a particular static site build.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -39915,9 +39839,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all static site custom domains for a particular static site.
-        /// </summary>
+        /// <summary>Gets all static site custom domains for a particular static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site resource to search in.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -39961,9 +39883,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all static site custom domains for a particular static site.
-        /// </summary>
+        /// <summary>Gets all static site custom domains for a particular static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -40092,7 +40012,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of a static site.</summary>
+        /// <summary>Gets the application settings of a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -40137,7 +40057,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of a static site.</summary>
+        /// <summary>Gets the application settings of a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -40274,7 +40194,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the functions of a static site.</summary>
+        /// <summary>Gets the functions of a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -40318,7 +40238,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the functions of a static site.</summary>
+        /// <summary>Gets the functions of a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -40445,7 +40365,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists the secrets for an existing static site.</summary>
+        /// <summary>Lists the secrets for an existing static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -40489,7 +40409,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists the secrets for an existing static site.</summary>
+        /// <summary>Lists the secrets for an existing static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -40616,7 +40536,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the list of users of a static site.</summary>
+        /// <summary>Gets the list of users of a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="authprovider">The auth provider for the users.</param>
@@ -40663,7 +40583,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the list of users of a static site.</summary>
+        /// <summary>Gets the list of users of a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -40795,7 +40715,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all Static Sites for a subscription.</summary>
+        /// <summary>Get all Static Sites for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -40909,7 +40829,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Resets the api key for an existing static site.</summary>
+        /// <summary>Resets the api key for an existing static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -40958,7 +40878,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Resets the api key for an existing static site.</summary>
+        /// <summary>Resets the api key for an existing static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Static Site Reset Properties ARM resource.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -41094,7 +41014,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new static site in an existing resource group, or updates an existing static site.
+        /// Creates a new static site in an existing resource group, or updates an existing static site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site to create or update.</param>
@@ -41144,7 +41064,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a user entry with the listed roles</summary>
+        /// <summary>Updates a user entry with the listed roles</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="authprovider">The auth provider for this user.</param>
@@ -41198,7 +41118,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a user entry with the listed roles</summary>
+        /// <summary>Updates a user entry with the listed roles</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the StaticSiteUser properties. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -41343,7 +41263,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new static site in an existing resource group, or updates an existing static site.
+        /// Creates a new static site in an existing resource group, or updates an existing static site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the staticsite properties. See example.</param>
@@ -41486,9 +41406,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Validates a particular custom domain can be added to a static site.
-        /// </summary>
+        /// <summary>Validates a particular custom domain can be added to a static site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the static site.</param>
         /// <param name="domainName">The custom domain to validate.</param>
@@ -41536,9 +41454,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Validates a particular custom domain can be added to a static site.
-        /// </summary>
+        /// <summary>Validates a particular custom domain can be added to a static site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -44300,7 +44216,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get details of a top-level domain.</summary>
+        /// <summary>Get details of a top-level domain.</summary>
         /// <param name="name">Name of the top-level domain.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -44340,7 +44256,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get details of a top-level domain.</summary>
+        /// <summary>Get details of a top-level domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -44458,7 +44374,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all top-level domains supported for registration.</summary>
+        /// <summary>Get all top-level domains supported for registration.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -44496,9 +44412,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all legal agreements that user needs to accept before purchasing a domain.
-        /// </summary>
+        /// <summary>Gets all legal agreements that user needs to accept before purchasing a domain.</summary>
         /// <param name="name">Name of the top-level domain.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Domain agreement options.</param>
@@ -44544,9 +44458,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all legal agreements that user needs to accept before purchasing a domain.
-        /// </summary>
+        /// <summary>Gets all legal agreements that user needs to accept before purchasing a domain.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Domain agreement options.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -44673,7 +44585,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all top-level domains supported for registration.</summary>
+        /// <summary>Get all top-level domains supported for registration.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -44787,7 +44699,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates publishing user</summary>
+        /// <summary>Updates publishing user</summary>
         /// <param name="body">Details of publishing user</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -44827,7 +44739,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates publishing user</summary>
+        /// <summary>Updates publishing user</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of publishing user</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -44944,7 +44856,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates source control token</summary>
+        /// <summary>Updates source control token</summary>
         /// <param name="sourceControlType">Type of source control</param>
         /// <param name="body">Source control token information</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -44986,7 +44898,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates source control token</summary>
+        /// <summary>Updates source control token</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Source control token information</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -46297,7 +46209,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Validate if a resource can be created.</summary>
+        /// <summary>Validate if a resource can be created.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Request with the resources to validate.</param>
@@ -46343,7 +46255,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Validate whether a resource can be moved.</summary>
+        /// <summary>Validate whether a resource can be moved.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">Object that represents the resource to move.</param>
@@ -46389,7 +46301,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Validate whether a resource can be moved.</summary>
+        /// <summary>Validate whether a resource can be moved.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Object that represents the resource to move.</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -46519,7 +46431,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Validate if a resource can be created.</summary>
+        /// <summary>Validate if a resource can be created.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request with the resources to validate.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -46650,8 +46562,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Verifies if this VNET is compatible with an App Service Environment by analyzing the Network Security
-        /// Group rules.
+        /// Verifies if this VNET is compatible with an App Service Environment by analyzing the Network Security Group rules.
         /// </summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">VNET information</param>
@@ -46696,8 +46607,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Verifies if this VNET is compatible with an App Service Environment by analyzing the Network Security
-        /// Group rules.
+        /// Verifies if this VNET is compatible with an App Service Environment by analyzing the Network Security Group rules.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">VNET information</param>
@@ -46820,7 +46730,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -46871,7 +46781,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -46926,7 +46836,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the edited premier add-on.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -47071,7 +46981,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the edited premier add-on.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -47210,7 +47120,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Analyze a custom hostname.</summary>
+        /// <summary>Analyze a custom hostname.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="hostName">Custom hostname.</param>
@@ -47257,7 +47167,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Analyze a custom hostname.</summary>
+        /// <summary>Analyze a custom hostname.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -47307,7 +47217,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Analyze a custom hostname.</summary>
+        /// <summary>Analyze a custom hostname.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="hostName">Custom hostname.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -47444,7 +47354,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Analyze a custom hostname.</summary>
+        /// <summary>Analyze a custom hostname.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="hostName">Custom hostname.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -47576,9 +47486,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Applies the configuration settings from the target slot onto the current slot.
-        /// </summary>
+        /// <summary>Applies the configuration settings from the target slot onto the current slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -47627,9 +47535,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Applies the configuration settings from the target slot onto the current slot.
-        /// </summary>
+        /// <summary>Applies the configuration settings from the target slot onto the current slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -47764,9 +47670,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Applies the configuration settings from the target slot onto the current slot.
-        /// </summary>
+        /// <summary>Applies the configuration settings from the target slot onto the current slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the source slot. If a slot is not specified, the production slot is used as the source slot.</param>
@@ -47818,9 +47722,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Applies the configuration settings from the target slot onto the current slot.
-        /// </summary>
+        /// <summary>Applies the configuration settings from the target slot onto the current slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -47960,7 +47862,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Approves or rejects a private endpoint connection</summary>
+        /// <summary>Approves or rejects a private endpoint connection</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the site.</param>
         /// <param name="privateEndpointConnectionName"></param>
@@ -48011,7 +47913,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Approves or rejects a private endpoint connection</summary>
+        /// <summary>Approves or rejects a private endpoint connection</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Private Endpoint Connection Approval ARM resource.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -48250,7 +48152,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a backup of an app.</summary>
+        /// <summary>Creates a backup of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -48299,7 +48201,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a backup of an app.</summary>
+        /// <summary>Creates a backup of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will create a backup for the production
@@ -48352,7 +48254,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a backup of an app.</summary>
+        /// <summary>Creates a backup of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Backup configuration. You can use the JSON response from the POST action as input here.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -48493,7 +48395,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a backup of an app.</summary>
+        /// <summary>Creates a backup of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Backup configuration. You can use the JSON response from the POST action as input here.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -48628,7 +48530,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Copies a deployment slot to another deployment slot of an app.</summary>
+        /// <summary>Copies a deployment slot to another deployment slot of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -48678,7 +48580,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Copies a deployment slot to another deployment slot of an app.</summary>
+        /// <summary>Copies a deployment slot to another deployment slot of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name and site config properties to override the source slot
         /// config. See example.</param>
@@ -48914,7 +48816,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Copies a deployment slot to another deployment slot of an app.</summary>
+        /// <summary>Copies a deployment slot to another deployment slot of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the source slot. If a slot is not specified, the production slot is used as the source slot.</param>
@@ -48967,7 +48869,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Copies a deployment slot to another deployment slot of an app.</summary>
+        /// <summary>Copies a deployment slot to another deployment slot of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name and site config properties to override the source slot
         /// config. See example.</param>
@@ -49208,7 +49110,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create a deployment for an app, or a deployment slot.</summary>
+        /// <summary>Create a deployment for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">ID of an existing deployment.</param>
@@ -49259,7 +49161,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create a deployment for an app, or a deployment slot.</summary>
+        /// <summary>Create a deployment for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">ID of an existing deployment.</param>
@@ -49314,7 +49216,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create a deployment for an app, or a deployment slot.</summary>
+        /// <summary>Create a deployment for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Deployment details.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -49459,7 +49361,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create a deployment for an app, or a deployment slot.</summary>
+        /// <summary>Create a deployment for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Deployment details.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -49598,7 +49500,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create function for web site, or a deployment slot.</summary>
+        /// <summary>Create function for web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -49648,7 +49550,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create function for web site, or a deployment slot.</summary>
+        /// <summary>Create function for web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Function details.</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -49877,7 +49779,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create function for web site, or a deployment slot.</summary>
+        /// <summary>Create function for web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -49930,7 +49832,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Create function for web site, or a deployment slot.</summary>
+        /// <summary>Create function for web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Function details.</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -50164,7 +50066,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="instanceId">ID of web app instance.</param>
@@ -50216,7 +50118,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -50271,7 +50173,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of MSDeploy operation</param>
         /// <param name="onConflict">a delegate that is called when the remote service returns 409 (Conflict).</param>
@@ -50516,7 +50418,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of MSDeploy operation</param>
         /// <param name="onConflict">a delegate that is called when the remote service returns 409 (Conflict).</param>
@@ -50756,7 +50658,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -50805,7 +50707,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -50857,7 +50759,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of MSDeploy operation</param>
         /// <param name="onConflict">a delegate that is called when the remote service returns 409 (Conflict).</param>
@@ -51095,7 +50997,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Invoke the MSDeploy web app extension.</summary>
+        /// <summary>Invoke the MSDeploy web app extension.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of MSDeploy operation</param>
         /// <param name="onConflict">a delegate that is called when the remote service returns 409 (Conflict).</param>
@@ -51329,7 +51231,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Unique name of the app to create or update. To create or update a deployment slot, use the {slot} parameter.</param>
@@ -51378,7 +51280,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -51427,7 +51329,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update configuration for the
@@ -51480,7 +51382,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteConfig object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -51623,7 +51525,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteConfig object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -51759,7 +51661,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -51812,7 +51714,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -51869,7 +51771,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the domain ownership properties.</param>
@@ -52018,7 +51920,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the domain ownership properties.</param>
@@ -52160,7 +52062,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a function secret.</summary>
+        /// <summary>Add or update a function secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">The name of the function.</param>
@@ -52215,7 +52117,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a function secret.</summary>
+        /// <summary>Add or update a function secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">The name of the function.</param>
@@ -52273,7 +52175,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a function secret.</summary>
+        /// <summary>Add or update a function secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The key to create or update</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -52432,7 +52334,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a function secret.</summary>
+        /// <summary>Add or update a function secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The key to create or update</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -52584,7 +52486,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="hostName">Hostname in the hostname binding.</param>
@@ -52635,7 +52537,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="hostName">Hostname in the hostname binding.</param>
@@ -52690,7 +52592,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Binding details. This is the JSON representation of a HostNameBinding object.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -52837,7 +52739,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Binding details. This is the JSON representation of a HostNameBinding object.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -52978,7 +52880,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a host level secret.</summary>
+        /// <summary>Add or update a host level secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="keyType">The type of host key.</param>
@@ -53033,7 +52935,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a host level secret.</summary>
+        /// <summary>Add or update a host level secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="keyType">The type of host key.</param>
@@ -53091,7 +52993,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a host level secret.</summary>
+        /// <summary>Add or update a host level secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The key to create or update</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -53248,7 +53150,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Add or update a host level secret.</summary>
+        /// <summary>Add or update a host level secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The key to create or update</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -53400,7 +53302,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -53454,7 +53356,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -53511,7 +53413,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The details of the hybrid connection.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -53662,7 +53564,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The details of the hybrid connection.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -53808,7 +53710,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="publicCertificateName">Public certificate name.</param>
@@ -53859,7 +53761,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="publicCertificateName">Public certificate name.</param>
@@ -53914,7 +53816,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Public certificate details. This is the JSON representation of a PublicCertificate object.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -54061,7 +53963,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a hostname binding for an app.</summary>
+        /// <summary>Creates a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Public certificate details. This is the JSON representation of a PublicCertificate object.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -54203,7 +54105,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -54256,7 +54158,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -54313,7 +54215,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of the hybrid connection configuration.</param>
@@ -54462,7 +54364,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of the hybrid connection configuration.</param>
@@ -54605,12 +54507,11 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Unique name of the app to create or update. To create or update a deployment slot, use the {slot} parameter.</param>
-        /// <param name="slot">Name of the deployment slot to create or update. By default, this API attempts to create or modify
-        /// the production slot.</param>
+        /// <param name="slot">Name of the deployment slot to create or update. The name 'production' is reserved.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -54659,7 +54560,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
@@ -54874,8 +54775,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Unique name of the app to create or update. To create or update a deployment slot, use the {slot} parameter.</param>
-        /// <param name="slot">Name of the deployment slot to create or update. By default, this API attempts to create or modify
-        /// the production slot.</param>
+        /// <param name="slot">Name of the deployment slot to create or update. The name 'production' is reserved.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -54898,7 +54798,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -54947,7 +54847,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the source control configuration
@@ -55000,7 +54900,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteSourceControl object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -55241,7 +55141,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteSourceControl object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -55475,8 +55375,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
@@ -55528,8 +55428,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
@@ -55585,8 +55485,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="viaIdentity"></param>
@@ -55732,8 +55632,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="viaIdentity"></param>
@@ -55873,7 +55773,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
@@ -55933,7 +55833,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -55985,9 +55885,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -56041,9 +55939,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -56101,9 +55997,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The properties to update this gateway with.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -56255,9 +56149,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The properties to update this gateway with.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -56404,7 +56296,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -56461,7 +56353,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the Virtual Network connection. See example.</param>
@@ -56610,7 +56502,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the Virtual Network connection. See example.</param>
@@ -56924,9 +56816,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a web, mobile, or API app, or one of the deployment slots.
-        /// </summary>
+        /// <summary>Deletes a web, mobile, or API app, or one of the deployment slots.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app to delete.</param>
         /// <param name="deleteMetrics">If true, web app metrics are also deleted.</param>
@@ -56978,7 +56868,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a backup of an app by its ID.</summary>
+        /// <summary>Deletes a backup of an app by its ID.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="backupId">ID of the backup.</param>
@@ -57025,7 +56915,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the backup configuration of an app.</summary>
+        /// <summary>Deletes the backup configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -57069,7 +56959,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the backup configuration of an app.</summary>
+        /// <summary>Deletes the backup configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will delete the backup configuration
@@ -57117,7 +57007,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the backup configuration of an app.</summary>
+        /// <summary>Deletes the backup configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -57252,7 +57142,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the backup configuration of an app.</summary>
+        /// <summary>Deletes the backup configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -57379,7 +57269,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a backup of an app by its ID.</summary>
+        /// <summary>Deletes a backup of an app by its ID.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="backupId">ID of the backup.</param>
@@ -57430,7 +57320,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a backup of an app by its ID.</summary>
+        /// <summary>Deletes a backup of an app by its ID.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -57575,7 +57465,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a backup of an app by its ID.</summary>
+        /// <summary>Deletes a backup of an app by its ID.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -57714,9 +57604,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -57763,9 +57651,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -57816,9 +57702,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -57963,9 +57847,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -58104,7 +57986,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Delete a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">Deployment ID.</param>
@@ -58151,7 +58033,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Delete a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">Deployment ID.</param>
@@ -58202,7 +58084,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Delete a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -58347,7 +58229,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Delete a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -58486,7 +58368,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a domain ownership identifier for a web app.</summary>
+        /// <summary>Deletes a domain ownership identifier for a web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="domainOwnershipIdentifierName">Name of domain ownership identifier.</param>
@@ -58533,7 +58415,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a domain ownership identifier for a web app.</summary>
+        /// <summary>Deletes a domain ownership identifier for a web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="domainOwnershipIdentifierName">Name of domain ownership identifier.</param>
@@ -58584,7 +58466,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a domain ownership identifier for a web app.</summary>
+        /// <summary>Deletes a domain ownership identifier for a web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -58731,7 +58613,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a domain ownership identifier for a web app.</summary>
+        /// <summary>Deletes a domain ownership identifier for a web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -58872,7 +58754,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function for web site, or a deployment slot.</summary>
+        /// <summary>Delete a function for web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -58919,7 +58801,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function secret.</summary>
+        /// <summary>Delete a function secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">The name of the function.</param>
@@ -58969,7 +58851,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function secret.</summary>
+        /// <summary>Delete a function secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">The name of the function.</param>
@@ -59022,7 +58904,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function secret.</summary>
+        /// <summary>Delete a function secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -59171,7 +59053,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function secret.</summary>
+        /// <summary>Delete a function secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -59315,7 +59197,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function for web site, or a deployment slot.</summary>
+        /// <summary>Delete a function for web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -59454,7 +59336,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="hostName">Hostname in the hostname binding.</param>
@@ -59501,7 +59383,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will delete the binding for the production
@@ -59552,7 +59434,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -59697,7 +59579,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -59836,7 +59718,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a host level secret.</summary>
+        /// <summary>Delete a host level secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="keyType">The type of host key.</param>
@@ -59886,7 +59768,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a host level secret.</summary>
+        /// <summary>Delete a host level secret.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="keyType">The type of host key.</param>
@@ -59939,7 +59821,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a host level secret.</summary>
+        /// <summary>Delete a host level secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -60088,7 +59970,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a host level secret.</summary>
+        /// <summary>Delete a host level secret.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -60232,7 +60114,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Removes a Hybrid Connection from this site.</summary>
+        /// <summary>Removes a Hybrid Connection from this site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -60282,7 +60164,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Removes a Hybrid Connection from this site.</summary>
+        /// <summary>Removes a Hybrid Connection from this site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -60335,7 +60217,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Removes a Hybrid Connection from this site.</summary>
+        /// <summary>Removes a Hybrid Connection from this site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -60484,7 +60366,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Removes a Hybrid Connection from this site.</summary>
+        /// <summary>Removes a Hybrid Connection from this site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -60628,7 +60510,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function for web site, or a deployment slot.</summary>
+        /// <summary>Delete a function for web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -60678,7 +60560,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a function for web site, or a deployment slot.</summary>
+        /// <summary>Delete a function for web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -60823,8 +60705,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -60877,8 +60758,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -60935,8 +60815,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -61089,8 +60968,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -61236,7 +61114,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a premier add-on from an app.</summary>
+        /// <summary>Delete a premier add-on from an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -61282,7 +61160,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a premier add-on from an app.</summary>
+        /// <summary>Delete a premier add-on from an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -61332,7 +61210,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a premier add-on from an app.</summary>
+        /// <summary>Delete a premier add-on from an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -61469,7 +61347,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Delete a premier add-on from an app.</summary>
+        /// <summary>Delete a premier add-on from an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -61600,7 +61478,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a private endpoint connection</summary>
+        /// <summary>Deletes a private endpoint connection</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the site.</param>
         /// <param name="privateEndpointConnectionName"></param>
@@ -61647,7 +61525,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a private endpoint connection</summary>
+        /// <summary>Deletes a private endpoint connection</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -61888,8 +61766,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -61938,8 +61815,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -61992,8 +61868,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -62140,8 +62015,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in
-        /// a web site.
+        /// Terminate a process by its ID for a web site, or a deployment slot, or specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -62281,7 +62155,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="publicCertificateName">Public certificate name.</param>
@@ -62328,7 +62202,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will delete the binding for the production
@@ -62379,7 +62253,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -62524,7 +62398,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a hostname binding for an app.</summary>
+        /// <summary>Deletes a hostname binding for an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -62663,7 +62537,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a relay service connection by its name.</summary>
+        /// <summary>Deletes a relay service connection by its name.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="entityName">Name of the hybrid connection configuration.</param>
@@ -62710,7 +62584,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a relay service connection by its name.</summary>
+        /// <summary>Deletes a relay service connection by its name.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="entityName">Name of the hybrid connection configuration.</param>
@@ -62761,7 +62635,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a relay service connection by its name.</summary>
+        /// <summary>Deletes a relay service connection by its name.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -62908,7 +62782,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes a relay service connection by its name.</summary>
+        /// <summary>Deletes a relay service connection by its name.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -63047,7 +62921,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Remove a site extension from a web site, or a deployment slot.</summary>
+        /// <summary>Remove a site extension from a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="siteExtensionId">Site extension name.</param>
@@ -63094,7 +62968,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Remove a site extension from a web site, or a deployment slot.</summary>
+        /// <summary>Remove a site extension from a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="siteExtensionId">Site extension name.</param>
@@ -63145,7 +63019,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Remove a site extension from a web site, or a deployment slot.</summary>
+        /// <summary>Remove a site extension from a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -63290,7 +63164,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Remove a site extension from a web site, or a deployment slot.</summary>
+        /// <summary>Remove a site extension from a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -63429,9 +63303,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a web, mobile, or API app, or one of the deployment slots.
-        /// </summary>
+        /// <summary>Deletes a web, mobile, or API app, or one of the deployment slots.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app to delete.</param>
         /// <param name="slot">Name of the deployment slot to delete. By default, the API deletes the production slot.</param>
@@ -63486,9 +63358,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a web, mobile, or API app, or one of the deployment slots.
-        /// </summary>
+        /// <summary>Deletes a web, mobile, or API app, or one of the deployment slots.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="deleteMetrics">If true, web app metrics are also deleted.</param>
         /// <param name="deleteEmptyServerFarm">Specify true if the App Service plan will be empty after app deletion and you want
@@ -63645,7 +63515,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the source control configuration of an app.</summary>
+        /// <summary>Deletes the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -63691,7 +63561,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the source control configuration of an app.</summary>
+        /// <summary>Deletes the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will delete the source control configuration
@@ -63741,7 +63611,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the source control configuration of an app.</summary>
+        /// <summary>Deletes the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -63890,7 +63760,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Deletes the source control configuration of an app.</summary>
+        /// <summary>Deletes the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onAccepted">a delegate that is called when the remote service returns 202 (Accepted).</param>
@@ -64033,9 +63903,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a Swift Virtual Network connection from an app (or deployment slot).
-        /// </summary>
+        /// <summary>Deletes a Swift Virtual Network connection from an app (or deployment slot).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -64080,9 +63948,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a Swift Virtual Network connection from an app (or deployment slot).
-        /// </summary>
+        /// <summary>Deletes a Swift Virtual Network connection from an app (or deployment slot).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will delete the connection for the
@@ -64131,9 +63997,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a Swift Virtual Network connection from an app (or deployment slot).
-        /// </summary>
+        /// <summary>Deletes a Swift Virtual Network connection from an app (or deployment slot).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -64276,9 +64140,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a Swift Virtual Network connection from an app (or deployment slot).
-        /// </summary>
+        /// <summary>Deletes a Swift Virtual Network connection from an app (or deployment slot).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -64413,9 +64275,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -64462,9 +64322,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -64515,9 +64373,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -64662,9 +64518,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Delete a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Delete a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -64803,9 +64657,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Deletes a web, mobile, or API app, or one of the deployment slots.
-        /// </summary>
+        /// <summary>Deletes a web, mobile, or API app, or one of the deployment slots.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="deleteMetrics">If true, web app metrics are also deleted.</param>
         /// <param name="deleteEmptyServerFarm">Specify false if you want to keep empty App Service plan. By default, empty App Service
@@ -64868,7 +64720,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Deletes a connection from an app (or deployment slot to a named virtual network.
+        /// Deletes a connection from an app (or deployment slot to a named virtual network.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -64917,7 +64769,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Deletes a connection from an app (or deployment slot to a named virtual network.
+        /// Deletes a connection from an app (or deployment slot to a named virtual network.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -64970,7 +64822,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Deletes a connection from an app (or deployment slot to a named virtual network.
+        /// Deletes a connection from an app (or deployment slot to a named virtual network.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -65117,7 +64969,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Deletes a connection from an app (or deployment slot to a named virtual network.
+        /// Deletes a connection from an app (or deployment slot to a named virtual network.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -65348,8 +65200,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information
-        /// about the databases stored in a backup.
+        /// Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information about
+        /// the databases stored in a backup.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -65400,8 +65252,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information
-        /// about the databases stored in a backup.
+        /// Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information about
+        /// the databases stored in a backup.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -65456,8 +65308,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information
-        /// about the databases stored in a backup.
+        /// Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information about
+        /// the databases stored in a backup.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A RestoreRequest object that includes Azure storage URL and blog name for discovery of backup.</param>
@@ -65600,8 +65452,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information
-        /// about the databases stored in a backup.
+        /// Discovers an existing app backup that can be restored from a blob in Azure storage. Use this to get information about
+        /// the databases stored in a backup.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A RestoreRequest object that includes Azure storage URL and blog name for discovery of backup.</param>
@@ -65738,7 +65590,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Generates a new publishing password for an app (or deployment slot, if specified).
+        /// Generates a new publishing password for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -65785,7 +65637,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Generates a new publishing password for an app (or deployment slot, if specified).
+        /// Generates a new publishing password for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -65836,7 +65688,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Generates a new publishing password for an app (or deployment slot, if specified).
+        /// Generates a new publishing password for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -65981,7 +65833,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Generates a new publishing password for an app (or deployment slot, if specified).
+        /// Generates a new publishing password for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -66119,7 +65971,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a web, mobile, or API app.</summary>
+        /// <summary>Gets the details of a web, mobile, or API app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -66163,7 +66015,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the config reference and status of an app</summary>
+        /// <summary>Gets the config reference and status of an app</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="appSettingKey">App Setting key name.</param>
@@ -66209,7 +66061,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the config reference and status of an app</summary>
+        /// <summary>Gets the config reference and status of an app</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -66342,7 +66194,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the config reference app settings and status of an app</summary>
+        /// <summary>Gets the config reference app settings and status of an app</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -66386,7 +66238,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the config reference app settings and status of an app</summary>
+        /// <summary>Gets the config reference app settings and status of an app</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -66515,7 +66367,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Authentication/Authorization settings of an app.</summary>
+        /// <summary>Gets the Authentication/Authorization settings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -66559,7 +66411,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Authentication/Authorization settings of an app.</summary>
+        /// <summary>Gets the Authentication/Authorization settings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the settings for the production
@@ -66607,7 +66459,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Authentication/Authorization settings of an app.</summary>
+        /// <summary>Gets the Authentication/Authorization settings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -66740,7 +66592,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Authentication/Authorization settings of an app.</summary>
+        /// <summary>Gets the Authentication/Authorization settings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -66867,7 +66719,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the backup configuration of an app.</summary>
+        /// <summary>Gets the backup configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -66911,7 +66763,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the backup configuration of an app.</summary>
+        /// <summary>Gets the backup configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the backup configuration
@@ -66959,7 +66811,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the backup configuration of an app.</summary>
+        /// <summary>Gets the backup configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -67092,7 +66944,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the backup configuration of an app.</summary>
+        /// <summary>Gets the backup configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -67219,7 +67071,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a backup of an app by its ID.</summary>
+        /// <summary>Gets a backup of an app by its ID.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="backupId">ID of the backup.</param>
@@ -67265,7 +67117,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a backup of an app by its ID.</summary>
+        /// <summary>Gets a backup of an app by its ID.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="backupId">ID of the backup.</param>
@@ -67315,7 +67167,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a backup of an app by its ID.</summary>
+        /// <summary>Gets a backup of an app by its ID.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -67452,7 +67304,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a backup of an app by its ID.</summary>
+        /// <summary>Gets a backup of an app by its ID.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -67584,8 +67436,185 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications,
-        /// Always On, etc.
+        /// Returns whether Scm basic auth is allowed and whether Ftp is allowed for a given site.
+        /// </summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsGetBasicPublishingCredentialsPolicies(string resourceGroupName, string name, string subscriptionId, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesCollection>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + global::System.Uri.EscapeDataString(subscriptionId)
+                        + "/resourceGroups/"
+                        + global::System.Uri.EscapeDataString(resourceGroupName)
+                        + "/providers/Microsoft.Web/sites/"
+                        + global::System.Uri.EscapeDataString(name)
+                        + "/basicPublishingCredentialsPolicies"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Get, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsGetBasicPublishingCredentialsPolicies_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>
+        /// Returns whether Scm basic auth is allowed and whether Ftp is allowed for a given site.
+        /// </summary>
+        /// <param name="viaIdentity"></param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsGetBasicPublishingCredentialsPoliciesViaIdentity(global::System.String viaIdentity, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesCollection>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // verify that Identity format is an exact match for uri
+
+                var _match = new global::System.Text.RegularExpressions.Regex("^/subscriptions/(?<subscriptionId>[^/]+)/resourceGroups/(?<resourceGroupName>[^/]+)/providers/Microsoft.Web/sites/(?<name>[^/]+)/basicPublishingCredentialsPolicies$", global::System.Text.RegularExpressions.RegexOptions.IgnoreCase).Match(viaIdentity);
+                if (!_match.Success)
+                {
+                    throw new global::System.Exception("Invalid identity for URI '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/basicPublishingCredentialsPolicies'");
+                }
+
+                // replace URI parameters with values from identity
+                var resourceGroupName = _match.Groups["resourceGroupName"].Value;
+                var name = _match.Groups["name"].Value;
+                var subscriptionId = _match.Groups["subscriptionId"].Value;
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + subscriptionId
+                        + "/resourceGroups/"
+                        + resourceGroupName
+                        + "/providers/Microsoft.Web/sites/"
+                        + name
+                        + "/basicPublishingCredentialsPolicies"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Get, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsGetBasicPublishingCredentialsPolicies_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>
+        /// Actual wire call for <see cref="WebAppsGetBasicPublishingCredentialsPolicies" /> method.
+        /// </summary>
+        /// <param name="request">the prepared HttpRequestMessage to send.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsGetBasicPublishingCredentialsPolicies_Call(global::System.Net.Http.HttpRequestMessage request, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesCollection>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            using( NoSynchronizationContext )
+            {
+                global::System.Net.Http.HttpResponseMessage _response = null;
+                try
+                {
+                    var sendTask = sender.SendAsync(request, eventListener);
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeCall, request); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    _response = await sendTask;
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.ResponseCreated, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    var _contentType = _response.Content.Headers.ContentType?.MediaType;
+
+                    switch ( _response.StatusCode )
+                    {
+                        case global::System.Net.HttpStatusCode.OK:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onOk(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.CsmPublishingCredentialsPoliciesCollection.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                        default:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onDefault(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.DefaultErrorResponse.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                    }
+                }
+                finally
+                {
+                    // finally statements
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.Finally, request, _response);
+                    _response?.Dispose();
+                    request?.Dispose();
+                }
+            }
+        }
+
+        /// <summary>
+        /// Validation method for <see cref="WebAppsGetBasicPublishingCredentialsPolicies" /> method. Call this like the actual call,
+        /// but you will get validation events back.
+        /// </summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsGetBasicPublishingCredentialsPolicies_Validate(string resourceGroupName, string name, string subscriptionId, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener)
+        {
+            using( NoSynchronizationContext )
+            {
+                await eventListener.AssertNotNull(nameof(resourceGroupName),resourceGroupName);
+                await eventListener.AssertMinimumLength(nameof(resourceGroupName),resourceGroupName,1);
+                await eventListener.AssertMaximumLength(nameof(resourceGroupName),resourceGroupName,90);
+                await eventListener.AssertRegEx(nameof(resourceGroupName),resourceGroupName,@"^[-\w\._\(\)]+[^\.]$");
+                await eventListener.AssertNotNull(nameof(name),name);
+                await eventListener.AssertNotNull(nameof(subscriptionId),subscriptionId);
+            }
+        }
+
+        /// <summary>
+        /// Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications, Always
+        /// On, etc.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -67631,8 +67660,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications,
-        /// Always On, etc.
+        /// Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications, Always
+        /// On, etc.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -67682,8 +67711,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications,
-        /// Always On, etc.
+        /// Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications, Always
+        /// On, etc.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -67817,9 +67846,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a snapshot of the configuration of an app at a previous point in time.
-        /// </summary>
+        /// <summary>Gets a snapshot of the configuration of an app at a previous point in time.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="snapshotId">The ID of the snapshot to read.</param>
@@ -67865,9 +67892,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a snapshot of the configuration of an app at a previous point in time.
-        /// </summary>
+        /// <summary>Gets a snapshot of the configuration of an app at a previous point in time.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="snapshotId">The ID of the snapshot to read.</param>
@@ -67917,9 +67942,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a snapshot of the configuration of an app at a previous point in time.
-        /// </summary>
+        /// <summary>Gets a snapshot of the configuration of an app at a previous point in time.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -68056,9 +68079,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a snapshot of the configuration of an app at a previous point in time.
-        /// </summary>
+        /// <summary>Gets a snapshot of the configuration of an app at a previous point in time.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -68190,8 +68211,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications,
-        /// Always On, etc.
+        /// Gets the configuration of an app, such as platform version and bitness, default documents, virtual applications, Always
+        /// On, etc.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -68319,7 +68340,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the ZIP archived docker log files for the given site</summary>
+        /// <summary>Gets the ZIP archived docker log files for the given site</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -68364,7 +68385,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the ZIP archived docker log files for the given site</summary>
+        /// <summary>Gets the ZIP archived docker log files for the given site</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -68412,7 +68433,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the ZIP archived docker log files for the given site</summary>
+        /// <summary>Gets the ZIP archived docker log files for the given site</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -68552,7 +68573,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the ZIP archived docker log files for the given site</summary>
+        /// <summary>Gets the ZIP archived docker log files for the given site</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -68687,9 +68708,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -68736,9 +68755,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -68789,9 +68806,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -68936,9 +68951,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a continuous web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a continuous web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -69077,7 +69090,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Get a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">Deployment ID.</param>
@@ -69123,7 +69136,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Get a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">Deployment ID.</param>
@@ -69173,7 +69186,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Get a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -69310,7 +69323,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get a deployment by its ID for an app, or a deployment slot.</summary>
+        /// <summary>Get a deployment by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -69441,7 +69454,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the logging configuration of an app.</summary>
+        /// <summary>Gets the logging configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -69485,7 +69498,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the logging configuration of an app.</summary>
+        /// <summary>Gets the logging configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the logging configuration
@@ -69533,7 +69546,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the logging configuration of an app.</summary>
+        /// <summary>Gets the logging configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -69668,7 +69681,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the logging configuration of an app.</summary>
+        /// <summary>Gets the logging configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -69797,7 +69810,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get domain ownership identifier for web app.</summary>
+        /// <summary>Get domain ownership identifier for web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="domainOwnershipIdentifierName">Name of domain ownership identifier.</param>
@@ -69843,7 +69856,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get domain ownership identifier for web app.</summary>
+        /// <summary>Get domain ownership identifier for web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="domainOwnershipIdentifierName">Name of domain ownership identifier.</param>
@@ -69893,7 +69906,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get domain ownership identifier for web app.</summary>
+        /// <summary>Get domain ownership identifier for web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -70032,7 +70045,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get domain ownership identifier for web app.</summary>
+        /// <summary>Get domain ownership identifier for web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -70163,9 +70176,178 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
+        /// <summary>Returns whether FTP is allowed on the site or not.</summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsGetFtpAllowed(string resourceGroupName, string name, string subscriptionId, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + global::System.Uri.EscapeDataString(subscriptionId)
+                        + "/resourceGroups/"
+                        + global::System.Uri.EscapeDataString(resourceGroupName)
+                        + "/providers/Microsoft.Web/sites/"
+                        + global::System.Uri.EscapeDataString(name)
+                        + "/basicPublishingCredentialsPolicies/ftp"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Get, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsGetFtpAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Returns whether FTP is allowed on the site or not.</summary>
+        /// <param name="viaIdentity"></param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsGetFtpAllowedViaIdentity(global::System.String viaIdentity, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // verify that Identity format is an exact match for uri
+
+                var _match = new global::System.Text.RegularExpressions.Regex("^/subscriptions/(?<subscriptionId>[^/]+)/resourceGroups/(?<resourceGroupName>[^/]+)/providers/Microsoft.Web/sites/(?<name>[^/]+)/basicPublishingCredentialsPolicies/ftp$", global::System.Text.RegularExpressions.RegexOptions.IgnoreCase).Match(viaIdentity);
+                if (!_match.Success)
+                {
+                    throw new global::System.Exception("Invalid identity for URI '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/basicPublishingCredentialsPolicies/ftp'");
+                }
+
+                // replace URI parameters with values from identity
+                var resourceGroupName = _match.Groups["resourceGroupName"].Value;
+                var name = _match.Groups["name"].Value;
+                var subscriptionId = _match.Groups["subscriptionId"].Value;
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + subscriptionId
+                        + "/resourceGroups/"
+                        + resourceGroupName
+                        + "/providers/Microsoft.Web/sites/"
+                        + name
+                        + "/basicPublishingCredentialsPolicies/ftp"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Get, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsGetFtpAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Actual wire call for <see cref="WebAppsGetFtpAllowed" /> method.</summary>
+        /// <param name="request">the prepared HttpRequestMessage to send.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsGetFtpAllowed_Call(global::System.Net.Http.HttpRequestMessage request, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            using( NoSynchronizationContext )
+            {
+                global::System.Net.Http.HttpResponseMessage _response = null;
+                try
+                {
+                    var sendTask = sender.SendAsync(request, eventListener);
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeCall, request); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    _response = await sendTask;
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.ResponseCreated, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    var _contentType = _response.Content.Headers.ContentType?.MediaType;
+
+                    switch ( _response.StatusCode )
+                    {
+                        case global::System.Net.HttpStatusCode.OK:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onOk(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.CsmPublishingCredentialsPoliciesEntity.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                        default:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onDefault(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.DefaultErrorResponse.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                    }
+                }
+                finally
+                {
+                    // finally statements
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.Finally, request, _response);
+                    _response?.Dispose();
+                    request?.Dispose();
+                }
+            }
+        }
+
         /// <summary>
-        /// Description for Get function information by its ID for web site, or a deployment slot.
+        /// Validation method for <see cref="WebAppsGetFtpAllowed" /> method. Call this like the actual call, but you will get validation
+        /// events back.
         /// </summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsGetFtpAllowed_Validate(string resourceGroupName, string name, string subscriptionId, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener)
+        {
+            using( NoSynchronizationContext )
+            {
+                await eventListener.AssertNotNull(nameof(resourceGroupName),resourceGroupName);
+                await eventListener.AssertMinimumLength(nameof(resourceGroupName),resourceGroupName,1);
+                await eventListener.AssertMaximumLength(nameof(resourceGroupName),resourceGroupName,90);
+                await eventListener.AssertRegEx(nameof(resourceGroupName),resourceGroupName,@"^[-\w\._\(\)]+[^\.]$");
+                await eventListener.AssertNotNull(nameof(name),name);
+                await eventListener.AssertNotNull(nameof(subscriptionId),subscriptionId);
+            }
+        }
+
+        /// <summary>Get function information by its ID for web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -70212,9 +70394,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function information by its ID for web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function information by its ID for web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -70353,9 +70533,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Fetch a short lived token that can be exchanged for a master key.
-        /// </summary>
+        /// <summary>Fetch a short lived token that can be exchanged for a master key.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -70399,9 +70577,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Fetch a short lived token that can be exchanged for a master key.
-        /// </summary>
+        /// <summary>Fetch a short lived token that can be exchanged for a master key.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -70448,9 +70624,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Fetch a short lived token that can be exchanged for a master key.
-        /// </summary>
+        /// <summary>Fetch a short lived token that can be exchanged for a master key.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -70582,9 +70756,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Fetch a short lived token that can be exchanged for a master key.
-        /// </summary>
+        /// <summary>Fetch a short lived token that can be exchanged for a master key.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -70711,9 +70883,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named hostname binding for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named hostname binding for an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="hostName">Hostname in the hostname binding.</param>
@@ -70759,9 +70929,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named hostname binding for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named hostname binding for an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API the named binding for the production
@@ -70811,9 +70979,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named hostname binding for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named hostname binding for an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -70950,9 +71116,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named hostname binding for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named hostname binding for an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -71083,9 +71247,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves a specific Service Bus Hybrid Connection used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves a specific Service Bus Hybrid Connection used by this Web App.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -71134,9 +71296,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves a specific Service Bus Hybrid Connection used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves a specific Service Bus Hybrid Connection used by this Web App.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -71188,9 +71348,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves a specific Service Bus Hybrid Connection used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves a specific Service Bus Hybrid Connection used by this Web App.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -71331,9 +71489,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves a specific Service Bus Hybrid Connection used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves a specific Service Bus Hybrid Connection used by this Web App.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -71469,9 +71625,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function information by its ID for web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function information by its ID for web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -71521,9 +71675,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function information by its ID for web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function information by its ID for web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -71667,7 +71819,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="instanceId"></param>
@@ -71713,7 +71865,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="instanceId"></param>
@@ -71762,7 +71914,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -71898,7 +72050,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -72029,7 +72181,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="instanceId">ID of web app instance.</param>
@@ -72077,7 +72229,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -72128,7 +72280,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -72273,7 +72425,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -72413,7 +72565,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="instanceId">ID of web app instance.</param>
@@ -72460,7 +72612,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -72510,7 +72662,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -72649,7 +72801,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -72782,7 +72934,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -72835,7 +72987,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -72889,7 +73041,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -72947,7 +73099,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -73101,7 +73253,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -73249,7 +73401,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -73305,7 +73457,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -73365,7 +73517,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -73523,7 +73675,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -73675,7 +73827,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -73732,7 +73884,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -73885,7 +74037,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -74031,7 +74183,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -74076,7 +74228,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -74124,7 +74276,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -74264,7 +74416,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the MSDeploy Log for the last MSDeploy operation.</summary>
+        /// <summary>Get the MSDeploy Log for the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -74399,7 +74551,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -74443,7 +74595,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -74490,7 +74642,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -74622,7 +74774,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get the status of the last MSDeploy operation.</summary>
+        /// <summary>Get the status of the last MSDeploy operation.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -74750,7 +74902,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
+        /// Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
@@ -74796,7 +74948,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
+        /// Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
@@ -74845,7 +74997,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
+        /// Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -74979,7 +75131,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
+        /// Returns the status of MySql in app migration, if one is active, and whether or not MySql in app is enabled
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -75108,7 +75260,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -75157,7 +75309,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -75210,7 +75362,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -75263,7 +75415,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -75412,7 +75564,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -75559,7 +75711,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -75608,7 +75760,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -75749,7 +75901,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -75890,7 +76042,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -75938,7 +76090,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -75990,7 +76142,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -76042,7 +76194,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -76181,7 +76333,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -76320,7 +76472,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -76368,7 +76520,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -76501,7 +76653,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a named operation for a network trace capturing (or deployment slot, if specified).
+        /// Gets a named operation for a network trace capturing (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -76633,7 +76785,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a named add-on of an app.</summary>
+        /// <summary>Gets a named add-on of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -76679,7 +76831,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a named add-on of an app.</summary>
+        /// <summary>Gets a named add-on of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -76729,7 +76881,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a named add-on of an app.</summary>
+        /// <summary>Gets a named add-on of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -76866,7 +77018,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a named add-on of an app.</summary>
+        /// <summary>Gets a named add-on of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -76998,7 +77150,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Gets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
@@ -77044,7 +77196,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Gets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
@@ -77093,7 +77245,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Gets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -77227,7 +77379,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Gets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -77355,7 +77507,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a private endpoint connection</summary>
+        /// <summary>Gets a private endpoint connection</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the site.</param>
         /// <param name="privateEndpointConnectionName"></param>
@@ -77401,7 +77553,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a private endpoint connection</summary>
+        /// <summary>Gets a private endpoint connection</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -77532,7 +77684,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the private link resources</summary>
+        /// <summary>Gets the private link resources</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the site.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -77576,7 +77728,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the private link resources</summary>
+        /// <summary>Gets the private link resources</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -77704,7 +77856,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -77753,7 +77905,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -77803,7 +77955,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -77857,7 +78009,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -78005,7 +78157,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
+        /// Get a memory dump of a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -78147,7 +78299,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -78199,7 +78351,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -78255,7 +78407,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -78407,7 +78559,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -78553,7 +78705,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -78606,7 +78758,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -78753,7 +78905,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get process information by its ID for a specific scaled-out instance in a web site.
+        /// Get process information by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -78893,9 +79045,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named public certificate for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named public certificate for an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="publicCertificateName">Public certificate name.</param>
@@ -78941,9 +79091,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named public certificate for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named public certificate for an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API the named binding for the production
@@ -78993,9 +79141,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named public certificate for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named public certificate for an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -79132,9 +79278,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the named public certificate for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Get the named public certificate for an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -79265,7 +79409,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a hybrid connection configuration by its name.</summary>
+        /// <summary>Gets a hybrid connection configuration by its name.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="entityName">Name of the hybrid connection.</param>
@@ -79311,7 +79455,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a hybrid connection configuration by its name.</summary>
+        /// <summary>Gets a hybrid connection configuration by its name.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="entityName">Name of the hybrid connection.</param>
@@ -79361,7 +79505,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a hybrid connection configuration by its name.</summary>
+        /// <summary>Gets a hybrid connection configuration by its name.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -79500,7 +79644,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a hybrid connection configuration by its name.</summary>
+        /// <summary>Gets a hybrid connection configuration by its name.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -79631,9 +79775,178 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
+        /// <summary>Returns whether Scm basic auth is allowed on the site or not.</summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsGetScmAllowed(string resourceGroupName, string name, string subscriptionId, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + global::System.Uri.EscapeDataString(subscriptionId)
+                        + "/resourceGroups/"
+                        + global::System.Uri.EscapeDataString(resourceGroupName)
+                        + "/providers/Microsoft.Web/sites/"
+                        + global::System.Uri.EscapeDataString(name)
+                        + "/basicPublishingCredentialsPolicies/scm"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Get, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsGetScmAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Returns whether Scm basic auth is allowed on the site or not.</summary>
+        /// <param name="viaIdentity"></param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsGetScmAllowedViaIdentity(global::System.String viaIdentity, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // verify that Identity format is an exact match for uri
+
+                var _match = new global::System.Text.RegularExpressions.Regex("^/subscriptions/(?<subscriptionId>[^/]+)/resourceGroups/(?<resourceGroupName>[^/]+)/providers/Microsoft.Web/sites/(?<name>[^/]+)/basicPublishingCredentialsPolicies/scm$", global::System.Text.RegularExpressions.RegexOptions.IgnoreCase).Match(viaIdentity);
+                if (!_match.Success)
+                {
+                    throw new global::System.Exception("Invalid identity for URI '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/basicPublishingCredentialsPolicies/scm'");
+                }
+
+                // replace URI parameters with values from identity
+                var resourceGroupName = _match.Groups["resourceGroupName"].Value;
+                var name = _match.Groups["name"].Value;
+                var subscriptionId = _match.Groups["subscriptionId"].Value;
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + subscriptionId
+                        + "/resourceGroups/"
+                        + resourceGroupName
+                        + "/providers/Microsoft.Web/sites/"
+                        + name
+                        + "/basicPublishingCredentialsPolicies/scm"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Get, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsGetScmAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Actual wire call for <see cref="WebAppsGetScmAllowed" /> method.</summary>
+        /// <param name="request">the prepared HttpRequestMessage to send.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsGetScmAllowed_Call(global::System.Net.Http.HttpRequestMessage request, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            using( NoSynchronizationContext )
+            {
+                global::System.Net.Http.HttpResponseMessage _response = null;
+                try
+                {
+                    var sendTask = sender.SendAsync(request, eventListener);
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeCall, request); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    _response = await sendTask;
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.ResponseCreated, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    var _contentType = _response.Content.Headers.ContentType?.MediaType;
+
+                    switch ( _response.StatusCode )
+                    {
+                        case global::System.Net.HttpStatusCode.OK:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onOk(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.CsmPublishingCredentialsPoliciesEntity.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                        default:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onDefault(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.DefaultErrorResponse.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                    }
+                }
+                finally
+                {
+                    // finally statements
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.Finally, request, _response);
+                    _response?.Dispose();
+                    request?.Dispose();
+                }
+            }
+        }
+
         /// <summary>
-        /// Description for Get site extension information by its ID for a web site, or a deployment slot.
+        /// Validation method for <see cref="WebAppsGetScmAllowed" /> method. Call this like the actual call, but you will get validation
+        /// events back.
         /// </summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsGetScmAllowed_Validate(string resourceGroupName, string name, string subscriptionId, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener)
+        {
+            using( NoSynchronizationContext )
+            {
+                await eventListener.AssertNotNull(nameof(resourceGroupName),resourceGroupName);
+                await eventListener.AssertMinimumLength(nameof(resourceGroupName),resourceGroupName,1);
+                await eventListener.AssertMaximumLength(nameof(resourceGroupName),resourceGroupName,90);
+                await eventListener.AssertRegEx(nameof(resourceGroupName),resourceGroupName,@"^[-\w\._\(\)]+[^\.]$");
+                await eventListener.AssertNotNull(nameof(name),name);
+                await eventListener.AssertNotNull(nameof(subscriptionId),subscriptionId);
+            }
+        }
+
+        /// <summary>Get site extension information by its ID for a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="siteExtensionId">Site extension name.</param>
@@ -79680,9 +79993,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get site extension information by its ID for a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get site extension information by its ID for a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="siteExtensionId">Site extension name.</param>
@@ -79732,9 +80043,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get site extension information by its ID for a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get site extension information by its ID for a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -79878,9 +80187,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get site extension information by its ID for a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get site extension information by its ID for a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -80019,7 +80326,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets web app's event logs.</summary>
+        /// <summary>Gets web app's event logs.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -80063,7 +80370,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets web app's event logs.</summary>
+        /// <summary>Gets web app's event logs.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -80110,7 +80417,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets web app's event logs.</summary>
+        /// <summary>Gets web app's event logs.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -80242,7 +80549,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets web app's event logs.</summary>
+        /// <summary>Gets web app's event logs.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -80369,7 +80676,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a web, mobile, or API app.</summary>
+        /// <summary>Gets the details of a web, mobile, or API app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. By default, this API returns the production slot.</param>
@@ -80416,7 +80723,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a web, mobile, or API app.</summary>
+        /// <summary>Gets the details of a web, mobile, or API app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -80555,7 +80862,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the source control configuration of an app.</summary>
+        /// <summary>Gets the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -80601,7 +80908,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the source control configuration of an app.</summary>
+        /// <summary>Gets the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the source control configuration
@@ -80651,7 +80958,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the source control configuration of an app.</summary>
+        /// <summary>Gets the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onCreated">a delegate that is called when the remote service returns 201 (Created).</param>
@@ -80800,7 +81107,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the source control configuration of an app.</summary>
+        /// <summary>Gets the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onCreated">a delegate that is called when the remote service returns 201 (Created).</param>
@@ -80943,7 +81250,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a Swift Virtual Network connection.</summary>
+        /// <summary>Gets a Swift Virtual Network connection.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -80987,7 +81294,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a Swift Virtual Network connection.</summary>
+        /// <summary>Gets a Swift Virtual Network connection.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get a gateway for the production
@@ -81035,7 +81342,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a Swift Virtual Network connection.</summary>
+        /// <summary>Gets a Swift Virtual Network connection.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -81170,7 +81477,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets a Swift Virtual Network connection.</summary>
+        /// <summary>Gets a Swift Virtual Network connection.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -81299,9 +81606,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -81349,7 +81654,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a triggered web job's history by its ID for an app, , or a deployment slot.
+        /// Gets a triggered web job's history by its ID for an app, , or a deployment slot.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -81401,7 +81706,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a triggered web job's history by its ID for an app, , or a deployment slot.
+        /// Gets a triggered web job's history by its ID for an app, , or a deployment slot.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -81456,7 +81761,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a triggered web job's history by its ID for an app, , or a deployment slot.
+        /// Gets a triggered web job's history by its ID for an app, , or a deployment slot.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -81609,7 +81914,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a triggered web job's history by its ID for an app, , or a deployment slot.
+        /// Gets a triggered web job's history by its ID for an app, , or a deployment slot.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -81754,9 +82059,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -81806,9 +82109,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -81952,9 +82253,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a triggered web job by its ID for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>Gets a triggered web job by its ID for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -82093,7 +82392,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the details of a web, mobile, or API app.</summary>
+        /// <summary>Gets the details of a web, mobile, or API app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -82147,9 +82446,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a virtual network the app (or deployment slot) is connected to by name.
-        /// </summary>
+        /// <summary>Gets a virtual network the app (or deployment slot) is connected to by name.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the virtual network.</param>
@@ -82195,7 +82492,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets an app's Virtual Network gateway.</summary>
+        /// <summary>Gets an app's Virtual Network gateway.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -82245,7 +82542,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets an app's Virtual Network gateway.</summary>
+        /// <summary>Gets an app's Virtual Network gateway.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -82299,7 +82596,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets an app's Virtual Network gateway.</summary>
+        /// <summary>Gets an app's Virtual Network gateway.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -82449,7 +82746,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets an app's Virtual Network gateway.</summary>
+        /// <summary>Gets an app's Virtual Network gateway.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -82593,9 +82890,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a virtual network the app (or deployment slot) is connected to by name.
-        /// </summary>
+        /// <summary>Gets a virtual network the app (or deployment slot) is connected to by name.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the virtual network.</param>
@@ -82645,9 +82940,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a virtual network the app (or deployment slot) is connected to by name.
-        /// </summary>
+        /// <summary>Gets a virtual network the app (or deployment slot) is connected to by name.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -82784,9 +83077,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets a virtual network the app (or deployment slot) is connected to by name.
-        /// </summary>
+        /// <summary>Gets a virtual network the app (or deployment slot) is connected to by name.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -82917,7 +83208,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get webjob information for an app, or a deployment slot.</summary>
+        /// <summary>Get webjob information for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of the web job.</param>
@@ -82963,7 +83254,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get webjob information for an app, or a deployment slot.</summary>
+        /// <summary>Get webjob information for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of the web job.</param>
@@ -83013,7 +83304,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get webjob information for an app, or a deployment slot.</summary>
+        /// <summary>Get webjob information for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -83150,7 +83441,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get webjob information for an app, or a deployment slot.</summary>
+        /// <summary>Get webjob information for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -83281,7 +83572,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the last lines of docker logs for the given site</summary>
+        /// <summary>Gets the last lines of docker logs for the given site</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -83326,7 +83617,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the last lines of docker logs for the given site</summary>
+        /// <summary>Gets the last lines of docker logs for the given site</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -83374,7 +83665,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the last lines of docker logs for the given site</summary>
+        /// <summary>Gets the last lines of docker logs for the given site</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -83514,7 +83805,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the last lines of docker logs for the given site</summary>
+        /// <summary>Gets the last lines of docker logs for the given site</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -83729,7 +84020,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Install site extension on a web site, or a deployment slot.</summary>
+        /// <summary>Install site extension on a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="siteExtensionId">Site extension name.</param>
@@ -83776,7 +84067,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Install site extension on a web site, or a deployment slot.</summary>
+        /// <summary>Install site extension on a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="siteExtensionId">Site extension name.</param>
@@ -83826,7 +84117,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Install site extension on a web site, or a deployment slot.</summary>
+        /// <summary>Install site extension on a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="on429">a delegate that is called when the remote service returns 429 (429).</param>
@@ -84068,7 +84359,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Install site extension on a web site, or a deployment slot.</summary>
+        /// <summary>Install site extension on a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="on429">a delegate that is called when the remote service returns 429 (429).</param>
@@ -84305,9 +84596,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Shows whether an app can be cloned to another resource group or subscription.
-        /// </summary>
+        /// <summary>Shows whether an app can be cloned to another resource group or subscription.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -84351,9 +84640,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Shows whether an app can be cloned to another resource group or subscription.
-        /// </summary>
+        /// <summary>Shows whether an app can be cloned to another resource group or subscription.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. By default, this API returns information on the production slot.</param>
@@ -84400,9 +84687,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Shows whether an app can be cloned to another resource group or subscription.
-        /// </summary>
+        /// <summary>Shows whether an app can be cloned to another resource group or subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -84534,9 +84819,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Shows whether an app can be cloned to another resource group or subscription.
-        /// </summary>
+        /// <summary>Shows whether an app can be cloned to another resource group or subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -84663,7 +84946,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all apps for a subscription.</summary>
+        /// <summary>Get all apps for a subscription.</summary>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -84701,7 +84984,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of an app.</summary>
+        /// <summary>Gets the application settings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -84745,7 +85028,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of an app.</summary>
+        /// <summary>Gets the application settings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the application settings
@@ -84793,7 +85076,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of an app.</summary>
+        /// <summary>Gets the application settings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -84926,7 +85209,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the application settings of an app.</summary>
+        /// <summary>Gets the application settings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -85053,7 +85336,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Azure storage account configurations of an app.</summary>
+        /// <summary>Gets the Azure storage account configurations of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -85097,7 +85380,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Azure storage account configurations of an app.</summary>
+        /// <summary>Gets the Azure storage account configurations of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the Azure storage account
@@ -85145,7 +85428,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Azure storage account configurations of an app.</summary>
+        /// <summary>Gets the Azure storage account configurations of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -85278,7 +85561,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Azure storage account configurations of an app.</summary>
+        /// <summary>Gets the Azure storage account configurations of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -85406,9 +85689,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets status of a web app backup that may be in progress, including secrets associated with the backup,
-        /// such as the Azure Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the
-        /// request body.
+        /// Gets status of a web app backup that may be in progress, including secrets associated with the backup, such as the Azure
+        /// Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the request body.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
@@ -85462,9 +85744,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets status of a web app backup that may be in progress, including secrets associated with the backup,
-        /// such as the Azure Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the
-        /// request body.
+        /// Gets status of a web app backup that may be in progress, including secrets associated with the backup, such as the Azure
+        /// Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the request body.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
@@ -85521,9 +85802,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets status of a web app backup that may be in progress, including secrets associated with the backup,
-        /// such as the Azure Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the
-        /// request body.
+        /// Gets status of a web app backup that may be in progress, including secrets associated with the backup, such as the Azure
+        /// Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the request body.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Information on backup request.</param>
@@ -85670,9 +85950,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets status of a web app backup that may be in progress, including secrets associated with the backup,
-        /// such as the Azure Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the
-        /// request body.
+        /// Gets status of a web app backup that may be in progress, including secrets associated with the backup, such as the Azure
+        /// Storage SAS URL. Also can be used to update the SAS URL for the backup if a new URL is passed in the request body.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Information on backup request.</param>
@@ -85813,7 +86092,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -85857,7 +86136,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get backups of the production
@@ -85905,7 +86184,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -86038,7 +86317,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -86165,9 +86444,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all web, mobile, and API apps in the specified resource group.
-        /// </summary>
+        /// <summary>Gets all web, mobile, and API apps in the specified resource group.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="includeSlots">Specify <strong>true</strong> to include deployment slots in results. The default is false,
         /// which only gives you the production slot of all apps.</param>
@@ -86212,9 +86489,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all web, mobile, and API apps in the specified resource group.
-        /// </summary>
+        /// <summary>Gets all web, mobile, and API apps in the specified resource group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="includeSlots">Specify <strong>true</strong> to include deployment slots in results. The default is false,
         /// which only gives you the production slot of all apps.</param>
@@ -86343,8 +86618,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp
-        /// and the ID of the snapshot.
+        /// Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp and the ID of
+        /// the snapshot.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -86390,8 +86665,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp
-        /// and the ID of the snapshot.
+        /// Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp and the ID of
+        /// the snapshot.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -86441,8 +86716,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp
-        /// and the ID of the snapshot.
+        /// Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp and the ID of
+        /// the snapshot.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -86579,8 +86854,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp
-        /// and the ID of the snapshot.
+        /// Gets a list of web app configuration snapshots identifiers. Each element of the list contains a timestamp and the ID of
+        /// the snapshot.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -86710,7 +86985,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the configurations of an app</summary>
+        /// <summary>List the configurations of an app</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -86754,7 +87029,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the configurations of an app</summary>
+        /// <summary>List the configurations of an app</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will return configuration for the
@@ -86802,7 +87077,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the configurations of an app</summary>
+        /// <summary>List the configurations of an app</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -86935,7 +87210,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the configurations of an app</summary>
+        /// <summary>List the configurations of an app</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -87062,7 +87337,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the connection strings of an app.</summary>
+        /// <summary>Gets the connection strings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -87106,7 +87381,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the connection strings of an app.</summary>
+        /// <summary>Gets the connection strings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the connection settings for
@@ -87154,7 +87429,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the connection strings of an app.</summary>
+        /// <summary>Gets the connection strings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -87287,7 +87562,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the connection strings of an app.</summary>
+        /// <summary>Gets the connection strings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -87414,7 +87689,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List continuous web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List continuous web jobs for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -87458,7 +87733,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List continuous web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List continuous web jobs for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API deletes a deployment for the production
@@ -87506,7 +87781,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List continuous web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List continuous web jobs for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -87639,7 +87914,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List continuous web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List continuous web jobs for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -87766,9 +88041,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List deployment log for specific deployment for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List deployment log for specific deployment for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">The ID of a specific deployment. This is the value of the name property in the JSON response from "GET
@@ -87816,9 +88089,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List deployment log for specific deployment for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List deployment log for specific deployment for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="id">The ID of a specific deployment. This is the value of the name property in the JSON response from "GET
@@ -87870,9 +88141,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List deployment log for specific deployment for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List deployment log for specific deployment for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -88011,9 +88280,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List deployment log for specific deployment for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List deployment log for specific deployment for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -88146,7 +88413,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List deployments for an app, or a deployment slot.</summary>
+        /// <summary>List deployments for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -88190,7 +88457,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List deployments for an app, or a deployment slot.</summary>
+        /// <summary>List deployments for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API returns deployments for the production
@@ -88238,7 +88505,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List deployments for an app, or a deployment slot.</summary>
+        /// <summary>List deployments for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -88371,7 +88638,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List deployments for an app, or a deployment slot.</summary>
+        /// <summary>List deployments for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -88498,7 +88765,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists ownership identifiers for domain associated with web app.</summary>
+        /// <summary>Lists ownership identifiers for domain associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -88542,7 +88809,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists ownership identifiers for domain associated with web app.</summary>
+        /// <summary>Lists ownership identifiers for domain associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will delete the binding for the production
@@ -88590,7 +88857,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists ownership identifiers for domain associated with web app.</summary>
+        /// <summary>Lists ownership identifiers for domain associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -88725,7 +88992,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Lists ownership identifiers for domain associated with web app.</summary>
+        /// <summary>Lists ownership identifiers for domain associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -88854,9 +89121,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function keys for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function keys for a function in a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -88903,9 +89168,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function keys for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function keys for a function in a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -88955,9 +89218,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function keys for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function keys for a function in a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -89094,9 +89355,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function keys for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function keys for a function in a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -89228,9 +89487,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function secrets for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function secrets for a function in a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -89277,9 +89534,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function secrets for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function secrets for a function in a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="functionName">Function name.</param>
@@ -89329,9 +89584,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function secrets for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function secrets for a function in a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -89468,9 +89721,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get function secrets for a function in a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get function secrets for a function in a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -89602,7 +89853,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the functions for a web site, or a deployment slot.</summary>
+        /// <summary>List the functions for a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -89647,7 +89898,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the functions for a web site, or a deployment slot.</summary>
+        /// <summary>List the functions for a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -89782,7 +90033,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get host secrets for a function app.</summary>
+        /// <summary>Get host secrets for a function app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -89826,7 +90077,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get host secrets for a function app.</summary>
+        /// <summary>Get host secrets for a function app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="slot">Name of the deployment slot.</param>
@@ -89873,7 +90124,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get host secrets for a function app.</summary>
+        /// <summary>Get host secrets for a function app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -90005,7 +90256,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get host secrets for a function app.</summary>
+        /// <summary>Get host secrets for a function app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -90132,7 +90383,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get hostname bindings for an app or a deployment slot.</summary>
+        /// <summary>Get hostname bindings for an app or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -90176,7 +90427,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get hostname bindings for an app or a deployment slot.</summary>
+        /// <summary>Get hostname bindings for an app or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API gets hostname bindings for the production
@@ -90224,7 +90475,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get hostname bindings for an app or a deployment slot.</summary>
+        /// <summary>Get hostname bindings for an app or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -90357,7 +90608,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get hostname bindings for an app or a deployment slot.</summary>
+        /// <summary>Get hostname bindings for an app or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -90484,9 +90735,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves all Service Bus Hybrid Connections used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves all Service Bus Hybrid Connections used by this Web App.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -90530,9 +90779,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves all Service Bus Hybrid Connections used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves all Service Bus Hybrid Connections used by this Web App.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="slot">The name of the slot for the web app.</param>
@@ -90579,9 +90826,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves all Service Bus Hybrid Connections used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves all Service Bus Hybrid Connections used by this Web App.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -90713,9 +90958,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Retrieves all Service Bus Hybrid Connections used by this Web App.
-        /// </summary>
+        /// <summary>Retrieves all Service Bus Hybrid Connections used by this Web App.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -90842,7 +91085,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the functions for a web site, or a deployment slot.</summary>
+        /// <summary>List the functions for a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="slot">Name of the deployment slot.</param>
@@ -90890,7 +91133,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List the functions for a web site, or a deployment slot.</summary>
+        /// <summary>List the functions for a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -91030,7 +91273,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -91074,7 +91317,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API gets the production slot instances.</param>
@@ -91121,7 +91364,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -91253,7 +91496,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets all scale-out instances of an app.</summary>
+        /// <summary>Gets all scale-out instances of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -91381,7 +91624,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -91435,7 +91678,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -91493,7 +91736,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -91649,7 +91892,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -91797,7 +92040,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -91851,7 +92094,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -91909,7 +92152,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -92065,7 +92308,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -92213,8 +92456,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -92265,8 +92507,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -92321,8 +92562,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -92471,8 +92711,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -92614,7 +92853,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the metadata of an app.</summary>
+        /// <summary>Gets the metadata of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -92658,7 +92897,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the metadata of an app.</summary>
+        /// <summary>Gets the metadata of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the metadata for the production
@@ -92706,7 +92945,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the metadata of an app.</summary>
+        /// <summary>Gets the metadata of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -92839,7 +93078,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the metadata of an app.</summary>
+        /// <summary>Gets the metadata of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -92966,9 +93205,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all network features used by the app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets all network features used by the app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="view">The type of view. This can either be "summary" or "detailed".</param>
@@ -93015,9 +93252,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all network features used by the app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets all network features used by the app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="view">The type of view. This can either be "summary" or "detailed".</param>
@@ -93068,9 +93303,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all network features used by the app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets all network features used by the app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -93215,9 +93448,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets all network features used by the app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets all network features used by the app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -93356,7 +93587,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets perfmon counters for web app.</summary>
+        /// <summary>Gets perfmon counters for web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="Filter">Return only usages/metrics specified in the filter. Filter conforms to odata syntax. Example: $filter=(startTime
@@ -93404,7 +93635,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets perfmon counters for web app.</summary>
+        /// <summary>Gets perfmon counters for web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -93455,7 +93686,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets perfmon counters for web app.</summary>
+        /// <summary>Gets perfmon counters for web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="Filter">Return only usages/metrics specified in the filter. Filter conforms to odata syntax. Example: $filter=(startTime
         /// eq 2014-01-01T00:00:00Z and endTime eq 2014-12-31T23:59:59Z and timeGrain eq duration'[Hour|Minute|Day]'.</param>
@@ -93594,7 +93825,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets perfmon counters for web app.</summary>
+        /// <summary>Gets perfmon counters for web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="Filter">Return only usages/metrics specified in the filter. Filter conforms to odata syntax. Example: $filter=(startTime
         /// eq 2014-01-01T00:00:00Z and endTime eq 2014-12-31T23:59:59Z and timeGrain eq duration'[Hour|Minute|Day]'.</param>
@@ -93728,7 +93959,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the premier add-ons of an app.</summary>
+        /// <summary>Gets the premier add-ons of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -93772,7 +94003,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the premier add-ons of an app.</summary>
+        /// <summary>Gets the premier add-ons of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the premier add-ons for the
@@ -93820,7 +94051,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the premier add-ons of an app.</summary>
+        /// <summary>Gets the premier add-ons of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -93953,7 +94184,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the premier add-ons of an app.</summary>
+        /// <summary>Gets the premier add-ons of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -94081,7 +94312,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -94131,7 +94362,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -94185,7 +94416,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -94333,7 +94564,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List module information for a process by its ID for a specific scaled-out instance in a web site.
+        /// List module information for a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -94475,7 +94706,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -94525,7 +94756,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -94579,7 +94810,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -94727,7 +94958,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for List the threads in a process by its ID for a specific scaled-out instance in a web site.
+        /// List the threads in a process by its ID for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -94869,8 +95100,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -94917,8 +95147,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
@@ -94969,8 +95198,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -95113,8 +95341,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a
-        /// web site.
+        /// Get list of processes for a web site, or a deployment slot, or for a specific scaled-out instance in a web site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -95250,7 +95477,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get public certificates for an app or a deployment slot.</summary>
+        /// <summary>Get public certificates for an app or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -95294,7 +95521,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get public certificates for an app or a deployment slot.</summary>
+        /// <summary>Get public certificates for an app or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API gets hostname bindings for the production
@@ -95342,7 +95569,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get public certificates for an app or a deployment slot.</summary>
+        /// <summary>Get public certificates for an app or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -95475,7 +95702,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get public certificates for an app or a deployment slot.</summary>
+        /// <summary>Get public certificates for an app or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -95602,7 +95829,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Git/FTP publishing credentials of an app.</summary>
+        /// <summary>Gets the Git/FTP publishing credentials of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -95646,7 +95873,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Git/FTP publishing credentials of an app.</summary>
+        /// <summary>Gets the Git/FTP publishing credentials of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the publishing credentials
@@ -95694,7 +95921,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Git/FTP publishing credentials of an app.</summary>
+        /// <summary>Gets the Git/FTP publishing credentials of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -95928,7 +96155,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Git/FTP publishing credentials of an app.</summary>
+        /// <summary>Gets the Git/FTP publishing credentials of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -96154,9 +96381,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the publishing profile for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the publishing profile for an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -96206,9 +96431,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the publishing profile for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the publishing profile for an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get the publishing profile for
@@ -96262,9 +96485,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the publishing profile for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the publishing profile for an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Specifies publishingProfileOptions for publishing profile. For example, use {"format": "FileZilla3"}
         /// to get a FileZilla publishing profile.</param>
@@ -96409,9 +96630,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the publishing profile for an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the publishing profile for an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Specifies publishingProfileOptions for publishing profile. For example, use {"format": "FileZilla3"}
         /// to get a FileZilla publishing profile.</param>
@@ -96551,7 +96770,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets hybrid connections configured for an app (or deployment slot, if specified).
+        /// Gets hybrid connections configured for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -96597,7 +96816,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets hybrid connections configured for an app (or deployment slot, if specified).
+        /// Gets hybrid connections configured for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -96647,7 +96866,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets hybrid connections configured for an app (or deployment slot, if specified).
+        /// Gets hybrid connections configured for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -96784,7 +97003,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets hybrid connections configured for an app (or deployment slot, if specified).
+        /// Gets hybrid connections configured for an app (or deployment slot, if specified).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -96912,7 +97131,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -96956,7 +97175,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get backups of the production
@@ -97004,7 +97223,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -97137,7 +97356,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets existing backups of an app.</summary>
+        /// <summary>Gets existing backups of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -97264,9 +97483,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get list of siteextensions for a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get list of siteextensions for a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -97311,9 +97528,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get list of siteextensions for a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get list of siteextensions for a web site, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API uses the production slot.</param>
@@ -97361,9 +97576,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get list of siteextensions for a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get list of siteextensions for a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -97503,9 +97716,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get list of siteextensions for a web site, or a deployment slot.
-        /// </summary>
+        /// <summary>Get list of siteextensions for a web site, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -97640,7 +97851,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Push settings associated with web app.</summary>
+        /// <summary>Gets the Push settings associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -97684,7 +97895,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Push settings associated with web app.</summary>
+        /// <summary>Gets the Push settings associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -97731,7 +97942,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Push settings associated with web app.</summary>
+        /// <summary>Gets the Push settings associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -97863,7 +98074,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets the Push settings associated with web app.</summary>
+        /// <summary>Gets the Push settings associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -97991,7 +98202,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the names of app settings and connection strings that stick to the slot (not swapped).
+        /// Gets the names of app settings and connection strings that stick to the slot (not swapped).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -98037,7 +98248,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Gets the names of app settings and connection strings that stick to the slot (not swapped).
+        /// Gets the names of app settings and connection strings that stick to the slot (not swapped).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -98165,9 +98376,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the difference in configuration settings between two web app slots.
-        /// </summary>
+        /// <summary>Get the difference in configuration settings between two web app slots.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -98216,9 +98425,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the difference in configuration settings between two web app slots.
-        /// </summary>
+        /// <summary>Get the difference in configuration settings between two web app slots.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -98355,9 +98562,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the difference in configuration settings between two web app slots.
-        /// </summary>
+        /// <summary>Get the difference in configuration settings between two web app slots.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the source slot. If a slot is not specified, the production slot is used as the source slot.</param>
@@ -98409,9 +98614,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Get the difference in configuration settings between two web app slots.
-        /// </summary>
+        /// <summary>Get the difference in configuration settings between two web app slots.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -98551,7 +98754,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets an app's deployment slots.</summary>
+        /// <summary>Gets an app's deployment slots.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -98595,7 +98798,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Gets an app's deployment slots.</summary>
+        /// <summary>Gets an app's deployment slots.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -98722,7 +98925,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user.</summary>
+        /// <summary>Returns all Snapshots to the user.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Website Name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -98766,7 +98969,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user from DRSecondary endpoint.</summary>
+        /// <summary>Returns all Snapshots to the user from DRSecondary endpoint.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Website Name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -98810,7 +99013,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user from DRSecondary endpoint.</summary>
+        /// <summary>Returns all Snapshots to the user from DRSecondary endpoint.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Website Name.</param>
         /// <param name="slot">Website Slot.</param>
@@ -98857,7 +99060,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user from DRSecondary endpoint.</summary>
+        /// <summary>Returns all Snapshots to the user from DRSecondary endpoint.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -98991,7 +99194,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user from DRSecondary endpoint.</summary>
+        /// <summary>Returns all Snapshots to the user from DRSecondary endpoint.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -99118,7 +99321,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user.</summary>
+        /// <summary>Returns all Snapshots to the user.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Website Name.</param>
         /// <param name="slot">Website Slot.</param>
@@ -99165,7 +99368,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user.</summary>
+        /// <summary>Returns all Snapshots to the user.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -99297,7 +99500,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Returns all Snapshots to the user.</summary>
+        /// <summary>Returns all Snapshots to the user.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -99424,7 +99627,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -99468,7 +99671,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot.</param>
@@ -99515,7 +99718,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -99647,7 +99850,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -99774,7 +99977,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -99818,7 +100021,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot.</param>
@@ -99865,7 +100068,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -99997,7 +100200,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for This is to allow calling via powershell and ARM template.</summary>
+        /// <summary>This is to allow calling via powershell and ARM template.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -100124,9 +100327,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List a triggered web job's history for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List a triggered web job's history for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -100174,9 +100375,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List a triggered web job's history for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List a triggered web job's history for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -100227,9 +100426,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List a triggered web job's history for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List a triggered web job's history for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -100376,9 +100573,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for List a triggered web job's history for an app, or a deployment slot.
-        /// </summary>
+        /// <summary>List a triggered web job's history for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -100518,7 +100713,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List triggered web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List triggered web jobs for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -100562,7 +100757,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List triggered web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List triggered web jobs for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API deletes a deployment for the production
@@ -100610,7 +100805,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List triggered web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List triggered web jobs for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -100743,7 +100938,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List triggered web jobs for an app, or a deployment slot.</summary>
+        /// <summary>List triggered web jobs for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -100870,9 +101065,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the quota usage information of an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the quota usage information of an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="Filter">Return only information specified in the filter (using OData syntax). For example: $filter=(name.value
@@ -100921,9 +101114,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the quota usage information of an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the quota usage information of an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get quota information of the
@@ -100976,9 +101167,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the quota usage information of an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the quota usage information of an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="Filter">Return only information specified in the filter (using OData syntax). For example: $filter=(name.value
         /// eq 'Metric1' or name.value eq 'Metric2') and startTime eq 2014-01-01T00:00:00Z and endTime eq 2014-12-31T23:59:59Z and
@@ -101120,9 +101309,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the quota usage information of an app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Gets the quota usage information of an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="Filter">Return only information specified in the filter (using OData syntax). For example: $filter=(name.value
         /// eq 'Metric1' or name.value eq 'Metric2') and startTime eq 2014-01-01T00:00:00Z and endTime eq 2014-12-31T23:59:59Z and
@@ -101258,7 +101445,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Get all apps for a subscription.</summary>
+        /// <summary>Get all apps for a subscription.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -101306,9 +101493,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the virtual networks the app (or deployment slot) is connected to.
-        /// </summary>
+        /// <summary>Gets the virtual networks the app (or deployment slot) is connected to.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -101352,9 +101537,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the virtual networks the app (or deployment slot) is connected to.
-        /// </summary>
+        /// <summary>Gets the virtual networks the app (or deployment slot) is connected to.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will get virtual network connections
@@ -101402,9 +101585,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the virtual networks the app (or deployment slot) is connected to.
-        /// </summary>
+        /// <summary>Gets the virtual networks the app (or deployment slot) is connected to.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -101537,9 +101718,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Gets the virtual networks the app (or deployment slot) is connected to.
-        /// </summary>
+        /// <summary>Gets the virtual networks the app (or deployment slot) is connected to.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -101666,7 +101845,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List webjobs for an app, or a deployment slot.</summary>
+        /// <summary>List webjobs for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -101710,7 +101889,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List webjobs for an app, or a deployment slot.</summary>
+        /// <summary>List webjobs for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API returns deployments for the production
@@ -101758,7 +101937,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List webjobs for an app, or a deployment slot.</summary>
+        /// <summary>List webjobs for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -101891,7 +102070,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for List webjobs for an app, or a deployment slot.</summary>
+        /// <summary>List webjobs for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -102084,9 +102263,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Migrates a local (in-app) MySql database to a remote MySql database.
-        /// </summary>
+        /// <summary>Migrates a local (in-app) MySql database to a remote MySql database.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -102135,9 +102312,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Migrates a local (in-app) MySql database to a remote MySql database.
-        /// </summary>
+        /// <summary>Migrates a local (in-app) MySql database to a remote MySql database.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">MySql migration options.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -102371,7 +102546,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a web app.</summary>
+        /// <summary>Restores a web app.</summary>
         /// <param name="subscriptionName">Azure subscription.</param>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
@@ -102423,7 +102598,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a web app.</summary>
+        /// <summary>Restores a web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="subscriptionName">Azure subscription.</param>
         /// <param name="body">Migration migrationOptions.</param>
@@ -102662,7 +102837,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Sets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Sets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
@@ -102713,7 +102888,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Sets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Sets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
@@ -102767,7 +102942,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Sets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Sets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The information for the private access</param>
@@ -102909,7 +103084,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Sets data around private site access enablement and authorized Virtual Networks that can access the site.
+        /// Sets data around private site access enablement and authorized Virtual Networks that can access the site.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The information for the private access</param>
@@ -103045,7 +103220,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reverts the configuration of an app to a previous snapshot.</summary>
+        /// <summary>Reverts the configuration of an app to a previous snapshot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="snapshotId">The ID of the snapshot to read.</param>
@@ -103092,7 +103267,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reverts the configuration of an app to a previous snapshot.</summary>
+        /// <summary>Reverts the configuration of an app to a previous snapshot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="snapshotId">The ID of the snapshot to read.</param>
@@ -103143,7 +103318,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reverts the configuration of an app to a previous snapshot.</summary>
+        /// <summary>Reverts the configuration of an app to a previous snapshot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -103283,7 +103458,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Reverts the configuration of an app to a previous snapshot.</summary>
+        /// <summary>Reverts the configuration of an app to a previous snapshot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -103418,8 +103593,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Resets the configuration settings of the current slot if they were previously modified by calling the
-        /// API with POST.
+        /// Resets the configuration settings of the current slot if they were previously modified by calling the API with POST.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -103465,8 +103639,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Resets the configuration settings of the current slot if they were previously modified by calling the
-        /// API with POST.
+        /// Resets the configuration settings of the current slot if they were previously modified by calling the API with POST.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -103595,8 +103768,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Resets the configuration settings of the current slot if they were previously modified by calling the
-        /// API with POST.
+        /// Resets the configuration settings of the current slot if they were previously modified by calling the API with POST.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -103646,8 +103818,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Resets the configuration settings of the current slot if they were previously modified by calling the
-        /// API with POST.
+        /// Resets the configuration settings of the current slot if they were previously modified by calling the API with POST.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -103781,7 +103952,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restarts an app (or deployment slot, if specified).</summary>
+        /// <summary>Restarts an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="softRestart">Specify true to apply the configuration settings and restarts the app only if necessary. By
@@ -103833,7 +104004,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restarts an app (or deployment slot, if specified).</summary>
+        /// <summary>Restarts an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will restart the production slot.</param>
@@ -103888,7 +104059,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restarts an app (or deployment slot, if specified).</summary>
+        /// <summary>Restarts an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="softRestart">Specify true to apply the configuration settings and restarts the app only if necessary. By
         /// default, the API always restarts and reprovisions the app.</param>
@@ -104032,7 +104203,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restarts an app (or deployment slot, if specified).</summary>
+        /// <summary>Restarts an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="softRestart">Specify true to apply the configuration settings and restarts the app only if necessary. By
         /// default, the API always restarts and reprovisions the app.</param>
@@ -104171,9 +104342,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Restores a specific backup to another app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Restores a specific backup to another app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="backupId">ID of the backup.</param>
@@ -104225,7 +104394,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores an app from a backup blob in Azure Storage.</summary>
+        /// <summary>Restores an app from a backup blob in Azure Storage.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -104274,7 +104443,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores an app from a backup blob in Azure Storage.</summary>
+        /// <summary>Restores an app from a backup blob in Azure Storage.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will restore a backup of the production
@@ -104327,7 +104496,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores an app from a backup blob in Azure Storage.</summary>
+        /// <summary>Restores an app from a backup blob in Azure Storage.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Information on restore request .</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -104567,7 +104736,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores an app from a backup blob in Azure Storage.</summary>
+        /// <summary>Restores an app from a backup blob in Azure Storage.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Information on restore request .</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -104801,7 +104970,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a deleted web app to this web app.</summary>
+        /// <summary>Restores a deleted web app to this web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -104850,7 +105019,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a deleted web app to this web app.</summary>
+        /// <summary>Restores a deleted web app to this web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -104902,7 +105071,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a deleted web app to this web app.</summary>
+        /// <summary>Restores a deleted web app to this web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Deleted web app restore information.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -105141,7 +105310,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a deleted web app to this web app.</summary>
+        /// <summary>Restores a deleted web app to this web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Deleted web app restore information.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -105375,9 +105544,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Restores a specific backup to another app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Restores a specific backup to another app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="backupId">ID of the backup.</param>
@@ -105433,9 +105600,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Restores a specific backup to another app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Restores a specific backup to another app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Information on restore request .</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -105680,7 +105845,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a web app from a snapshot.</summary>
+        /// <summary>Restores a web app from a snapshot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -105730,7 +105895,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a web app from a snapshot.</summary>
+        /// <summary>Restores a web app from a snapshot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -105783,7 +105948,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a web app from a snapshot.</summary>
+        /// <summary>Restores a web app from a snapshot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Snapshot restore settings. Snapshot information can be obtained by calling GetDeletedSites or GetSiteSnapshots
         /// API.</param>
@@ -106024,7 +106189,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Restores a web app from a snapshot.</summary>
+        /// <summary>Restores a web app from a snapshot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Snapshot restore settings. Snapshot information can be obtained by calling GetDeletedSites or GetSiteSnapshots
         /// API.</param>
@@ -106260,9 +106425,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Restores a specific backup to another app (or deployment slot, if specified).
-        /// </summary>
+        /// <summary>Restores a specific backup to another app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Information on restore request .</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -106501,7 +106664,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Run a triggered web job for an app, or a deployment slot.</summary>
+        /// <summary>Run a triggered web job for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -106549,7 +106712,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Run a triggered web job for an app, or a deployment slot.</summary>
+        /// <summary>Run a triggered web job for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -106600,7 +106763,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Run a triggered web job for an app, or a deployment slot.</summary>
+        /// <summary>Run a triggered web job for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -106745,7 +106908,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Run a triggered web job for an app, or a deployment slot.</summary>
+        /// <summary>Run a triggered web job for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -106885,7 +107048,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Starts an app (or deployment slot, if specified).</summary>
+        /// <summary>Starts an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -106929,7 +107092,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Start a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -106977,7 +107140,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Start a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -107029,7 +107192,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Start a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -107175,7 +107338,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Start a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -107315,7 +107478,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
@@ -107368,7 +107531,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
@@ -107424,7 +107587,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
         /// <param name="maxFrameLength">The maximum frame length in bytes (Optional).</param>
@@ -107668,7 +107831,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
         /// <param name="maxFrameLength">The maximum frame length in bytes (Optional).</param>
@@ -107907,7 +108070,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Starts an app (or deployment slot, if specified).</summary>
+        /// <summary>Starts an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will start the production slot.</param>
@@ -107954,7 +108117,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Starts an app (or deployment slot, if specified).</summary>
+        /// <summary>Starts an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -108086,7 +108249,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Starts an app (or deployment slot, if specified).</summary>
+        /// <summary>Starts an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -108140,9 +108303,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Start capturing network packets for the site (To be deprecated).
-        /// </summary>
+        /// <summary>Start capturing network packets for the site (To be deprecated).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
@@ -108195,7 +108356,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
@@ -108248,7 +108409,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
@@ -108304,7 +108465,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
         /// <param name="maxFrameLength">The maximum frame length in bytes (Optional).</param>
@@ -108550,7 +108711,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Start capturing network packets for the site.</summary>
+        /// <summary>Start capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
         /// <param name="maxFrameLength">The maximum frame length in bytes (Optional).</param>
@@ -108791,9 +108952,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Start capturing network packets for the site (To be deprecated).
-        /// </summary>
+        /// <summary>Start capturing network packets for the site (To be deprecated).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
@@ -108849,9 +109008,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Start capturing network packets for the site (To be deprecated).
-        /// </summary>
+        /// <summary>Start capturing network packets for the site (To be deprecated).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
         /// <param name="maxFrameLength">The maximum frame length in bytes (Optional).</param>
@@ -108996,9 +109153,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Start capturing network packets for the site (To be deprecated).
-        /// </summary>
+        /// <summary>Start capturing network packets for the site (To be deprecated).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="durationInSeconds">The duration to keep capturing in seconds.</param>
         /// <param name="maxFrameLength">The maximum frame length in bytes (Optional).</param>
@@ -109211,7 +109366,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stops an app (or deployment slot, if specified).</summary>
+        /// <summary>Stops an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -109255,7 +109410,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Stop a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -109303,7 +109458,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Stop a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Site name.</param>
         /// <param name="webJobName">Name of Web Job.</param>
@@ -109355,7 +109510,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Stop a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -109501,7 +109656,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop a continuous web job for an app, or a deployment slot.</summary>
+        /// <summary>Stop a continuous web job for an app, or a deployment slot.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNotFound">a delegate that is called when the remote service returns 404 (NotFound).</param>
@@ -109641,7 +109796,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -109686,7 +109841,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="slot">The name of the slot for this web app.</param>
@@ -109734,7 +109889,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -109874,7 +110029,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -110009,7 +110164,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stops an app (or deployment slot, if specified).</summary>
+        /// <summary>Stops an app (or deployment slot, if specified).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will stop the production slot.</param>
@@ -110056,7 +110211,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stops an app (or deployment slot, if specified).</summary>
+        /// <summary>Stops an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -110188,7 +110343,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stops an app (or deployment slot, if specified).</summary>
+        /// <summary>Stops an app (or deployment slot, if specified).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -110242,7 +110397,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -110287,7 +110442,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="slot">The name of the slot for this web app.</param>
@@ -110335,7 +110490,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -110475,7 +110630,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Stop ongoing capturing network packets for the site.</summary>
+        /// <summary>Stop ongoing capturing network packets for the site.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
@@ -110683,7 +110838,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Swaps two deployment slots of an app.</summary>
+        /// <summary>Swaps two deployment slots of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the source slot. If a slot is not specified, the production slot is used as the source slot.</param>
@@ -110735,7 +110890,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Swaps two deployment slots of an app.</summary>
+        /// <summary>Swaps two deployment slots of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -110797,7 +110952,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Swaps two deployment slots of an app.</summary>
+        /// <summary>Swaps two deployment slots of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -110846,7 +111001,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Swaps two deployment slots of an app.</summary>
+        /// <summary>Swaps two deployment slots of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON object that contains the target slot name. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -111257,7 +111412,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -111301,7 +111456,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot.</param>
@@ -111348,7 +111503,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -111480,7 +111635,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -111607,7 +111762,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -111651,7 +111806,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot.</param>
@@ -111698,7 +111853,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -111830,7 +111985,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Syncs function trigger metadata to the management database</summary>
+        /// <summary>Syncs function trigger metadata to the management database</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onNoContent">a delegate that is called when the remote service returns 204 (NoContent).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -111957,7 +112112,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Sync web app repository.</summary>
+        /// <summary>Sync web app repository.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -112001,7 +112156,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Sync web app repository.</summary>
+        /// <summary>Sync web app repository.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -112048,7 +112203,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Sync web app repository.</summary>
+        /// <summary>Sync web app repository.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -112180,7 +112335,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Sync web app repository.</summary>
+        /// <summary>Sync web app repository.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
         /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
@@ -112308,7 +112463,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Unique name of the app to create or update. To create or update a deployment slot, use the {slot} parameter.</param>
@@ -112358,7 +112513,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the application settings of an app.</summary>
+        /// <summary>Replaces the application settings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -112407,7 +112562,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the application settings of an app.</summary>
+        /// <summary>Replaces the application settings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the application settings
@@ -112460,7 +112615,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the application settings of an app.</summary>
+        /// <summary>Replaces the application settings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Application settings of the app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -112603,7 +112758,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the application settings of an app.</summary>
+        /// <summary>Replaces the application settings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Application settings of the app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -112738,9 +112893,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Updates the Authentication / Authorization settings associated with web app.
-        /// </summary>
+        /// <summary>Updates the Authentication / Authorization settings associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -112789,9 +112942,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Updates the Authentication / Authorization settings associated with web app.
-        /// </summary>
+        /// <summary>Updates the Authentication / Authorization settings associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -112843,9 +112994,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Updates the Authentication / Authorization settings associated with web app.
-        /// </summary>
+        /// <summary>Updates the Authentication / Authorization settings associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Auth settings associated with web app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -112985,9 +113134,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Updates the Authentication / Authorization settings associated with web app.
-        /// </summary>
+        /// <summary>Updates the Authentication / Authorization settings associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Auth settings associated with web app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -113122,7 +113269,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Azure storage account configurations of an app.</summary>
+        /// <summary>Updates the Azure storage account configurations of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -113171,7 +113318,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Azure storage account configurations of an app.</summary>
+        /// <summary>Updates the Azure storage account configurations of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the Azure storage account
@@ -113224,7 +113371,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Azure storage account configurations of an app.</summary>
+        /// <summary>Updates the Azure storage account configurations of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Azure storage accounts of the app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -113367,7 +113514,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Azure storage account configurations of an app.</summary>
+        /// <summary>Updates the Azure storage account configurations of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Azure storage accounts of the app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -113502,7 +113649,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the backup configuration of an app.</summary>
+        /// <summary>Updates the backup configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -113551,7 +113698,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the backup configuration of an app.</summary>
+        /// <summary>Updates the backup configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the backup configuration
@@ -113604,7 +113751,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the backup configuration of an app.</summary>
+        /// <summary>Updates the backup configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Edited backup configuration.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -113747,7 +113894,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the backup configuration of an app.</summary>
+        /// <summary>Updates the backup configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Edited backup configuration.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -113882,7 +114029,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -113931,7 +114078,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update configuration for the
@@ -113984,7 +114131,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteConfig object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -114125,7 +114272,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the configuration of an app.</summary>
+        /// <summary>Updates the configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteConfig object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -114260,7 +114407,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the connection strings of an app.</summary>
+        /// <summary>Replaces the connection strings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -114309,7 +114456,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the connection strings of an app.</summary>
+        /// <summary>Replaces the connection strings of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the connection settings
@@ -114362,7 +114509,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the connection strings of an app.</summary>
+        /// <summary>Replaces the connection strings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Connection strings of the app or deployment slot. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -114503,7 +114650,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the connection strings of an app.</summary>
+        /// <summary>Replaces the connection strings of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Connection strings of the app or deployment slot. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -114638,7 +114785,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the logging configuration of an app.</summary>
+        /// <summary>Updates the logging configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -114688,7 +114835,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the logging configuration of an app.</summary>
+        /// <summary>Updates the logging configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the logging configuration
@@ -114742,7 +114889,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the logging configuration of an app.</summary>
+        /// <summary>Updates the logging configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A SiteLogsConfig JSON object that contains the logging configuration to change in the "properties"
         /// property.</param>
@@ -114887,7 +115034,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the logging configuration of an app.</summary>
+        /// <summary>Updates the logging configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A SiteLogsConfig JSON object that contains the logging configuration to change in the "properties"
         /// property.</param>
@@ -115025,7 +115172,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -115078,7 +115225,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -115135,7 +115282,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the domain ownership properties.</param>
@@ -115284,7 +115431,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
+        /// Creates a domain ownership identifier for web app, or updates an existing ownership identifier.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the domain ownership properties.</param>
@@ -115426,7 +115573,191 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Updates whether FTP is allowed on the site or not.</summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="body">Publishing Credentials Policies parameters.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsUpdateFtpAllowed(string resourceGroupName, string name, string subscriptionId, Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity body, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + global::System.Uri.EscapeDataString(subscriptionId)
+                        + "/resourceGroups/"
+                        + global::System.Uri.EscapeDataString(resourceGroupName)
+                        + "/providers/Microsoft.Web/sites/"
+                        + global::System.Uri.EscapeDataString(name)
+                        + "/basicPublishingCredentialsPolicies/ftp"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Put, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // set body content
+                request.Content = new global::System.Net.Http.StringContent(null != body ? body.ToJson(null).ToString() : @"{}", global::System.Text.Encoding.UTF8);
+                request.Content.Headers.ContentType = global::System.Net.Http.Headers.MediaTypeHeaderValue.Parse("application/json");
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BodyContentSet); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsUpdateFtpAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Updates whether FTP is allowed on the site or not.</summary>
+        /// <param name="viaIdentity"></param>
+        /// <param name="body">Publishing Credentials Policies parameters.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsUpdateFtpAllowedViaIdentity(global::System.String viaIdentity, Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity body, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // verify that Identity format is an exact match for uri
+
+                var _match = new global::System.Text.RegularExpressions.Regex("^/subscriptions/(?<subscriptionId>[^/]+)/resourceGroups/(?<resourceGroupName>[^/]+)/providers/Microsoft.Web/sites/(?<name>[^/]+)/basicPublishingCredentialsPolicies/ftp$", global::System.Text.RegularExpressions.RegexOptions.IgnoreCase).Match(viaIdentity);
+                if (!_match.Success)
+                {
+                    throw new global::System.Exception("Invalid identity for URI '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/basicPublishingCredentialsPolicies/ftp'");
+                }
+
+                // replace URI parameters with values from identity
+                var resourceGroupName = _match.Groups["resourceGroupName"].Value;
+                var name = _match.Groups["name"].Value;
+                var subscriptionId = _match.Groups["subscriptionId"].Value;
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + subscriptionId
+                        + "/resourceGroups/"
+                        + resourceGroupName
+                        + "/providers/Microsoft.Web/sites/"
+                        + name
+                        + "/basicPublishingCredentialsPolicies/ftp"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Put, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // set body content
+                request.Content = new global::System.Net.Http.StringContent(null != body ? body.ToJson(null).ToString() : @"{}", global::System.Text.Encoding.UTF8);
+                request.Content.Headers.ContentType = global::System.Net.Http.Headers.MediaTypeHeaderValue.Parse("application/json");
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BodyContentSet); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsUpdateFtpAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Actual wire call for <see cref="WebAppsUpdateFtpAllowed" /> method.</summary>
+        /// <param name="request">the prepared HttpRequestMessage to send.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsUpdateFtpAllowed_Call(global::System.Net.Http.HttpRequestMessage request, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            using( NoSynchronizationContext )
+            {
+                global::System.Net.Http.HttpResponseMessage _response = null;
+                try
+                {
+                    var sendTask = sender.SendAsync(request, eventListener);
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeCall, request); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    _response = await sendTask;
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.ResponseCreated, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    var _contentType = _response.Content.Headers.ContentType?.MediaType;
+
+                    switch ( _response.StatusCode )
+                    {
+                        case global::System.Net.HttpStatusCode.OK:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onOk(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.CsmPublishingCredentialsPoliciesEntity.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                        default:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onDefault(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.DefaultErrorResponse.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                    }
+                }
+                finally
+                {
+                    // finally statements
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.Finally, request, _response);
+                    _response?.Dispose();
+                    request?.Dispose();
+                }
+            }
+        }
+
+        /// <summary>
+        /// Validation method for <see cref="WebAppsUpdateFtpAllowed" /> method. Call this like the actual call, but you will get
+        /// validation events back.
+        /// </summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="body">Publishing Credentials Policies parameters.</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsUpdateFtpAllowed_Validate(string resourceGroupName, string name, string subscriptionId, Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity body, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener)
+        {
+            using( NoSynchronizationContext )
+            {
+                await eventListener.AssertNotNull(nameof(resourceGroupName),resourceGroupName);
+                await eventListener.AssertMinimumLength(nameof(resourceGroupName),resourceGroupName,1);
+                await eventListener.AssertMaximumLength(nameof(resourceGroupName),resourceGroupName,90);
+                await eventListener.AssertRegEx(nameof(resourceGroupName),resourceGroupName,@"^[-\w\._\(\)]+[^\.]$");
+                await eventListener.AssertNotNull(nameof(name),name);
+                await eventListener.AssertNotNull(nameof(subscriptionId),subscriptionId);
+                await eventListener.AssertNotNull(nameof(body), body);
+                await eventListener.AssertObjectIsValid(nameof(body), body);
+            }
+        }
+
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -115480,7 +115811,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">The name of the web app.</param>
         /// <param name="namespaceName">The namespace for this hybrid connection.</param>
@@ -115537,7 +115868,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The details of the hybrid connection.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -115686,7 +116017,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Creates a new Hybrid Connection using a Service Bus relay.</summary>
+        /// <summary>Creates a new Hybrid Connection using a Service Bus relay.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The details of the hybrid connection.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -115830,7 +116161,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the metadata of an app.</summary>
+        /// <summary>Replaces the metadata of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -115879,7 +116210,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the metadata of an app.</summary>
+        /// <summary>Replaces the metadata of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the metadata for the production
@@ -115932,7 +116263,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the metadata of an app.</summary>
+        /// <summary>Replaces the metadata of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Edited metadata of the app or deployment slot. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -116073,7 +116404,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Replaces the metadata of an app.</summary>
+        /// <summary>Replaces the metadata of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Edited metadata of the app or deployment slot. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -116208,7 +116539,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -116259,7 +116590,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="premierAddOnName">Add-on name.</param>
@@ -116314,7 +116645,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the edited premier add-on.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -116459,7 +116790,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates a named add-on of an app.</summary>
+        /// <summary>Updates a named add-on of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the edited premier add-on.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -116599,7 +116930,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -116652,7 +116983,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -116709,7 +117040,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of the hybrid connection configuration.</param>
@@ -116858,7 +117189,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
+        /// Creates a new hybrid connection configuration (PUT), or updates an existing one (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Details of the hybrid connection configuration.</param>
@@ -116998,7 +117329,191 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Push settings associated with web app.</summary>
+        /// <summary>Updates whether user publishing credentials are allowed on the site or not.</summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="body">Publishing Credentials Policies parameters.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsUpdateScmAllowed(string resourceGroupName, string name, string subscriptionId, Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity body, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + global::System.Uri.EscapeDataString(subscriptionId)
+                        + "/resourceGroups/"
+                        + global::System.Uri.EscapeDataString(resourceGroupName)
+                        + "/providers/Microsoft.Web/sites/"
+                        + global::System.Uri.EscapeDataString(name)
+                        + "/basicPublishingCredentialsPolicies/scm"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Put, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // set body content
+                request.Content = new global::System.Net.Http.StringContent(null != body ? body.ToJson(null).ToString() : @"{}", global::System.Text.Encoding.UTF8);
+                request.Content.Headers.ContentType = global::System.Net.Http.Headers.MediaTypeHeaderValue.Parse("application/json");
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BodyContentSet); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsUpdateScmAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Updates whether user publishing credentials are allowed on the site or not.</summary>
+        /// <param name="viaIdentity"></param>
+        /// <param name="body">Publishing Credentials Policies parameters.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        public async global::System.Threading.Tasks.Task WebAppsUpdateScmAllowedViaIdentity(global::System.String viaIdentity, Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity body, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            var apiVersion = @"2019-08-01";
+            // Constant Parameters
+            using( NoSynchronizationContext )
+            {
+                // verify that Identity format is an exact match for uri
+
+                var _match = new global::System.Text.RegularExpressions.Regex("^/subscriptions/(?<subscriptionId>[^/]+)/resourceGroups/(?<resourceGroupName>[^/]+)/providers/Microsoft.Web/sites/(?<name>[^/]+)/basicPublishingCredentialsPolicies/scm$", global::System.Text.RegularExpressions.RegexOptions.IgnoreCase).Match(viaIdentity);
+                if (!_match.Success)
+                {
+                    throw new global::System.Exception("Invalid identity for URI '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{name}/basicPublishingCredentialsPolicies/scm'");
+                }
+
+                // replace URI parameters with values from identity
+                var resourceGroupName = _match.Groups["resourceGroupName"].Value;
+                var name = _match.Groups["name"].Value;
+                var subscriptionId = _match.Groups["subscriptionId"].Value;
+                // construct URL
+                var pathAndQuery = global::System.Text.RegularExpressions.Regex.Replace(
+                        "/subscriptions/"
+                        + subscriptionId
+                        + "/resourceGroups/"
+                        + resourceGroupName
+                        + "/providers/Microsoft.Web/sites/"
+                        + name
+                        + "/basicPublishingCredentialsPolicies/scm"
+                        + "?"
+                        + "api-version=" + global::System.Uri.EscapeDataString(apiVersion)
+                        ,"\\?&*$|&*$|(\\?)&+|(&)&+","$1$2");
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.URLCreated, pathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                // generate request object
+                var _url = new global::System.Uri($"https://management.azure.com{pathAndQuery}");
+                var request =  new global::System.Net.Http.HttpRequestMessage(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Method.Put, _url);
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.RequestCreated, request.RequestUri.PathAndQuery); if( eventListener.Token.IsCancellationRequested ) { return; }
+
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.HeaderParametersAdded); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // set body content
+                request.Content = new global::System.Net.Http.StringContent(null != body ? body.ToJson(null).ToString() : @"{}", global::System.Text.Encoding.UTF8);
+                request.Content.Headers.ContentType = global::System.Net.Http.Headers.MediaTypeHeaderValue.Parse("application/json");
+                await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BodyContentSet); if( eventListener.Token.IsCancellationRequested ) { return; }
+                // make the call
+                await this.WebAppsUpdateScmAllowed_Call(request,onOk,onDefault,eventListener,sender);
+            }
+        }
+
+        /// <summary>Actual wire call for <see cref="WebAppsUpdateScmAllowed" /> method.</summary>
+        /// <param name="request">the prepared HttpRequestMessage to send.</param>
+        /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
+        /// <param name="onDefault">a delegate that is called when the remote service returns default (any response code not handled
+        /// elsewhere).</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <param name="sender">an instance of an Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync pipeline to use to make the request.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsUpdateScmAllowed_Call(global::System.Net.Http.HttpRequestMessage request, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity>, global::System.Threading.Tasks.Task> onOk, global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.Tasks.Task<Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.IDefaultErrorResponse>, global::System.Threading.Tasks.Task> onDefault, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.ISendAsync sender)
+        {
+            using( NoSynchronizationContext )
+            {
+                global::System.Net.Http.HttpResponseMessage _response = null;
+                try
+                {
+                    var sendTask = sender.SendAsync(request, eventListener);
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeCall, request); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    _response = await sendTask;
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.ResponseCreated, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                    var _contentType = _response.Content.Headers.ContentType?.MediaType;
+
+                    switch ( _response.StatusCode )
+                    {
+                        case global::System.Net.HttpStatusCode.OK:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onOk(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.CsmPublishingCredentialsPoliciesEntity.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                        default:
+                        {
+                            await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.BeforeResponseDispatch, _response); if( eventListener.Token.IsCancellationRequested ) { return; }
+                            await onDefault(_response,_response.Content.ReadAsStringAsync().ContinueWith( body => Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.DefaultErrorResponse.FromJson(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Json.JsonNode.Parse(body.Result)) ));
+                            break;
+                        }
+                    }
+                }
+                finally
+                {
+                    // finally statements
+                    await eventListener.Signal(Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.Events.Finally, request, _response);
+                    _response?.Dispose();
+                    request?.Dispose();
+                }
+            }
+        }
+
+        /// <summary>
+        /// Validation method for <see cref="WebAppsUpdateScmAllowed" /> method. Call this like the actual call, but you will get
+        /// validation events back.
+        /// </summary>
+        /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
+        /// <param name="name">Name of the app.</param>
+        /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
+        /// <param name="body">Publishing Credentials Policies parameters.</param>
+        /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
+        /// <returns>
+        /// A <see cref="global::System.Threading.Tasks.Task" /> that will be complete when handling of the response is completed.
+        /// </returns>
+        internal async global::System.Threading.Tasks.Task WebAppsUpdateScmAllowed_Validate(string resourceGroupName, string name, string subscriptionId, Microsoft.Azure.PowerShell.Cmdlets.Functions.Models.Api20190801.ICsmPublishingCredentialsPoliciesEntity body, Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener eventListener)
+        {
+            using( NoSynchronizationContext )
+            {
+                await eventListener.AssertNotNull(nameof(resourceGroupName),resourceGroupName);
+                await eventListener.AssertMinimumLength(nameof(resourceGroupName),resourceGroupName,1);
+                await eventListener.AssertMaximumLength(nameof(resourceGroupName),resourceGroupName,90);
+                await eventListener.AssertRegEx(nameof(resourceGroupName),resourceGroupName,@"^[-\w\._\(\)]+[^\.]$");
+                await eventListener.AssertNotNull(nameof(name),name);
+                await eventListener.AssertNotNull(nameof(subscriptionId),subscriptionId);
+                await eventListener.AssertNotNull(nameof(body), body);
+                await eventListener.AssertObjectIsValid(nameof(body), body);
+            }
+        }
+
+        /// <summary>Updates the Push settings associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -117047,7 +117562,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Push settings associated with web app.</summary>
+        /// <summary>Updates the Push settings associated with web app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of web app.</param>
         /// <param name="slot">Name of web app slot. If not specified then will default to production slot.</param>
@@ -117099,7 +117614,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Push settings associated with web app.</summary>
+        /// <summary>Updates the Push settings associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Push settings associated with web app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -117239,7 +117754,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the Push settings associated with web app.</summary>
+        /// <summary>Updates the Push settings associated with web app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Push settings associated with web app.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -117375,12 +117890,11 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Unique name of the app to create or update. To create or update a deployment slot, use the {slot} parameter.</param>
-        /// <param name="slot">Name of the deployment slot to create or update. By default, this API attempts to create or modify
-        /// the production slot.</param>
+        /// <param name="slot">Name of the deployment slot to create or update. The name 'production' is reserved.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -117430,8 +117944,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Updates the names of application settings and connection string that remain with the slot during swap
-        /// operation.
+        /// Updates the names of application settings and connection string that remain with the slot during swap operation.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -117482,8 +117995,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Updates the names of application settings and connection string that remain with the slot during swap
-        /// operation.
+        /// Updates the names of application settings and connection string that remain with the slot during swap operation.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Names of application settings and connection strings. See example.</param>
@@ -117620,7 +118132,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
@@ -117745,8 +118257,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Unique name of the app to create or update. To create or update a deployment slot, use the {slot} parameter.</param>
-        /// <param name="slot">Name of the deployment slot to create or update. By default, this API attempts to create or modify
-        /// the production slot.</param>
+        /// <param name="slot">Name of the deployment slot to create or update. The name 'production' is reserved.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.Functions.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -117769,7 +118280,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="subscriptionId">Your Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000).</param>
@@ -117820,7 +118331,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="slot">Name of the deployment slot. If a slot is not specified, the API will update the source control configuration
@@ -117875,7 +118386,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteSourceControl object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -118032,7 +118543,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>Description for Updates the source control configuration of an app.</summary>
+        /// <summary>Updates the source control configuration of an app.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">JSON representation of a SiteSourceControl object. See example.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -118184,8 +118695,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
@@ -118237,8 +118748,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
@@ -118294,8 +118805,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="viaIdentity"></param>
@@ -118441,8 +118952,8 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing
-        /// a GET against this resource, and 2) that the target Subnet has already been delegated, and is not
+        /// Integrates this Web App with a Virtual Network. This requires that 1) "swiftSupported" is true when doing a GET against
+        /// this resource, and 2) that the target Subnet has already been delegated, and is not
         /// in use by another App Service Plan other than the one this App is in.
         /// </summary>
         /// <param name="viaIdentity"></param>
@@ -118582,7 +119093,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
+        /// Creates a new web, mobile, or API app in an existing resource group, or updates an existing app.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">A JSON representation of the app properties. See example.</param>
@@ -118643,7 +119154,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -118695,9 +119206,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -118751,9 +119260,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
         /// <param name="vnetName">Name of the Virtual Network.</param>
@@ -118811,9 +119318,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The properties to update this gateway with.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -118965,9 +119470,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
             }
         }
 
-        /// <summary>
-        /// Description for Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).
-        /// </summary>
+        /// <summary>Adds a gateway to a connected Virtual Network (PUT) or updates it (PATCH).</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">The properties to update this gateway with.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -119112,7 +119615,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="resourceGroupName">Name of the resource group to which the resource belongs.</param>
         /// <param name="name">Name of the app.</param>
@@ -119169,7 +119672,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the Virtual Network connection. See example.</param>
@@ -119316,7 +119819,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.Functions
         }
 
         /// <summary>
-        /// Description for Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
+        /// Adds a Virtual Network connection to an app or slot (PUT) or updates the connection properties (PATCH).
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Properties of the Virtual Network connection. See example.</param>
