@@ -11,33 +11,24 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 // ----------------------------------------------------------------------------------
+using Microsoft.WindowsAzure.Commands.ScenarioTest;
+using Xunit;
 
-using Microsoft.WindowsAzure.Commands.Test.Utilities.Common;
-using System;
-
-namespace Microsoft.Azure.Commands.KeyVault.Test.ScenarioTests
+namespace Microsoft.Azure.Commands.EventHub.Test.ScenarioTests
 {
-    public class KeyVaultTestFixture : RMTestBase, IDisposable
+    public class PaginationTests : EventHubTestRunner
     {
-        public string TagName { get; set; } = "testtag";
-        public string TagValue { get; set; } = "testvalue";
 
-        public string ResourceGroupName { get; set; }
-        public string Location { get; set; }
-        public string PreCreatedVault { get; set; }
-
-        public KeyVaultTestFixture()
+        public PaginationTests(Xunit.Abstractions.ITestOutputHelper output)
+            : base(output)
         {
         }
 
-        public void Initialize(string className)
+        [Fact]
+        [Trait(Category.AcceptanceType, Category.CheckIn)]
+        public void ApplicationGroupPaginationTests()
         {
-            // no op
-        }
-
-        public void Dispose()
-        {
-            GC.SuppressFinalize(this);
+            TestRunner.RunTestScript("ApplicationGroupPagination");
         }
     }
 }
