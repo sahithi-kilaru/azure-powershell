@@ -166,8 +166,8 @@ $generalCommands = @(
     @{
         Name = "Import Az.Accounts in Parallel";
         Command = {
-            if ($null -ne $env:SYSTEM_DEFINITIONID) {
-                Write-Host "Skipping because 'Start-Job' is not supported by design in scenarios where PowerShell is being hosted in other applications."
+            if ($null -ne $env:SYSTEM_DEFINITIONID -or $null -ne $env:Release_DefinitionId -or $null -ne $env:AZUREPS_HOST_ENVIRONMENT) {
+                Write-Warning "Skipping because 'Start-Job' is not supported by design in scenarios where PowerShell is being hosted in other applications."
                 return
             }
             $importJobs = @()
@@ -190,7 +190,7 @@ if($Reverse.IsPresent){
     [array]::Reverse($resourceTestCommands)
 }
 
-$resourceCommands=$resourceSetUpCommands+$resourceTestCommands+$resourceCleanUpCommands+$generalCommands
+$resourceCommands = $resourceSetUpCommands + $resourceTestCommands + $resourceCleanUpCommands + $generalCommands
 
 $startTime = Get-Date
 $resourceCommands | ForEach-Object {
