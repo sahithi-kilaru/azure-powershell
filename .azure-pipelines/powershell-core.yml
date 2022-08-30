@@ -1,8 +1,8 @@
 variables:
   WindowsName: windows
-  WindowsImage: windows-2019
+  WindowsImagePool: pool-windows-2019
   LinuxName: linux
-  LinuxImage: ubuntu-20.04
+  LinuxImagePool: pool-ubuntu-2004
   MacOSName: macOS
   MacOSImage: macOS-11
   TestFramework: netcoreapp3.1
@@ -33,9 +33,9 @@ jobs:
     matrix:
       windows:
         OSName: ${{ variables.WindowsName }}
-        ImageName: ${{ variables.WindowsImage }}
+        ImagePoolName: ${{ variables.WindowsImagePool }}
   pool:
-    vmImage: $(ImageName)
+    name: $(ImagePoolName)
 
   steps:
   - template: util/build-steps.yml
@@ -53,9 +53,9 @@ jobs:
     matrix:
       windows:
         OSName: ${{ variables.WindowsName }}
-        ImageName: ${{ variables.WindowsImage }}
+        ImagePoolName: ${{ variables.WindowsImagePool }}
   pool:
-    vmImage: $(ImageName)
+    name: $(ImagePoolName)
 
   steps:
   - template: util/analyze-steps.yml
@@ -73,10 +73,28 @@ jobs:
     matrix:
       windows:
         OSName: ${{ variables.WindowsName }}
-        ImageName: ${{ variables.WindowsImage }}
+        ImagePoolName: ${{ variables.WindowsImagePool }}
       linux:
         OSName: ${{ variables.LinuxName }}
-        ImageName: ${{ variables.LinuxImage }}
+        ImagePoolName: ${{ variables.LinuxImagePool }}
+  pool:
+    name: $(ImagePoolName)
+
+  steps:
+  - template: util/test-steps.yml
+    parameters:
+      osName: $(OSName)
+      testFramework: ${{ variables.TestFramework }}
+      testTarget: ${{ variables.TestTarget }}
+      configuration: ${{ variables.Configuration }}
+
+- job: Test_macOS
+  displayName: Test macOS
+  dependsOn: Build
+  condition: succeeded()
+  timeoutInMinutes: ${{ variables.TestTimeoutInMinutes }}
+  strategy:
+    matrix:
       macOS:
         OSName: ${{ variables.MacOSName }}
         ImageName: ${{ variables.MacOSImage }}
