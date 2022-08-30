@@ -1,6 +1,6 @@
 variables:
   WindowsName: windows
-  WindowsImage: windows-2019
+  WindowsImagePool: pool-windows-2019
   TestFramework: netcoreapp3.1
   TestTarget: Test
   Configuration: Debug
@@ -24,7 +24,7 @@ jobs:
   condition: and(eq(variables.IsGenerateBased, false), succeeded())
   timeoutInMinutes: ${{ variables.BuildTimeoutInMinutes }}
   pool:
-    vmImage: ${{ variables.WindowsImage }}
+    name: ${{ variables.WindowsImagePool }}
 
   steps:
   - task: ms.vss-governance-buildtask.governance-build-task-component-detection.ComponentGovernanceComponentDetection@0
@@ -45,9 +45,9 @@ jobs:
     matrix:
       windows:
         OSName: ${{ variables.WindowsName }}
-        ImageName: ${{ variables.WindowsImage }}
+        ImagePoolName: ${{ variables.WindowsImagePool }}
   pool:
-    vmImage: $(ImageName)
+    name: $(ImagePoolName)
 
   steps:
   - template: util/analyze-steps.yml
@@ -65,9 +65,9 @@ jobs:
     matrix:
       windows:
         OSName: ${{ variables.WindowsName }}
-        ImageName: ${{ variables.WindowsImage }}
+        ImagePoolName: ${{ variables.WindowsImagePool }}
   pool:
-    vmImage: $(ImageName)
+    name: $(ImagePoolName)
 
   steps:
   - template: util/test-steps.yml
