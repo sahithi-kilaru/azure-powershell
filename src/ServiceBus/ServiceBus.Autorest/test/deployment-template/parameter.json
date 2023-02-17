@@ -3,19 +3,22 @@
   "contentVersion": "1.0.0.0",
   "parameters": {
     "namespace_name": {
-      "value": "namespaceNamec1leiv"
+      "value": "namespaceNamerkhezt"
+    },
+    "system_assigned_namespace_name": {
+      "value": "namespaceName95fo0b"
     },
     "standard_namespace_name": {
-      "value": "namespaceNamereiw5s"
+      "value": "namespaceNameow2jqc"
     },
     "namespaceResourceId": {
-      "value": "/subscriptions/326100e2-f69d-4268-8503-075374f62b6e/resourceGroups/resourceGroupAutorest8pghli/providers/Microsoft.ServiceBus/namespaces/namespaceNamec1leiv"
+      "value": "/subscriptions/326100e2-f69d-4268-8503-075374f62b6e/resourceGroups/resourceGroupAutorestpnv5dx/providers/Microsoft.ServiceBus/namespaces/namespaceNamerkhezt"
     },
     "peName1": {
-      "value": "pe1pfd7tg"
+      "value": "pe1dgxn5s"
     },
     "peName2": {
-      "value": "pe2o9yp1q"
+      "value": "pe2jac6oz"
     }
   }
 }

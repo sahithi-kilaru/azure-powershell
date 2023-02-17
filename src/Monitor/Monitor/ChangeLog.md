@@ -20,6 +20,23 @@
 
 ## Upcoming Release
 
+## Version 4.4.1
+* Removed default value for time window for autoscale profile [#20660]
+  * `Get-AzAutoscaleSetting`
+  * `New-AzAutoscaleSetting`
+
+## Version 4.4.0
+* Fixed bug for `Remove-AzDataCollectionRuleAssociation` [#20207]
+* Added support for test notifications cmdlets
+  * `Test-AzActionGroup`
+* Fixed start time parameter description of `Get-AzActivityLog` [#20409]
+
+## Version 4.3.0
+* Fixed bug for `New-AzActivityLogAlert` and `Update-AzActivityLogAlert` [#19927]
+
+## Version 4.2.1
+* Upgraded AutoMapper to Microsoft.Azure.PowerShell.AutoMapper 6.2.2 with fix [#18721]
+
 ## Version 4.2.0
 * [Breaking Change] Upgraded API version for ActivityLogAlert from 2017-04-01 to 2020-10-01, affected cmdlets:
   * `Get-AzActivityLogAlert`
@@ -133,16 +150,6 @@
 * Removed redundant definition for RetentionPolicy in PSLogProfile [#7608]
 * Removed redundant properties difined in PSEventData [#11353]
 * Renamed `Get-AzLog` to `Get-AzActivityLog`
-
-## Version 1.7.0
-* Added cmdlets for private link scope
-    - `Get-AzInsightsPrivateLinkScope`
-    - `Remove-AzInsightsPrivateLinkScope`
-    - `New-AzInsightsPrivateLinkScope`
-    - `Update-AzInsightsPrivateLinkScope`
-    - `Get-AzInsightsPrivateLinkScopedResource`
-    - `New-AzInsightsPrivateLinkScopedResource`
-    - `Remove-AzInsightsPrivateLinkScopedResource`
 
 ## Version 1.7.0
 * Added cmdlets for private link scope

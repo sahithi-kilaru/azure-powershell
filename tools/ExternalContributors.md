@@ -1,5 +1,5 @@
 ### Thanks to our community contributors
-* @alekiv, Fix typo in Example 1 (#19727)
-* Johan Vanneuville (@JohanVanneuville), Update New-AzGalleryApplicationVersion.md (#19858)
-* Simon Bass (@nimsarr), Fix typos (#19912)
-* @wooch82, Update New-AzApplicationInsightsContinuousExport.md (#19802)
+* Arun Sabale (@Ar-Sa), Fix example 1 in Set-AzVirtualNetworkPeering.md (#20588)
+* Hiroshi Yoshioka (@hyoshioka0128)
+  * Fixed typo "resouce group"→"resource group" (#20664)
+  * Typo "resouce group"→"resource group" (#20713)

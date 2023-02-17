@@ -19,6 +19,26 @@
 -->
 ## Upcoming Release
 
+## Version 5.4.0
+* Added a warning message for the upcoming breaking change when creating a Storage account
+    - `New-AzStorageAccount`
+* Removed the ValidateSet of StandardBlobTier parameter
+    - `Copy-AzStorageBlob`
+    - `Set-AzStorageBlobContent` 
+    - `Start-AzStorageBlobCopy`
+
+## Version 5.3.0
+* Returned ListBlobProperties in blob list result
+    - `Get-AzStorageBlob`
+* Returned AllowedCopyScope in get account result
+    - `Get-AzStorageAccount`
+
+## Version 5.2.0
+* Supported MaxPageSize, Include, and Filter parameters for listing encryption scopes 
+    - `Get-AzStorageEncryptionScope`
+* Supported excludePrefix, includeDeleted, and many new schema fields in Blob Inventory
+    - `New-AzStorageBlobInventoryPolicyRule`
+
 ## Version 5.1.0
 * Supported generate DataLakeGen2 Sas token with Encryption scope
     -  `New-AzDataLakeGen2SasToken`
@@ -529,21 +549,6 @@
     - `Remove-AzStorageShare`
 * Changed output type from FileShareProperties to AzureStorageFileShare, the original output will become a sub child property of the new output
     - `Set-AzStorageShareQuota`
-
-## Version 1.14.0
-* Added breaking change notice for Azure File cmdlets output change in a future release
-* Supported new SkuName StandardGZRS, StandardRAGZRS when create/update Storage account
-    - `New-AzStorageAccount`
-    - `Set-AzStorageAccount`
-* Supported DataLake Gen2 
-    - `New-AzDataLakeGen2Item`
-    - `Get-AzDataLakeGen2Item`
-    - `Get-AzDataLakeGen2ChildItem`
-    - `Move-AzDataLakeGen2Item`
-    - `Set-AzDataLakeGen2ItemAclObject`
-    - `Update-AzDataLakeGen2Item`
-    - `Get-AzDataLakeGen2ItemContent`
-    - `Remove-AzDataLakeGen2Item`
 
 ## Version 1.14.0
 * Added breaking change notice for Azure File cmdlets output change in a future release
