@@ -22,7 +22,7 @@
       "phases": [
         "build:all",
         "breaking-change:all",
-        "dependence:all",
+        "dependency:all",
         "help:all",
         "signature:all",
         "test:all",
@@ -35,7 +35,7 @@
       ],
       "phases": [
         "build:all",
-        "dependence:all",
+        "dependency:all",
         "test:all"
       ]
     },
@@ -45,7 +45,7 @@
       ],
       "phases": [
         "build:all",
-        "dependence:all"
+        "dependency:all"
       ]
     },
     {
@@ -98,7 +98,7 @@
       ],
       "phases": [
         "build:related-module",
-        "dependence:dependence-module",
+        "dependency:dependence-module",
         "test:dependence-module",
         "file-change:module"
       ]
@@ -113,7 +113,8 @@
         "help:module",
         "signature:module",
         "test:dependence-module",
-        "file-change:module"
+        "file-change:module",
+        "ux:module"
       ]
     },
     {
@@ -125,7 +126,7 @@
       ],
       "phases": [
         "build:module",
-        "dependence:module"
+        "dependency:module"
       ]
     },
     {
@@ -163,7 +164,7 @@
       "phases": [
         "build:all",
         "breaking-change:all",
-        "dependence:all",
+        "dependency:all",
         "help:all",
         "signature:all"
       ]
@@ -193,7 +194,7 @@
       "phases": [
         "build:all",
         "breaking-change:all",
-        "dependence:all",
+        "dependency:all",
         "help:all",
         "signature:all",
         "test:all"
@@ -215,7 +216,7 @@
       ],
       "phases": [
         "build:all",
-        "dependence:all"
+        "dependency:all"
       ]
     },
     {
@@ -263,10 +264,7 @@
         "tools/Gen2Master/*",
         "tools/InstallationTests/*",
         "tools/Installer/*",
-        "tools/NetCoreCsProjSync/*",
-        "tools/NetCorePsd1Sync/*",
         "tools/ProjectTemplates/*",
-        "tools/RepoTasks/*",
         "tools/SecurityTools/*",
         "tools/Test/*",
         "tools/Tools.Common.Test/*",
@@ -281,7 +279,7 @@
       "phases": [
         "build:all",
         "breaking-change:all",
-        "dependence:all",
+        "dependency:all",
         "help:all",
         "signature:all",
         "test:all"
