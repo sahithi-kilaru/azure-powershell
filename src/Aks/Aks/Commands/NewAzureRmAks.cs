@@ -1,4 +1,4 @@
-﻿// ----------------------------------------------------------------------------------
+// ----------------------------------------------------------------------------------
 //
 // Copyright Microsoft Corporation
 // Licensed under the Apache License, Version 2.0 (the "License");
@@ -19,7 +19,6 @@ using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using System.Management.Automation;
-using System.Security;
 using Microsoft.Azure.Commands.Aks.Models;
 using Microsoft.Azure.Commands.Aks.Properties;
 using Microsoft.Azure.Commands.Aks.Utils;
@@ -30,8 +29,8 @@ using Microsoft.Azure.Commands.ResourceManager.Common.Tags;
 using Microsoft.Azure.Management.ContainerService.Models;
 using Microsoft.Rest;
 using Microsoft.WindowsAzure.Commands.Common;
+using Microsoft.WindowsAzure.Commands.Common.CustomAttributes;
 using Microsoft.WindowsAzure.Commands.Utilities.Common;
-using Newtonsoft.Json;
 
 namespace Microsoft.Azure.Commands.Aks
 {
@@ -58,7 +57,7 @@ namespace Microsoft.Azure.Commands.Aks
         public string NodePoolMode { get; set; } = "System";
 
         [Parameter(Mandatory = false, HelpMessage = "The default OS sku for the node pools.")]
-        [PSArgumentCompleter("Ubuntu", "CBLMariner")]
+        [PSArgumentCompleter("Ubuntu", "CBLMariner", "AzureLinux", "Windows2019", "Windows2022")]
         public string NodeOsSKU { get; set; }
 
         [Parameter(Mandatory = false, HelpMessage = "ScaleSetEvictionPolicy to be used to specify eviction policy for low priority virtual machine scale set. Default to Delete.")]
@@ -88,11 +87,6 @@ namespace Microsoft.Azure.Commands.Aks
         [Parameter(Mandatory = false, HelpMessage = "The administrator username to use for Windows VMs.")]
         public string WindowsProfileAdminUserName { get; set; }
 
-        [Parameter(Mandatory = false, HelpMessage = "The administrator password to use for Windows VMs. Password requirement:"
-          + "At least one lower case, one upper case, one special character !@#$%^&*(), the minimum lenth is 12.")]
-        [ValidateSecureString(RegularExpression = "^(?=.*[a-z])(?=.*[A-Z])(?=.*[!@#$%\\^&\\*\\(\\)])[a-zA-Z\\d!@#$%\\^&\\*\\(\\)]{12,123}$", ParameterName = nameof(WindowsProfileAdminUserPassword))]
-        public SecureString WindowsProfileAdminUserPassword { get; set; }
-
         [Parameter(Mandatory = false, HelpMessage = "Network plugin used for building Kubernetes network.")]
         [PSArgumentCompleter("azure", "kubenet")]
         public string NetworkPlugin { get; set; } = "azure";
@@ -109,6 +103,7 @@ namespace Microsoft.Azure.Commands.Aks
         [Parameter(Mandatory = false, HelpMessage = "DNS service IP used for building Kubernetes network.")]
         public string DnsServiceIP { get; set; }
 
+        [CmdletParameterBreakingChangeWithVersion("DockerBridgeCidr", "11.0.0", "6.0.0", ChangeDescription = "DockerBridgeCidr parameter will be deprecated in Az 11.0.0 without being replaced.")]
         [Parameter(Mandatory = false, HelpMessage = "Docker bridge cidr used for building Kubernetes network.")]
         public string DockerBridgeCidr { get; set; }
 
@@ -399,7 +394,7 @@ namespace Microsoft.Azure.Commands.Aks
 
             if (EnableRbac.IsPresent)
             {
-                managedCluster.EnableRBAC = EnableRbac;
+                managedCluster.EnableRbac = EnableRbac;
             }
             if (this.IsParameterBound(c => c.FqdnSubdomain))
             {
@@ -407,7 +402,7 @@ namespace Microsoft.Azure.Commands.Aks
             }
             if (this.IsParameterBound(c => c.DiskEncryptionSetID))
             {
-                managedCluster.DiskEncryptionSetID = DiskEncryptionSetID;
+                managedCluster.DiskEncryptionSetId = DiskEncryptionSetID;
             }
             if (DisableLocalAccount.IsPresent)
             {
@@ -439,7 +434,7 @@ namespace Microsoft.Azure.Commands.Aks
 
             if (EnableOidcIssuer.IsPresent)
             {
-                managedCluster.OidcIssuerProfile = new ManagedClusterOIDCIssuerProfile(enabled: true);
+                managedCluster.OidcIssuerProfile = new ManagedClusterOidcIssuerProfile(enabled: true);
             }
 
             return managedCluster;
@@ -468,10 +463,6 @@ namespace Microsoft.Azure.Commands.Aks
             {
                 networkProfile.DnsServiceIP = DnsServiceIP;
             }
-            if (this.IsParameterBound(c => c.DockerBridgeCidr))
-            {
-                networkProfile.DockerBridgeCidr = DockerBridgeCidr;
-            }
             if (this.IsParameterBound(c => c.OutboundType))
             {
                 networkProfile.OutboundType = OutboundType;
@@ -490,6 +481,10 @@ namespace Microsoft.Azure.Commands.Aks
             {
                 windowsProfile = new ManagedClusterWindowsProfile(WindowsProfileAdminUserName,
                     WindowsProfileAdminUserPassword?.ConvertToString());
+                if (this.IsParameterBound(c => c.EnableAHUB) && EnableAHUB.ToBool())
+                {
+                    windowsProfile.LicenseType = "Windows_Server";
+                }
             }
             return windowsProfile;
         }
@@ -500,13 +495,16 @@ namespace Microsoft.Azure.Commands.Aks
                 name: NodeName ?? "default",
                 count: NodeCount,
                 vmSize: NodeVmSize,
-                osDiskSizeGB: NodeOsDiskSize,
+                osDiskSizeGb: NodeOsDiskSize,
                 type: NodeVmSetType ?? "VirtualMachineScaleSets",
-                vnetSubnetID: NodeVnetSubnetID);
-            defaultAgentPoolProfile.OsType = "Linux";
+                vnetSubnetId: NodeVnetSubnetID);
+            defaultAgentPoolProfile.OSType = "Linux";
             if (this.IsParameterBound(c => c.NodeOsSKU))
             {
-                defaultAgentPoolProfile.OsSKU = NodeOsSKU;
+                defaultAgentPoolProfile.OSSku = NodeOsSKU;
+                if (NodeOsSKU.ToLower().Equals("cblmariner") || NodeOsSKU.ToLower().Equals("mariner")) {
+                    WriteWarning("The NodeOsSKU 'AzureLinux' should be used going forward instead of 'CBLMariner' or 'Mariner'. The NodeOsSKU 'CBLMariner' and 'Mariner' will eventually be deprecated.");
+                }
             }
             if (this.IsParameterBound(c => c.NodeMaxPodCount))
             {
@@ -530,7 +528,7 @@ namespace Microsoft.Azure.Commands.Aks
             }
             if (this.IsParameterBound(c => c.NodePublicIPPrefixID))
             {
-                defaultAgentPoolProfile.NodePublicIPPrefixID = NodePublicIPPrefixID;
+                defaultAgentPoolProfile.NodePublicIPPrefixId = NodePublicIPPrefixID;
             }
             if (this.IsParameterBound(c => c.NodeScaleSetEvictionPolicy))
             {
@@ -557,7 +555,7 @@ namespace Microsoft.Azure.Commands.Aks
                 }
             }
             if (this.IsParameterBound(c => c.NodePodSubnetID)) {
-                defaultAgentPoolProfile.PodSubnetID = NodePodSubnetID;
+                defaultAgentPoolProfile.PodSubnetId = NodePodSubnetID;
             }
             if (this.IsParameterBound(c => c.AvailabilityZone))
             {
@@ -569,7 +567,7 @@ namespace Microsoft.Azure.Commands.Aks
             }
             if (EnableUltraSSD.IsPresent)
             {
-                defaultAgentPoolProfile.EnableUltraSSD = EnableUltraSSD.ToBool();
+                defaultAgentPoolProfile.EnableUltraSsd = EnableUltraSSD.ToBool();
             }
             if (this.IsParameterBound(c => c.NodeLinuxOSConfig))
             {
@@ -585,19 +583,19 @@ namespace Microsoft.Azure.Commands.Aks
             }
             if (this.IsParameterBound(c => c.PPG))
             {
-                defaultAgentPoolProfile.ProximityPlacementGroupID = PPG;
+                defaultAgentPoolProfile.ProximityPlacementGroupId = PPG;
             }
             if (EnableFIPS.IsPresent)
             {
-                defaultAgentPoolProfile.EnableFIPS = EnableFIPS.ToBool(); 
+                defaultAgentPoolProfile.EnableFips = EnableFIPS.ToBool();
             }
             if (this.IsParameterBound(c => c.GpuInstanceProfile))
             {
                 defaultAgentPoolProfile.GpuInstanceProfile = GpuInstanceProfile;
             }
             if (this.IsParameterBound(c => c.NodeHostGroupID)) {
-                defaultAgentPoolProfile.HostGroupID = NodeHostGroupID;
-            } 
+                defaultAgentPoolProfile.HostGroupId = NodeHostGroupID;
+            }
 
             defaultAgentPoolProfile.Mode = NodePoolMode;
 
