@@ -20,6 +20,9 @@
 
 ## Upcoming Release
 
+## Version 3.0.2
+* Added breaking change message for `Az.SecurityInsights`.
+
 ## Version 3.0.1
 * Fixed for `Update-AzSentinelAlertRule` fails when using `-TriggerThreshold 0` [#20417]
 
