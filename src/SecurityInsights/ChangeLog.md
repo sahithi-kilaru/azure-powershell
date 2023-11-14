@@ -20,6 +20,9 @@
 
 ## Upcoming Release
 
+## Version 3.1.1
+* Removed unnecessary breaking change messages.
+
 ## Version 3.1.0
 * Fixed parameters' issues for `New-AzSentinelAlertRule` and `Update-AzSentinelAlertRule` [#21181][#21217][#22318]
 

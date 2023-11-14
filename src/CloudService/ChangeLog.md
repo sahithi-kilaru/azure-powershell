@@ -19,6 +19,9 @@
 -->
 ## Upcoming Release
 
+## Version 2.0.0
+* Downgraded the api version of referenced network to 2021-03-01.
+
 ## Version 1.2.0
 * Upgraded the api version to 2022-09-04.
 * Upgraded the api version of referenced network to 2022-07-01.
