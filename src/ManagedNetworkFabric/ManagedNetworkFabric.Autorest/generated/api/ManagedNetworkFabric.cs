@@ -2343,7 +2343,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Access Control List resource.</summary>
+        /// <summary>API to Update certain properties of the Access Control List resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="accessControlListName">Name of the Access Control List.</param>
@@ -3023,7 +3023,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Access Control List resource.</summary>
+        /// <summary>API to Update certain properties of the Access Control List resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Access Control List properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -3082,7 +3082,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Access Control List resource.</summary>
+        /// <summary>API to Update certain properties of the Access Control List resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Access Control List properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -3139,7 +3139,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Access Control List resource.</summary>
+        /// <summary>API to Update certain properties of the Access Control List resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="accessControlListName">Name of the Access Control List.</param>
@@ -3187,7 +3187,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Access Control List resource.</summary>
+        /// <summary>API to Update certain properties of the Access Control List resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="accessControlListName">Name of the Access Control List.</param>
@@ -3233,7 +3233,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Access Control List resource.</summary>
+        /// <summary>API to Update certain properties of the Access Control List resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="accessControlListName">Name of the Access Control List.</param>
@@ -4103,7 +4103,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates ExternalNetwork PUT method.</summary>
+        /// <summary>Create ExternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -4155,7 +4155,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates ExternalNetwork PUT method.</summary>
+        /// <summary>Create ExternalNetwork PUT method.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -4217,7 +4217,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates ExternalNetwork PUT method.</summary>
+        /// <summary>Create ExternalNetwork PUT method.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -4277,7 +4277,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates ExternalNetwork PUT method.</summary>
+        /// <summary>Create ExternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -4328,7 +4328,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates ExternalNetwork PUT method.</summary>
+        /// <summary>Create ExternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -4377,7 +4377,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates ExternalNetwork PUT method.</summary>
+        /// <summary>Create ExternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -5684,7 +5684,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the ExternalNetworks resource.</summary>
+        /// <summary>API to Update certain properties of the ExternalNetworks resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -5737,7 +5737,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Executes update operation to enable or disable administrative State for externalNetwork.
+        /// Executes Update operation to enable or disable administrative State for externalNetwork.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -5792,7 +5792,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Executes update operation to enable or disable administrative State for externalNetwork.
+        /// Executes Update operation to enable or disable administrative State for externalNetwork.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
@@ -5857,7 +5857,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Executes update operation to enable or disable administrative State for externalNetwork.
+        /// Executes Update operation to enable or disable administrative State for externalNetwork.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
@@ -5920,7 +5920,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Executes update operation to enable or disable administrative State for externalNetwork.
+        /// Executes Update operation to enable or disable administrative State for externalNetwork.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -5974,7 +5974,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Executes update operation to enable or disable administrative State for externalNetwork.
+        /// Executes Update operation to enable or disable administrative State for externalNetwork.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -6026,7 +6026,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Executes update operation to enable or disable administrative State for externalNetwork.
+        /// Executes Update operation to enable or disable administrative State for externalNetwork.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -7050,7 +7050,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the ExternalNetworks resource.</summary>
+        /// <summary>API to Update certain properties of the ExternalNetworks resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">ExternalNetwork properties to update. Only annotations are supported.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -7112,7 +7112,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the ExternalNetworks resource.</summary>
+        /// <summary>API to Update certain properties of the ExternalNetworks resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">ExternalNetwork properties to update. Only annotations are supported.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -7172,7 +7172,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the ExternalNetworks resource.</summary>
+        /// <summary>API to Update certain properties of the ExternalNetworks resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -7223,7 +7223,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the ExternalNetworks resource.</summary>
+        /// <summary>API to Update certain properties of the ExternalNetworks resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -7272,7 +7272,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the ExternalNetworks resource.</summary>
+        /// <summary>API to Update certain properties of the ExternalNetworks resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -9460,7 +9460,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipCommunityName">Name of the IP Community.</param>
@@ -9509,7 +9509,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Community resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">IP Community properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -9568,7 +9568,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Community resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">IP Community properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -9625,7 +9625,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipCommunityName">Name of the IP Community.</param>
@@ -9673,7 +9673,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipCommunityName">Name of the IP Community.</param>
@@ -9719,7 +9719,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipCommunityName">Name of the IP Community.</param>
@@ -11908,7 +11908,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Extended Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Extended Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipExtendedCommunityName">Name of the IP Extended Community.</param>
@@ -11957,7 +11957,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Extended Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Extended Community resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">IP Extended Community properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -12016,7 +12016,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Extended Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Extended Community resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">IP Extended Community properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -12073,7 +12073,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Extended Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Extended Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipExtendedCommunityName">Name of the IP Extended Community.</param>
@@ -12121,7 +12121,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Extended Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Extended Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipExtendedCommunityName">Name of the IP Extended Community.</param>
@@ -12167,7 +12167,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Extended Community resource.</summary>
+        /// <summary>API to Update certain properties of the IP Extended Community resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipExtendedCommunityName">Name of the IP Extended Community.</param>
@@ -14352,7 +14352,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Prefix resource.</summary>
+        /// <summary>API to Update certain properties of the IP Prefix resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipPrefixName">Name of the IP Prefix.</param>
@@ -14401,7 +14401,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Prefix resource.</summary>
+        /// <summary>API to Update certain properties of the IP Prefix resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">IP Prefix properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -14460,7 +14460,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Prefix resource.</summary>
+        /// <summary>API to Update certain properties of the IP Prefix resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">IP Prefix properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -14517,7 +14517,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Prefix resource.</summary>
+        /// <summary>API to Update certain properties of the IP Prefix resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipPrefixName">Name of the IP Prefix.</param>
@@ -14565,7 +14565,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Prefix resource.</summary>
+        /// <summary>API to Update certain properties of the IP Prefix resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipPrefixName">Name of the IP Prefix.</param>
@@ -14611,7 +14611,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the IP Prefix resource.</summary>
+        /// <summary>API to Update certain properties of the IP Prefix resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="ipPrefixName">Name of the IP Prefix.</param>
@@ -14973,7 +14973,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates InternalNetwork PUT method.</summary>
+        /// <summary>Create InternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -15025,7 +15025,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates InternalNetwork PUT method.</summary>
+        /// <summary>Create InternalNetwork PUT method.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -15087,7 +15087,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates InternalNetwork PUT method.</summary>
+        /// <summary>Create InternalNetwork PUT method.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -15147,7 +15147,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates InternalNetwork PUT method.</summary>
+        /// <summary>Create InternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -15198,7 +15198,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates InternalNetwork PUT method.</summary>
+        /// <summary>Create InternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -15247,7 +15247,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates InternalNetwork PUT method.</summary>
+        /// <summary>Create InternalNetwork PUT method.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -16554,7 +16554,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates a InternalNetworks.</summary>
+        /// <summary>Update a InternalNetworks.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -18571,7 +18571,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates a InternalNetworks.</summary>
+        /// <summary>Update a InternalNetworks.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">InternalNetwork properties to update. Only annotations are supported.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -18633,7 +18633,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates a InternalNetworks.</summary>
+        /// <summary>Update a InternalNetworks.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">InternalNetwork properties to update. Only annotations are supported.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -18693,7 +18693,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates a InternalNetworks.</summary>
+        /// <summary>Update a InternalNetworks.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -18744,7 +18744,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates a InternalNetworks.</summary>
+        /// <summary>Update a InternalNetworks.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -18793,7 +18793,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates a InternalNetworks.</summary>
+        /// <summary>Update a InternalNetworks.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -19160,7 +19160,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates an Internet Gateway rule resource.</summary>
+        /// <summary>Create an Internet Gateway rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -19209,7 +19209,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates an Internet Gateway rule resource.</summary>
+        /// <summary>Create an Internet Gateway rule resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -19268,7 +19268,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates an Internet Gateway rule resource.</summary>
+        /// <summary>Create an Internet Gateway rule resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -19325,7 +19325,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates an Internet Gateway rule resource.</summary>
+        /// <summary>Create an Internet Gateway rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -19373,7 +19373,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates an Internet Gateway rule resource.</summary>
+        /// <summary>Create an Internet Gateway rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -19419,7 +19419,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates an Internet Gateway rule resource.</summary>
+        /// <summary>Create an Internet Gateway rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -20987,7 +20987,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Internet Gateway Rule resource.</summary>
+        /// <summary>API to Update certain properties of the Internet Gateway Rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -21036,7 +21036,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Internet Gateway Rule resource.</summary>
+        /// <summary>API to Update certain properties of the Internet Gateway Rule resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Internet Gateway Rule properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -21095,7 +21095,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Internet Gateway Rule resource.</summary>
+        /// <summary>API to Update certain properties of the Internet Gateway Rule resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Internet Gateway Rule properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -21152,7 +21152,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Internet Gateway Rule resource.</summary>
+        /// <summary>API to Update certain properties of the Internet Gateway Rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -21200,7 +21200,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Internet Gateway Rule resource.</summary>
+        /// <summary>API to Update certain properties of the Internet Gateway Rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -21246,7 +21246,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Internet Gateway Rule resource.</summary>
+        /// <summary>API to Update certain properties of the Internet Gateway Rule resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayRuleName">Name of the Internet Gateway rule.</param>
@@ -21610,7 +21610,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Service Internet Gateway resource instance.</summary>
+        /// <summary>Create a Network Fabric Service Internet Gateway resource instance.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayName">Name of the Internet Gateway.</param>
@@ -21659,7 +21659,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Service Internet Gateway resource instance.</summary>
+        /// <summary>Create a Network Fabric Service Internet Gateway resource instance.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -21718,7 +21718,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Service Internet Gateway resource instance.</summary>
+        /// <summary>Create a Network Fabric Service Internet Gateway resource instance.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -21775,7 +21775,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Service Internet Gateway resource instance.</summary>
+        /// <summary>Create a Network Fabric Service Internet Gateway resource instance.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayName">Name of the Internet Gateway.</param>
@@ -21823,7 +21823,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Service Internet Gateway resource instance.</summary>
+        /// <summary>Create a Network Fabric Service Internet Gateway resource instance.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayName">Name of the Internet Gateway.</param>
@@ -21869,7 +21869,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Service Internet Gateway resource instance.</summary>
+        /// <summary>Create a Network Fabric Service Internet Gateway resource instance.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="internetGatewayName">Name of the Internet Gateway.</param>
@@ -24563,7 +24563,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Creates layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
+        /// Create layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
         /// on the devices only after the isolation domain is enabled.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
@@ -24615,7 +24615,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Creates layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
+        /// Create layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
         /// on the devices only after the isolation domain is enabled.
         /// </summary>
         /// <param name="viaIdentity"></param>
@@ -24677,7 +24677,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Creates layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
+        /// Create layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
         /// on the devices only after the isolation domain is enabled.
         /// </summary>
         /// <param name="viaIdentity"></param>
@@ -24737,7 +24737,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Creates layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
+        /// Create layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
         /// on the devices only after the isolation domain is enabled.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
@@ -24788,7 +24788,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Creates layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
+        /// Create layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
         /// on the devices only after the isolation domain is enabled.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
@@ -24837,7 +24837,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Creates layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
+        /// Create layer 2 network connectivity between compute nodes within a rack and across racks.The configuration is applied
         /// on the devices only after the isolation domain is enabled.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
@@ -26409,7 +26409,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L2 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L2 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l2IsolationDomainName">Name of the L2 Isolation Domain.</param>
@@ -27089,7 +27089,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L2 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L2 Isolation Domain resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">API to update certain properties of the L2 Isolation Domain resource..</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -27148,7 +27148,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L2 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L2 Isolation Domain resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">API to update certain properties of the L2 Isolation Domain resource..</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -27205,7 +27205,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L2 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L2 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l2IsolationDomainName">Name of the L2 Isolation Domain.</param>
@@ -27253,7 +27253,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L2 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L2 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l2IsolationDomainName">Name of the L2 Isolation Domain.</param>
@@ -27299,7 +27299,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L2 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L2 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l2IsolationDomainName">Name of the L2 Isolation Domain.</param>
@@ -30530,7 +30530,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L3 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L3 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -31210,7 +31210,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L3 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L3 Isolation Domain resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">API to update certain properties of the L3 Isolation Domain resource.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -31269,7 +31269,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L3 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L3 Isolation Domain resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">API to update certain properties of the L3 Isolation Domain resource.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -31326,7 +31326,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L3 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L3 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -31374,7 +31374,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L3 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L3 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -31420,7 +31420,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the L3 Isolation Domain resource.</summary>
+        /// <summary>API to Update certain properties of the L3 Isolation Domain resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="l3IsolationDomainName">Name of the L3 Isolation Domain.</param>
@@ -34111,7 +34111,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Neighbor Group.</summary>
+        /// <summary>Update the Neighbor Group.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="neighborGroupName">Name of the Neighbor Group.</param>
@@ -34160,7 +34160,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Neighbor Group.</summary>
+        /// <summary>Update the Neighbor Group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Neighbor Group properties to update. Only annotations are supported.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -34219,7 +34219,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Neighbor Group.</summary>
+        /// <summary>Update the Neighbor Group.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Neighbor Group properties to update. Only annotations are supported.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -34276,7 +34276,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Neighbor Group.</summary>
+        /// <summary>Update the Neighbor Group.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="neighborGroupName">Name of the Neighbor Group.</param>
@@ -34324,7 +34324,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Neighbor Group.</summary>
+        /// <summary>Update the Neighbor Group.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="neighborGroupName">Name of the Neighbor Group.</param>
@@ -34370,7 +34370,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Neighbor Group.</summary>
+        /// <summary>Update the Neighbor Group.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="neighborGroupName">Name of the Neighbor Group.</param>
@@ -38341,7 +38341,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Administrative state of the Network Device.</summary>
+        /// <summary>Update the Administrative state of the Network Device.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkDeviceName">Name of the Network Device.</param>
@@ -38391,7 +38391,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Administrative state of the Network Device.</summary>
+        /// <summary>Update the Administrative state of the Network Device.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -38451,7 +38451,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Administrative state of the Network Device.</summary>
+        /// <summary>Update the Administrative state of the Network Device.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -38509,7 +38509,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Administrative state of the Network Device.</summary>
+        /// <summary>Update the Administrative state of the Network Device.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkDeviceName">Name of the Network Device.</param>
@@ -38558,7 +38558,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Administrative state of the Network Device.</summary>
+        /// <summary>Update the Administrative state of the Network Device.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkDeviceName">Name of the Network Device.</param>
@@ -38605,7 +38605,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Administrative state of the Network Device.</summary>
+        /// <summary>Update the Administrative state of the Network Device.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkDeviceName">Name of the Network Device.</param>
@@ -40171,7 +40171,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Controller.</summary>
+        /// <summary>Create a Network Fabric Controller.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -40220,7 +40220,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Controller.</summary>
+        /// <summary>Create a Network Fabric Controller.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -40279,7 +40279,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Controller.</summary>
+        /// <summary>Create a Network Fabric Controller.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -40336,7 +40336,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Controller.</summary>
+        /// <summary>Create a Network Fabric Controller.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -40384,7 +40384,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Controller.</summary>
+        /// <summary>Create a Network Fabric Controller.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -40430,7 +40430,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Fabric Controller.</summary>
+        /// <summary>Create a Network Fabric Controller.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -42000,7 +42000,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates are currently not supported for the Network Fabric Controller resource.</summary>
+        /// <summary>Update are currently not supported for the Network Fabric Controller resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -42049,7 +42049,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates are currently not supported for the Network Fabric Controller resource.</summary>
+        /// <summary>Update are currently not supported for the Network Fabric Controller resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Network Fabric Controller properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -42108,7 +42108,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates are currently not supported for the Network Fabric Controller resource.</summary>
+        /// <summary>Update are currently not supported for the Network Fabric Controller resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Network Fabric Controller properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -42165,7 +42165,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates are currently not supported for the Network Fabric Controller resource.</summary>
+        /// <summary>Update are currently not supported for the Network Fabric Controller resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -42213,7 +42213,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates are currently not supported for the Network Fabric Controller resource.</summary>
+        /// <summary>Update are currently not supported for the Network Fabric Controller resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -42259,7 +42259,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates are currently not supported for the Network Fabric Controller resource.</summary>
+        /// <summary>Update are currently not supported for the Network Fabric Controller resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricControllerName">Name of the Network Fabric Controller.</param>
@@ -43230,7 +43230,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Atomic update of the given Network Fabric instance. Sync update of NFA resources at Fabric level.
+        /// Atomic Commit of the given Network Fabric instance. Sync Commit of NFA resources at Fabric level.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -43276,7 +43276,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Atomic update of the given Network Fabric instance. Sync update of NFA resources at Fabric level.
+        /// Atomic Commit of the given Network Fabric instance. Sync Commit of NFA resources at Fabric level.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -43332,7 +43332,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Atomic update of the given Network Fabric instance. Sync update of NFA resources at Fabric level.
+        /// Atomic Commit of the given Network Fabric instance. Sync Commit of NFA resources at Fabric level.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -43386,7 +43386,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Atomic update of the given Network Fabric instance. Sync update of NFA resources at Fabric level.
+        /// Atomic Commit of the given Network Fabric instance. Sync Commit of NFA resources at Fabric level.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -47644,7 +47644,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -47696,7 +47696,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
@@ -47758,7 +47758,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
@@ -47818,7 +47818,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -47869,7 +47869,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -47918,7 +47918,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Infra Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -48693,7 +48693,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -48745,7 +48745,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
@@ -48807,7 +48807,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
@@ -48867,7 +48867,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -48918,7 +48918,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -48967,7 +48967,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
         }
 
         /// <summary>
-        /// Updates the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
+        /// Update the Workload Management BFD Configuration of the underlying resources in the given Network Fabric instance.
         /// </summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
@@ -53656,7 +53656,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Packet Broker.</summary>
+        /// <summary>Create a Network Packet Broker.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -53705,7 +53705,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Packet Broker.</summary>
+        /// <summary>Create a Network Packet Broker.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -53764,7 +53764,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Packet Broker.</summary>
+        /// <summary>Create a Network Packet Broker.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -53821,7 +53821,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Packet Broker.</summary>
+        /// <summary>Create a Network Packet Broker.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -53869,7 +53869,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Packet Broker.</summary>
+        /// <summary>Create a Network Packet Broker.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -53915,7 +53915,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Packet Broker.</summary>
+        /// <summary>Create a Network Packet Broker.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -55483,7 +55483,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Packet Broker resource.</summary>
+        /// <summary>API to Update certain properties of the Network Packet Broker resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -55532,7 +55532,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Packet Broker resource.</summary>
+        /// <summary>API to Update certain properties of the Network Packet Broker resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Network Packet Broker properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -55591,7 +55591,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Packet Broker resource.</summary>
+        /// <summary>API to Update certain properties of the Network Packet Broker resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Network Packet Broker properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -55648,7 +55648,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Packet Broker resource.</summary>
+        /// <summary>API to Update certain properties of the Network Packet Broker resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -55696,7 +55696,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Packet Broker resource.</summary>
+        /// <summary>API to Update certain properties of the Network Packet Broker resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -55742,7 +55742,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Packet Broker resource.</summary>
+        /// <summary>API to Update certain properties of the Network Packet Broker resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkPacketBrokerName">Name of the Network Packet Broker.</param>
@@ -62633,7 +62633,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Tap.</summary>
+        /// <summary>Create a Network Tap.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -62682,7 +62682,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Tap.</summary>
+        /// <summary>Create a Network Tap.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -62741,7 +62741,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Tap.</summary>
+        /// <summary>Create a Network Tap.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -62798,7 +62798,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Tap.</summary>
+        /// <summary>Create a Network Tap.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -62846,7 +62846,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Tap.</summary>
+        /// <summary>Create a Network Tap.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -62892,7 +62892,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Creates a Network Tap.</summary>
+        /// <summary>Create a Network Tap.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -64958,7 +64958,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Tap resource.</summary>
+        /// <summary>API to Update certain properties of the Network Tap resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -65638,7 +65638,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Tap resource.</summary>
+        /// <summary>API to Update certain properties of the Network Tap resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Network Tap properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -65697,7 +65697,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Tap resource.</summary>
+        /// <summary>API to Update certain properties of the Network Tap resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Network Tap properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -65754,7 +65754,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Tap resource.</summary>
+        /// <summary>API to Update certain properties of the Network Tap resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -65802,7 +65802,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Tap resource.</summary>
+        /// <summary>API to Update certain properties of the Network Tap resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -65848,7 +65848,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Network Tap resource.</summary>
+        /// <summary>API to Update certain properties of the Network Tap resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkTapName">Name of the Network Tap.</param>
@@ -67851,7 +67851,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Admin State.</summary>
+        /// <summary>Update the Admin State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -67904,7 +67904,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Admin State.</summary>
+        /// <summary>Update the Admin State.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -67967,7 +67967,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Admin State.</summary>
+        /// <summary>Update the Admin State.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -68028,7 +68028,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Admin State.</summary>
+        /// <summary>Update the Admin State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -68080,7 +68080,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Admin State.</summary>
+        /// <summary>Update the Admin State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -68130,7 +68130,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the Admin State.</summary>
+        /// <summary>Update the Admin State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -68502,7 +68502,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the NPB Static Route BFD Administrative State.</summary>
+        /// <summary>Update the NPB Static Route BFD Administrative State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -68555,7 +68555,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the NPB Static Route BFD Administrative State.</summary>
+        /// <summary>Update the NPB Static Route BFD Administrative State.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -68618,7 +68618,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the NPB Static Route BFD Administrative State.</summary>
+        /// <summary>Update the NPB Static Route BFD Administrative State.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Request payload.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -68679,7 +68679,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the NPB Static Route BFD Administrative State.</summary>
+        /// <summary>Update the NPB Static Route BFD Administrative State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -68732,7 +68732,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the NPB Static Route BFD Administrative State.</summary>
+        /// <summary>Update the NPB Static Route BFD Administrative State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -68783,7 +68783,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>Updates the NPB Static Route BFD Administrative State.</summary>
+        /// <summary>Update the NPB Static Route BFD Administrative State.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="networkFabricName">Name of the Network Fabric.</param>
@@ -72358,7 +72358,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Route Policy resource.</summary>
+        /// <summary>API to Update certain properties of the Route Policy resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="routePolicyName">Name of the Route Policy.</param>
@@ -73038,7 +73038,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Route Policy resource.</summary>
+        /// <summary>API to Update certain properties of the Route Policy resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Route Policy properties to update.</param>
         /// <param name="onOk">a delegate that is called when the remote service returns 200 (OK).</param>
@@ -73097,7 +73097,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Route Policy resource.</summary>
+        /// <summary>API to Update certain properties of the Route Policy resource.</summary>
         /// <param name="viaIdentity"></param>
         /// <param name="body">Route Policy properties to update.</param>
         /// <param name="eventListener">an <see cref="Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric.Runtime.IEventListener" /> instance that will receive events.</param>
@@ -73154,7 +73154,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Route Policy resource.</summary>
+        /// <summary>API to Update certain properties of the Route Policy resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="routePolicyName">Name of the Route Policy.</param>
@@ -73202,7 +73202,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Route Policy resource.</summary>
+        /// <summary>API to Update certain properties of the Route Policy resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="routePolicyName">Name of the Route Policy.</param>
@@ -73248,7 +73248,7 @@ namespace Microsoft.Azure.PowerShell.Cmdlets.ManagedNetworkFabric
             }
         }
 
-        /// <summary>API to update certain properties of the Route Policy resource.</summary>
+        /// <summary>API to Update certain properties of the Route Policy resource.</summary>
         /// <param name="subscriptionId">The ID of the target subscription. The value must be an UUID.</param>
         /// <param name="resourceGroupName">The name of the resource group. The name is case insensitive.</param>
         /// <param name="routePolicyName">Name of the Route Policy.</param>

@@ -39,7 +39,7 @@ Gets the datadog single sign-on resource for the given Monitor.
 Get a tag rule set for a given monitor resource.
 
 ### [New-AzDatadogFilteringTagObject](New-AzDatadogFilteringTagObject.md)
-Create a in-memory object for FilteringTag
+Create an in-memory object for FilteringTag.
 
 ### [New-AzDatadogMarketplaceAgreement](New-AzDatadogMarketplaceAgreement.md)
 Create Datadog marketplace agreement in the subscription.

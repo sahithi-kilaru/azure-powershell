@@ -66,7 +66,7 @@ This create operation can take upto 10 minutes to complete.
 Create or update a tag rule set for a given sub account resource.
 
 ### [New-AzLogzVMResourcesObject](New-AzLogzVMResourcesObject.md)
-Create a in-memory object for VMResources
+Create an in-memory object for VMResources.
 
 ### [Remove-AzLogzMonitor](Remove-AzLogzMonitor.md)
 Delete a monitor resource.
