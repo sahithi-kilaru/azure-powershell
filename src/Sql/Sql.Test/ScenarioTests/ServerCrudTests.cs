@@ -129,5 +129,12 @@ namespace Microsoft.Azure.Commands.Sql.Test.ScenarioTests
         {
             TestRunner.RunTestScript("Test-CreateandUpdateServerWithMinimalTlsVersion");
         }
+
+        [Fact]
+        [Trait(Category.AcceptanceType, Category.CheckIn)]
+        public void CreateandUpdateServerWithRetentionDays()
+        {
+            TestRunner.RunTestScript("Test-CreateandUpdateServerWithRetentionDays");
+        }
     }
 }

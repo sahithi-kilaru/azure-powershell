@@ -126,6 +126,13 @@ namespace Microsoft.Azure.Commands.Sql.Server.Cmdlet
         public string IdentityType { get; set; }
 
         /// <summary>
+        /// The retention days used when a server is initially dropped.
+        /// </summary>
+        [Parameter(Mandatory = false,
+            HelpMessage = "Specifies the number of days that the server will stay soft-deleted after dropping.")]
+        public int? RetentionDays { get; set; }
+
+        /// <summary>
         /// Defines whether it is ok to skip the requesting of rule removal confirmation
         /// </summary>
         [Parameter(HelpMessage = "Skip confirmation message for performing the action")]
@@ -169,6 +176,7 @@ namespace Microsoft.Azure.Commands.Sql.Server.Cmdlet
             updateData[0].PrimaryUserAssignedIdentityId = this.PrimaryUserAssignedIdentityId ?? model.FirstOrDefault().PrimaryUserAssignedIdentityId;
             updateData[0].KeyId = this.KeyId ?? updateData[0].KeyId;
             updateData[0].FederatedClientId = this.FederatedClientId ?? updateData[0].FederatedClientId;
+            updateData[0].RetentionDays = this.RetentionDays ?? updateData[0].RetentionDays;
 
             return updateData;
         }

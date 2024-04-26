@@ -158,6 +158,20 @@ namespace Microsoft.Azure.Commands.Sql.Server.Cmdlet
         public Guid? FederatedClientId { get; set; }
 
         /// <summary>
+        /// The retention days used when a server is initially dropped.
+        /// </summary>
+        [Parameter(Mandatory = false,
+            HelpMessage = "Specifies the number of days that the server will stay soft-deleted after dropping.")]
+        public int? RetentionDays { get; set; }
+
+        /// <summary>
+        /// The create mode used when a server is created.
+        /// </summary>
+        [Parameter(Mandatory = false,
+            HelpMessage = "Specifies the create mode that is passed when the server is created. Valid values are 'Normal' and 'Restore'.")]
+        public string CreateMode { get; set; }
+
+        /// <summary>
         /// Overriding to add warning message
         /// </summary>
         public override void ExecuteCmdlet()
@@ -237,7 +251,9 @@ namespace Microsoft.Azure.Commands.Sql.Server.Cmdlet
                     AzureAdOnlyAuthentication = (this.EnableActiveDirectoryOnlyAuthentication.IsPresent) ? (bool?)true : null,
                     Login = this.ExternalAdminName,
                     Sid = this.ExternalAdminSID
-                }              
+                },
+                RetentionDays = this.RetentionDays,
+                CreateMode = this.CreateMode
             });
             return newEntity;
         }

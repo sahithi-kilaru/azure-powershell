@@ -659,3 +659,46 @@ function Test-OutboundFirewallRulesCRUD
 		Remove-ResourceGroupForTest $rg
 	}
 }
+
+<#
+	.SYNOPSIS
+	Tests create and update a server with soft delete retention days
+	.DESCRIPTION
+	SmokeTest
+#>
+function Test-CreateandUpdateServerWithRetentionDays
+{
+	# Setup
+	$location = "West Europe"
+	$rg = Create-ResourceGroupForTest $location
+
+	try
+	{
+		# Test using parameters
+		$serverName = Get-ServerName
+		$version = "12.0"
+		$serverLogin = "testusername"
+		$serverPassword = "t357ingP@s5w0rd!"
+		$credentials = new-object System.Management.Automation.PSCredential($serverLogin, ($serverPassword | ConvertTo-SecureString -asPlainText -Force))
+		$sevenRetention = "7"
+		$zeroRetention = "0"
+
+		# With all parameters
+		$job = New-AzSqlServer -ResourceGroupName $rg.ResourceGroupName -ServerName $serverName `
+			-Location $rg.Location -ServerVersion $version -SqlAdministratorCredentials $credentials -RetentionDays $sevenRetention -AsJob
+		$job | Wait-Job
+
+		$server1 = Get-AzSqlServer -ResourceGroupName $rg.ResourceGroupName -ServerName $serverName
+		Assert-AreEqual $server1.RetentionDays $sevenRetention
+
+		$server2 = Set-AzSqlServer -ResourceGroupName $rg.ResourceGroupName -ServerName $serverName -RetentionDays $zeroRetention
+		Assert-AreEqual $server2.RetentionDays $zeroRetention
+		
+		$server3 = Get-AzSqlServer -ResourceGroupName $rg.ResourceGroupName -ServerName $serverName
+		Assert-AreEqual $server3.RetentionDays $zeroRetention
+	}
+	finally
+	{
+		Remove-ResourceGroupForTest $rg
+	}
+}

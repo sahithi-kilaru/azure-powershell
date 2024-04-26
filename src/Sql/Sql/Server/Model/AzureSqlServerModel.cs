@@ -15,6 +15,7 @@
 using Microsoft.Azure.Management.Sql.Models;
 using System;
 using System.Collections.Generic;
+using System.Management.Automation;
 using System.Security;
 
 namespace Microsoft.Azure.Commands.Sql.Server.Model
@@ -108,5 +109,15 @@ namespace Microsoft.Azure.Commands.Sql.Server.Model
         /// Gets or sets a federated client id to use in xtcmk scenario
         /// </summary>
         public Guid? FederatedClientId { get; set; }
+
+        /// <summary>
+        /// The retention days used when a server is initially dropped.
+        /// </summary>
+        public int? RetentionDays { get; set; }
+
+        /// <summary>
+        /// The create mode for the logical server. This is mainly used for restoring a server, valid values for this are 'Normal', 'Restore'
+        /// </summary>
+        public string CreateMode { get; set; }
     }
 }
