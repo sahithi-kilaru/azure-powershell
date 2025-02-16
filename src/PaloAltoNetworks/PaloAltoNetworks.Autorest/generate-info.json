@@ -1,8 +1,3 @@
 {
-  "swagger_commit": "ed9bde6a3db71b84fdba076ba0546213bcce56ee",
-  "node": "v14.15.5",
-  "autorest": "`-- (empty)",
-  "autorest_core": "3.9.6",
-  "autorest_modelerfour": "4.15.414",
-  "autorest_powershell": "3.0.505"
+  "generate_Id": "f4ee7d7d-90af-40ba-99d7-c71423c262a0"
 }
