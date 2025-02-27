@@ -1479,7 +1479,13 @@ function Test-NewSetAzureStorageAccountAllowSharedKeyAccess
         Assert-AreEqual $loc.ToLower().Replace(" ", "") $sto.Location;
         Assert-AreEqual $kind $sto.Kind;
         Assert-AreEqual $false $sto.AllowSharedKeyAccess
+
+        # validate the storage account Context is Oauth based
+        Assert-AreEqual $false $sto.Context.StorageAccount.Credentials.IsSharedKey
+        Assert-AreEqual $true $sto.Context.StorageAccount.Credentials.IsToken
+        Assert-AreNotEqual $null $sto.Context.Track2OauthToken 
         
+        #Update account
         Set-AzStorageAccount -ResourceGroupName $rgname -Name $stoname -AllowSharedKeyAccess $true -EnableHttpsTrafficOnly $true 
         
         Retry-IfException { $global:sto = Get-AzStorageAccount -ResourceGroupName $rgname -Name $stoname; }
@@ -2271,6 +2277,8 @@ function Test-NewAzStorageContext
         Assert-AreEqual $stoname $sto.StorageAccountName;
 
         $stokey = (Get-AzStorageAccountKey -ResourceGroupName $rgname -StorageAccountName $sto.StorageAccountName)[0].Value
+        # Need sanitize the sharedkey in record file, but New-AzStorageContext assume it's based64 string, so update it to a static based64 string.
+        $stokey = "xxxxxxxx"
         $ctxAccountInfo = New-AzStorageContext -StorageAccountName $sto.StorageAccountName -StorageAccountKey $stokey
         Assert-AreEqual $ctxAccountInfo.BlobEndpoint $blobEndpoint
         Assert-AreEqual $ctxAccountInfo.TableEndpoint $tableEndpoint

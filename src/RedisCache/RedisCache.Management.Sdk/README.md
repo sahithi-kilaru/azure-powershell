@@ -23,9 +23,9 @@ payload-flattening-threshold: 2
 
 ###
 ``` yaml
-commit: fa64058384cb457552f54428f32667d384b794d4
+commit: ada2aba3ac674ba632c07571421d64484230289a
 input-file:
-  - https://github.com/Azure/azure-rest-api-specs/blob/$(commit)/specification/redis/resource-manager/Microsoft.Cache/stable/2023-08-01/redis.json
+  - https://github.com/Azure/azure-rest-api-specs/blob/$(commit)/specification/redis/resource-manager/Microsoft.Cache/stable/2024-11-01/redis.json
 
 output-folder: Generated
 

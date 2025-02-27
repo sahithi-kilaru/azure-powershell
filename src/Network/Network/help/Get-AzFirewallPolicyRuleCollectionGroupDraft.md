@@ -8,30 +8,30 @@ schema: 2.0.0
 # Get-AzFirewallPolicyRuleCollectionGroup
 
 ## SYNOPSIS
-Gets an Azure Firewall Policy Rule Collection Group Draft
+Gets an Azure Firewall Policy Rule Collection Group Draft.
 
 ## SYNTAX
 
 ### GetByNameParameterSet (Default)
 ```
-Get-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName <String> -ResourceGroupName <String>
+Get-AzFirewallPolicyRuleCollectionGroup -Name <String> -ResourceGroupName <String>
  -AzureFirewallPolicyName <String> [-DefaultProfile <IAzureContextContainer>] [<CommonParameters>]
 ```
 
-### GetByParentInputObjectParameterSet
+### GetByInputObjectParameterSet
 ```
-Get-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName <String> -FirewallPolicyObject <PSAzureFirewallPolicy>
+Get-AzFirewallPolicyRuleCollectionGroup -Name <String> -AzureFirewallPolicy <PSAzureFirewallPolicy>
  [-DefaultProfile <IAzureContextContainer>] [<CommonParameters>]
 ```
 
 ### GetByResourceIdParameterSet
 ```
-Get-AzFirewallPolicyRuleCollectionGroupDraft -ResourceId <String> [-DefaultProfile <IAzureContextContainer>]
+Get-AzFirewallPolicyRuleCollectionGroup -ResourceId <String> [-DefaultProfile <IAzureContextContainer>]
  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-The **Get-AzFirewallPolicyRuleCollectionGroupDraft** cmdlet gets the RuleCollectionGroup draft associated with the RuleCollectionGroup mentioned, from a Firewall Policy
+The **Get-AzFirewallPolicyRuleCollectionGroupDraft** cmdlet gets the RuleCollectionGroup draft associated with the RuleCollectionGroup mentioned, from an Azure Firewall Policy.
 
 ## EXAMPLES
 
@@ -40,7 +40,7 @@ The **Get-AzFirewallPolicyRuleCollectionGroupDraft** cmdlet gets the RuleCollect
 Get-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName rg1 -FirewallPolicyObject $fp
 ```
 
-This example get the rule collection group draft associated with rule collection group rg1 in the firewall policy $fp
+This example get the rule collection group draft associated with rule collection group rg1 in the firewall policy $fp.
 
 ### Example 2
 
@@ -55,12 +55,12 @@ Get-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyName fpName -Az
 
 ## PARAMETERS
 
-### -FirewallPolicyObject
+### -AzureFirewallPolicy
 Firewall Policy.
 
 ```yaml
 Type: Microsoft.Azure.Commands.Network.Models.PSAzureFirewallPolicy
-Parameter Sets: GetByParentInputObjectParameterSet
+Parameter Sets: GetByInputObjectParameterSet
 Aliases:
 
 Required: True
@@ -71,7 +71,7 @@ Accept wildcard characters: False
 ```
 
 ### -AzureFirewallPolicyName
-The Firewall policy name
+The Firewall policy name.
 
 ```yaml
 Type: System.String
@@ -100,8 +100,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -AzureFirewallPolicyRuleCollectionGroupName
-The name of the Firewall Policy Rule Collection Group, associated with the draft. For example: "DefaultNetworkRuleCollectionGroup"
+### -Name
+The resource name.
 
 ```yaml
 Type: System.String
@@ -117,7 +117,7 @@ Accept wildcard characters: True
 
 ```yaml
 Type: System.String
-Parameter Sets: GetByParentInputObjectParameterSet
+Parameter Sets: GetByInputObjectParameterSet
 Aliases: ResourceName
 
 Required: True

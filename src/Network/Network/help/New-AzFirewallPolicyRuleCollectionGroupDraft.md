@@ -8,27 +8,28 @@ schema: 2.0.0
 # New-AzFirewallPolicyRuleCollectionGroupDraft
 
 ## SYNOPSIS
-Create a new Azure Firewall Policy Rule Collection Group draft
+Create a new Azure Firewall Policy Rule Collection Group draft.
 
 ## SYNTAX
 
 ### SetByNameParameterSet (Default)
 ```
-New-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName <String> -Priority <UInt32>
- [-RuleCollection <PSAzureFirewallPolicyBaseRuleCollection[]>] -ResourceGroupName <String>
- -FirewallPolicyName <String> [-DefaultProfile <IAzureContextContainer>] [-WhatIf] [-Confirm]
- [<CommonParameters>]
+New-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName <String>
+ -ResourceGroupName <String> -AzureFirewallPolicyName <String> -Priority <UInt32>
+ [-RuleCollection <PSAzureFirewallPolicyBaseRuleCollection[]>] [-DefaultProfile <IAzureContextContainer>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
-### SetByParentInputObjectParameterSet
+### SetByInputObjectParameterSet
 ```
-New-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName <String> -Priority <UInt32>
- [-RuleCollection <PSAzureFirewallPolicyBaseRuleCollection[]>] -FirewallPolicyObject <PSAzureFirewallPolicy>
- [-DefaultProfile <IAzureContextContainer>] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName <String>
+ -FirewallPolicyObject <PSAzureFirewallPolicy> -Priority <UInt32>
+ [-RuleCollection <PSAzureFirewallPolicyBaseRuleCollection[]>] [-DefaultProfile <IAzureContextContainer>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-The **New-AzFirewallPolicyRuleCollectionGroupDraft** cmdlet creates a rule collection group in a Azure Firewall Policy.
+The **New-AzFirewallPolicyRuleCollectionGroupDraft** cmdlet creates a Rule Collection Group draft in an Azure Firewall Policy.
 
 ## EXAMPLES
 
@@ -37,7 +38,7 @@ The **New-AzFirewallPolicyRuleCollectionGroupDraft** cmdlet creates a rule colle
 New-AzFirewallPolicyRuleCollectionGroupDraft -AzureFirewallPolicyRuleCollectionGroupName rg1 -Priority 200 -RuleCollection $filterRule1 -FirewallPolicyObject $fp
 ```
 
-This example creates a rule collection group draft associated with the a rule collection group rg1 in the firewall policy $fp
+TThis example creates a Rule Collection Group draft associated with the a Rule Collection Group rg1 in the Azure Firewall Policy $fp.
 
 ### Example 2
 
@@ -51,6 +52,36 @@ New-AzFirewallPolicyRuleCollectionGroupDraft -FirewallPolicyName <String> -Azure
 ```
 
 ## PARAMETERS
+
+### -AzureFirewallPolicyName
+The name of the firewall policy
+
+```yaml
+Type: System.String
+Parameter Sets: SetByNameParameterSet
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -AzureFirewallPolicyRuleCollectionGroupName
+The name of the Rule Group associated with the draft.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -DefaultProfile
 The credentials, account, tenant, and subscription used for communication with Azure.
@@ -67,27 +98,12 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -FirewallPolicyName
-The name of the firewall policy
-
-```yaml
-Type: System.String
-Parameter Sets: SetByNameParameterSet
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
-
 ### -FirewallPolicyObject
 Firewall Policy.
 
 ```yaml
 Type: Microsoft.Azure.Commands.Network.Models.PSAzureFirewallPolicy
-Parameter Sets: SetByParentInputObjectParameterSet
+Parameter Sets: SetByInputObjectParameterSet
 Aliases:
 
 Required: True
@@ -97,23 +113,8 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -AzureFirewallPolicyRuleCollectionGroupName
-The name of the Rule Group associated with the draft
-
-```yaml
-Type: System.String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Priority
-The priority of the rule group
+The priority of the rule group.
 
 ```yaml
 Type: System.UInt32
@@ -143,7 +144,7 @@ Accept wildcard characters: False
 ```
 
 ### -RuleCollection
-The list of rules
+The list of rules.
 
 ```yaml
 Type: Microsoft.Azure.Commands.Network.Models.PSAzureFirewallPolicyBaseRuleCollection[]

@@ -23,7 +23,7 @@ payload-flattening-threshold: 2
 
 ###
 ``` yaml
-commit: bc06df2282fe4d29f42dce56a930fac14ea0f6c4
+commit: 05b150757bd72ad78bd27216e5e662beaa49bd6c
 require: https://github.com/Azure/azure-rest-api-specs/blob/$(commit)/specification/datafactory/resource-manager/readme.md
 
 output-folder: Generated
