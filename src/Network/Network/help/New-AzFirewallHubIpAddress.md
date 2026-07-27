@@ -14,6 +14,7 @@ Ip addresses assoicated to the firewall on virtual hub
 
 ```
 New-AzFirewallHubIpAddress [-PrivateIPAddress <String>] [-PublicIP <PSAzureFirewallHubPublicIpAddresses>]
+ [-PrivateIPv6Address <String>] [-PublicIPv6 <PSAzureFirewallHubPublicIpAddresses>]
  [-DefaultProfile <IAzureContextContainer>] [<CommonParameters>]
 ```
 
@@ -64,6 +65,36 @@ Accept wildcard characters: False
 
 ### -PublicIP
 The IP Addresses of the Firewall attached to a hub
+
+```yaml
+Type: Microsoft.Azure.Commands.Network.Models.PSAzureFirewallHubPublicIpAddresses
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PrivateIPv6Address
+The private Ipv6 Address of the Firewall attached to a Hub
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PublicIPv6
+The IPv6 Addresses of the Firewall attached to a hub
 
 ```yaml
 Type: Microsoft.Azure.Commands.Network.Models.PSAzureFirewallHubPublicIpAddresses

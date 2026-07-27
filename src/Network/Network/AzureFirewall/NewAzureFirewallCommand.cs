@@ -306,6 +306,11 @@ namespace Microsoft.Azure.Commands.Network
                     throw new ArgumentException("The list of public Ip addresses cannot be provided during the firewall creation");
                 }
 
+                if (this.HubIPAddress != null && this.HubIPAddress.PublicIPv6s != null && this.HubIPAddress.PublicIPv6s.Addresses != null)
+                {
+                    throw new ArgumentException("The list of public Ipv6 addresses cannot be provided during the firewall creation");
+                }
+
                 if(this.RouteServerId != null)
                 {
                     throw new ArgumentException("The Route Server is not supported on AZFW_Hub SKU Firewalls");

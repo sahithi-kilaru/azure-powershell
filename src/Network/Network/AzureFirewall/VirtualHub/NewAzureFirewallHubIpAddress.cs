@@ -33,13 +33,28 @@ namespace Microsoft.Azure.Commands.Network
         [ValidateNotNull]
         public PSAzureFirewallHubPublicIpAddresses PublicIP { get; set; }
 
+        [Parameter(
+            Mandatory = false,
+            HelpMessage = "The private Ipv6 Address of the Firewall attached to a Hub")]
+        [ValidateNotNull]
+        public string PrivateIPv6Address { get; set; }
+
+        [Parameter(
+            Mandatory = false,
+            HelpMessage = "The IPv6 Addresses of the Firewall attached to a hub")]
+        [ValidateNotNull]
+        public PSAzureFirewallHubPublicIpAddresses PublicIPv6 { get; set; }
+
         public override void Execute()
         {
             base.Execute();
 
             var hubPublicIpAddress = new PSAzureFirewallHubIpAddresses
             {
-                PublicIPs = this.PublicIP
+                PublicIPs = this.PublicIP,
+                PrivateIPAddress = this.PrivateIPAddress,
+                PublicIPv6s = this.PublicIPv6,
+                PrivateIPv6Address = this.PrivateIPv6Address
             };
             WriteObject(hubPublicIpAddress);
         }

@@ -19,6 +19,8 @@
 --->
 
 ## Upcoming Release
+* Added properties 'PrivateIPv6Address' and 'PublicIPv6s' to Azure Firewall Hub IP addresses, as well as support for it for the following cmdlet:
+    - `New-AzFirewallHubIpAddress`
 
 ## Version 7.17.0
 * Added properties 'PublicIpAddressesV6', 'PublicIpPrefixesV6', and 'SourceVirtualNetwork' to NatGateway, as well as support for it for the following cmdlets:
